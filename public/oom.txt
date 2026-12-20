@@ -1,0 +1,8 @@
+08:20:08 INFO  worker ready, memory limit 512 MiB
+08:21:20 INFO  import batch 631 started
+08:22:05 WARN  RSS 490 MiB
+08:22:08 ERROR Memory cgroup out of memory: killed process 351 (node)
+08:22:09 ERROR container terminated reason=OOMKilled exitCode=137
+08:22:10 ERROR job failed
+08:23:01 INFO  restart worker
+08:23:02 INFO  worker ready

@@ -28,7 +28,7 @@ export function gemini():Provider{
  const ai=new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY,httpOptions:{timeout:20000}})
  let remaining=24000
  const schema=(s:z.ZodType)=>{const {$schema,...json}=z.toJSONSchema(s);return json}
- const tools=call.options.map(o=>({name:o.shape.name.value,parametersJsonSchema:schema(o.omit({name:true}))}))
+ const tools=call.options.map(o=>({name:o.shape.name.value,parametersJsonSchema:schema((o as z.ZodObject).omit({name:true}))}))
  const finish={name:'finish',parametersJsonSchema:schema(report)}
  return async(steps,size)=>{
  const contents=JSON.stringify({lineCount:size,remainingCalls:8-steps.length,observations:steps})
