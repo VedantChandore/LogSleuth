@@ -4,14 +4,28 @@ Investigate an application log, inspect the tool calls behind a diagnosis, and j
 
 ![LogSleuth report with the upstream connection failure highlighted](docs/report.png)
 
+[Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
+
+### Investigate without an AI key
+
+Choose **Replay a multi-service checkout outage** in **Local · no AI** mode. Expand **Incident replay**, follow request r42 across the gateway, database and payments service, then compare the database spike with the previous five active minutes. Open **Incident resolution**, enter the verified cause and fix, and save as Resolved. Run the sample again to retrieve the previous fix. Reopen an incident by changing its state to Investigating.
+
+Upload up to ten logs together to merge events in time order. Each merged line retains its file and original line number. Compare a saved baseline to see HTTP failure rates and P95 latency. **Export report** includes the operational evidence and the saved human review.
+
+Sign in before importing to retain the resolution library across browser sessions. Guest history stays separate. Raw investigation records expire after 24 hours. Saved account reviews and signatures remain until removed from **History → Incident library**.
+
 ### A 30-second walkthrough
 
-1. Start the app and choose **Nginx 502 spike** in demo mode. No AI key is needed.
+1. Start the app and choose **Nginx 502 spike** in local mode. No AI key is needed.
 2. Click **L6**. The proxy tried port 8080. Compare that with line 4, where the new service announces port 8081. This suggests a configuration mismatch. Check the active proxy configuration before changing it.
 3. Open **Tool trace** to inspect the arguments and returned rows. Switch back to **Report** to download Markdown.
 4. Try the container or MongoDB sample. Then paste a single `INFO ready` line to see how the app handles insufficient evidence.
 
 ![Paste, upload or select a sample](docs/workspace.png)
+
+## Docker Compose
+
+Run `docker compose up --build -d` from the repository root and open [localhost:4180](http://127.0.0.1:4180). This starts MongoDB with a persistent volume and serves the app on loopback. No key is required. Use `docker compose down` to stop both services while retaining the volume.
 
 ## Run locally
 
@@ -28,7 +42,7 @@ npm start
 
 Open [localhost:4173](http://127.0.0.1:4173). If MongoDB is not running locally on port 27017, set `MONGODB_URI` in `.env` before starting. For a disposable database with Docker, run `docker run --rm -d --name logsleuth-db -p 127.0.0.1:27017:27017 mongo:7`. Run `npm run dev` to rebuild and start after changes.
 
-**Demo** uses deterministic rules for upstream refusals, container OOM events and pool exhaustion. The rules inspect tool results and can miss variants. **Gemini** lets a model choose follow-up queries based on results. Set both `GEMINI_API_KEY` and `GEMINI_MODEL` to a server-side key and an available Gemini model supporting function calling. Restart and select Gemini in the dropdown. Provider quotas and charges may apply. No key belongs in the React build.
+**Local** uses deterministic rules for upstream refusals, container OOM events and pool exhaustion. The rules inspect tool results and can miss variants. **Gemini** lets a model choose follow-up queries based on results. Set both `GEMINI_API_KEY` and `GEMINI_MODEL` to a server-side key and an available Gemini model supporting function calling. Restart and select Gemini in the dropdown. Provider quotas and charges may apply. No key belongs in the React build.
 
 ## From log to report
 
@@ -49,7 +63,7 @@ Each investigation stores the masked lines, title, mode, status, tool calls, res
 - A cause and each timeline event must cite at least one excerpt. The verifier checks that the line was retrieved and the quote occurs on the masked line. Invalid references are flagged and lower confidence. Suggested checks are recommendations. **A matched quote cannot prove a diagnosis.** Confidence is qualitative.
 - The API accepts up to 5 MiB, 50,000 lines and 8,192 characters per line. Run creation is limited to 12 requests per minute per IP. Histogram parsing assumes clock timestamps. Mixed time zones, interleaved requests and multiline stack traces can mislead the analysis.
 - Masking handles common tokens, credentials, emails and IP formats on a best-effort basis. Remove confidential data yourself. The server receives the original input. Gemini receives masked results in live mode. Log text is untrusted, and prompt injection or incorrect model interpretations remain possible. The tools cannot execute commands.
-- This is a single-server application. Jobs run in process and do not resume after a restart. Add authentication, HTTPS, a durable queue, resource quotas and a privacy review before hosting for untrusted users.
+- MongoDB leases recover interrupted jobs. This is a local-first application. Set up HTTPS, access controls for registration and AI costs, and resource quotas before exposing it to untrusted users.
 
 ## HTTP API
 
@@ -65,11 +79,16 @@ Keep the session cookie across requests. All paths below are relative to `/api`.
 | PATCH | /investigations/:id | Accepts `{"feedback":1}` or `{"feedback":-1}` |
 | DELETE | /investigations/:id | Removes the stored record |
 
+See [additional API endpoints](docs/API.md) for sign-in, saved resolutions, statistical baselines and deployment checks. The API mode `demo` is the no-AI option in the UI.
+
 ## Verification
 
 - `npm test` runs Node tests and Supertest against MongoDB. Set `TEST_MONGODB_URI` in your shell to override the default local test database. The integration test creates and deletes its own record.
 - `node --test tests/core.test.ts` runs the isolated tool, redaction, citation, sample, loop and provider tests without MongoDB. The Gemini SDK test substitutes HTTP responses. No live API key was available for end-to-end provider verification.
 - `npm run test:browser` uses Playwright with installed Chrome against a running app on port 4173. It exercises sample, upload and paste flows, evidence navigation, export, feedback, history and narrow-screen layouts. It refreshes both screenshots in this README.
+
+- `node tests/walkthrough.mjs` exercises the local multi-service sample, replay, resolution matching and multi-file upload in Chrome. Set `APP_URL` for a different server.
+- CI runs the production build and Node test suite against MongoDB 7. Browser checks run separately.
 
 ## Development tools and attribution
 
@@ -77,7 +96,7 @@ Codex wrote the application and tests. Code0 2.3.5 was used only through the VS 
 
 ## Groq and incident triage
 
-Set `GROQ_API_KEY` in the server's ignored `.env` file and optionally set `GROQ_MODEL` (default `openai/gpt-oss-120b`). Restart, choose **Groq · live**, then run a sample. The browser never needs the key. Demo stays selected by default so external analysis is opt-in.
+Set `GROQ_API_KEY` in the server's ignored `.env` file and optionally set `GROQ_MODEL` (default `openai/gpt-oss-120b`). Restart, choose **Groq · live**, then run a sample. The browser never needs the key. Local mode stays selected by default so external analysis is opt-in.
 
 The Groq adapter runs a local histogram, error search and context window first. It sends masked, deduplicated excerpts and metadata to Groq. The model can request up to two more searches or context windows using JSON actions before the final report. Each request has a 30-second timeout. Input sizing and usage accounting limit cost. Every action and report must pass the same schemas and evidence checks as the other providers. A failed request is surfaced as a failure, never silently replaced with a demo result.
 

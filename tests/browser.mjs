@@ -19,9 +19,9 @@ try {
     /Connection refused/,
   );
   await page.screenshot({ path: "docs/report.png" });
-  await page.locator(".insights summary").click();
+  await page.getByText(/Compare incidents & trace requests/).click();
   await page.getByText("pay-a9 · 3 matches").waitFor();
-  await page.locator(".insights summary").click();
+  await page.getByText(/Compare incidents & trace requests/).click();
   await button(/Tool trace/).click();
   await page.locator(".report summary").first().click();
   assert.equal(await page.locator(".report summary").count(), 5);
@@ -48,7 +48,7 @@ try {
   await page.locator("input[type=file]").setInputFiles("public/oom.txt");
   await button("Investigate").click();
   await page.getByText(/Container terminated by/).waitFor();
-  await page.locator(".insights summary").click();
+  await page.getByText(/Compare incidents & trace requests/).click();
   await page.getByLabel("Baseline investigation").selectOption({ index: 1 });
   await page.getByText(/changed patterns/).waitFor();
   await fits();

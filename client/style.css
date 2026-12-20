@@ -457,3 +457,58 @@ pre {
 .split label {
   margin: 0 0 12px;
 }
+.popover {
+  position: absolute;
+  right: 4%;
+  top: 64px;
+  padding: 20px;
+  width: min(360px, 92vw);
+  z-index: 10;
+  box-shadow: 0 12px 36px #1c33332b;
+}
+.popover label {
+  margin: 10px 0;
+}
+.popover input,
+.split input {
+  min-width: 0;
+}
+article {
+  background: #f2f7f6;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  color: #23434a;
+}
+.insights .row {
+  padding: 10px 0;
+}
+.insights summary {
+  line-height: 1.6;
+}
+.account {
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  nav {
+    gap: 7px;
+  }
+  .account,
+  .new {
+    padding: 7px;
+  }
+  .brand {
+    font-size: 16px;
+    gap: 5px;
+  }
+  nav > a:not(.brand):not(.new) {
+    font-size: 0;
+    gap: 0;
+  }
+}

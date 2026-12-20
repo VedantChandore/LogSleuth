@@ -1,3 +1,4 @@
+import { Regression } from "./Operations.tsx";
 import React, { useState, useMemo, useEffect } from "react";
 import { analyze, compare } from "./analysis.ts";
 type Doc = { _id: string; title: string; createdAt: string; lines: string[] };
@@ -69,6 +70,7 @@ export function Insights({
           {error && <p>{error}</p>}
           {baseline && (
             <>
+              <Regression before={baseline.lines} after={doc.lines} />
               <p>
                 Raw counts · {baseline.lines.length} baseline lines →{" "}
                 {doc.lines.length} current lines. {changes.length} changed

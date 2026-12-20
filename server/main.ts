@@ -8,3 +8,6 @@ createApp().listen(
   process.env.HOST || "127.0.0.1",
   () => console.log("LogSleuth listening on port", process.env.PORT || 4173),
 );
+import { wake } from "./jobs.ts";
+wake();
+setInterval(() => wake(), 3000).unref();

@@ -1,3 +1,5 @@
+import { Account, Library, Operations } from "./Operations.tsx";
+import { merge, inspect } from "../shared/intelligence.ts";
 import { Insights } from "./Insights.tsx";
 import React, { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
@@ -65,7 +67,9 @@ const samples = [
 function App() {
   const [page, setPage] = useState(location.hash),
     [error, setError] = useState(""),
-    [live, setLive] = useState({ live: false, groq: false });
+    [live, setLive] = useState<{ live: boolean; groq: boolean; name?: string }>(
+      { live: false, groq: false },
+    );
   useEffect(() => {
     const navigate = () => {
       setPage(location.hash);
@@ -94,6 +98,7 @@ function App() {
             <Plus />
             New investigation
           </a>
+          <Account name={live.name} />
         </nav>
       </header>
       <main>
@@ -139,7 +144,31 @@ function Home({
       setBusy(false);
     }
   }
-  async function read(file?: File) {
+  async function read(list?: FileList | null) {
+    const files = Array.from(list || []),
+      file = files[0];
+    if (files.length > 1) {
+      try {
+        if (
+          files.length > 10 ||
+          files.some((f) => !/\.(log|txt|jsonl|json)$/i.test(f.name)) ||
+          files.reduce((s, f) => s + f.size, 0) > 5242880
+        )
+          throw Error("Select up to 10 text logs under 5 MiB combined.");
+        setLog(
+          merge(
+            await Promise.all(
+              files.map(async (f) => ({ name: f.name, text: await f.text() })),
+            ),
+          ),
+        );
+        setTitle(files.length + " service logs");
+        fail("");
+      } catch (e) {
+        fail((e as Error).message);
+      }
+      return;
+    }
     if (!file) return;
     try {
       if (file.size > 5242880 || !/\.(log|txt|jsonl|json)$/i.test(file.name))
@@ -167,7 +196,7 @@ function Home({
         onDragOver={(e) => e.preventDefault()}
         onDrop={(e) => {
           e.preventDefault();
-          read(e.dataTransfer.files[0]);
+          read(e.dataTransfer.files);
         }}
       >
         <div className="row">
@@ -177,15 +206,16 @@ function Home({
           </strong>
           <button onClick={() => input.current?.click()}>
             <Upload />
-            Upload file
+            Upload files
           </button>
           <input
             ref={input}
             hidden
+            multiple
             type="file"
             accept=".log,.txt,.json,.jsonl"
             onChange={(e) => {
-              read(e.target.files?.[0]);
+              read(e.target.files);
               e.target.value = "";
             }}
           />
@@ -209,7 +239,7 @@ function Home({
             value={mode}
             onChange={(e) => setMode(e.target.value)}
           >
-            <option value="demo">Demo · rules</option>
+            <option value="demo">Local · no AI</option>
             <option disabled={!live.groq} value="groq">
               {live.groq ? "Groq · live" : "Groq · setup required"}
             </option>
@@ -236,6 +266,20 @@ function Home({
             : "Masked excerpts will be sent to Google Gemini."}{" "}
         Remove sensitive data first. Masked logs expire after 24 hours.
       </div>
+      <button
+        disabled={busy}
+        onClick={async () => {
+          try {
+            const r = await fetch("/checkout.txt");
+            if (!r.ok) throw Error();
+            await submit(await r.text(), "Checkout outage");
+          } catch {
+            fail("Sample unavailable.");
+          }
+        }}
+      >
+        Replay a multi-service checkout outage →
+      </button>
       <h3>Try a sample investigation</h3>
       <div className="samples">
         {samples.map(([key, name, category, Icon]) => (
@@ -274,7 +318,11 @@ function Archive({ fail }: Fail) {
   return (
     <div className="home">
       <h1>History</h1>
-      <p>Investigations from this browser in the last 24 hours.</p>
+      <p>
+        Masked logs expire after 24 hours. Saved account resolutions remain in
+        the library.
+      </p>
+      <Library />
       {!items ? (
         "Loading…"
       ) : !items.length ? (
@@ -309,7 +357,11 @@ function Archive({ fail }: Fail) {
     </div>
   );
 }
-function exportReport(d: Investigation) {
+async function exportReport(d: Investigation) {
+  const saved = await api(base + "/" + d._id + "/memory").catch(() => null);
+  const incident = saved?.current;
+  const context = inspect(d.lines);
+
   const r = d.report!;
   const claim = (c: Report["timeline"][number]) =>
     c.text +
@@ -338,6 +390,35 @@ function exportReport(d: Investigation) {
     ...r.timeline.map(claim),
     "## Suggested checks",
     r.fix,
+    "## Operational evidence",
+    context.templates.length +
+      " templates · " +
+      context.paths.length +
+      " cross-service trails · " +
+      context.spikes.length +
+      " error spikes",
+    ...context.paths.slice(0, 10).map(
+      ([id, events]) =>
+        id +
+        " · " +
+        events
+          .slice(0, 20)
+          .map((e) => e.service + " L" + e.line)
+          .join(" → "),
+    ),
+    ...(incident
+      ? [
+          "## Human review",
+          incident.severity +
+            " · " +
+            incident.state +
+            " · " +
+            incident.assignee,
+          incident.notes,
+          incident.cause,
+          incident.solution,
+        ]
+      : []),
   ].join("\n\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([text], { type: "text/markdown" }));
@@ -364,6 +445,10 @@ function Case({ id, fail }: Fail & { id: string }) {
         stream = new EventSource(path + "/events");
         stream.onmessage = (e) => {
           const data = JSON.parse(e.data);
+          if (data.reset) {
+            set((prev) => (prev ? { ...prev, steps: [] } : prev));
+            return;
+          }
           if (data.status) stream?.close();
           set(
             (prev) =>
@@ -431,6 +516,7 @@ function Case({ id, fail }: Fail & { id: string }) {
           </button>
         )}
       </div>
+      <Operations id={id} lines={d.lines} jump={jump} />
       <Insights doc={d} jump={jump} />
       <div className="grid">
         <section className="viewer">

@@ -1,26 +1,14 @@
-import { groq, ProviderError } from "./groq.ts";
+import { regression } from "./regression.ts";
+import { accounts } from "./accounts.ts";
+import { memory } from "./memory.ts";
+import { Investigation, wake } from "./jobs.ts";
 import express from "express";
 import { rateLimit } from "express-rate-limit";
 import mongoose from "mongoose";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
-import { demo, gemini, investigate, type Provider } from "./agent.ts";
+import { demo, type Provider } from "./agent.ts";
 import { redact } from "./tools.ts";
-const Investigation = mongoose.model(
-  "Investigation",
-  new mongoose.Schema({
-    owner: String,
-    title: String,
-    mode: String,
-    status: String,
-    error: String,
-    lines: [String],
-    steps: [Object],
-    report: Object,
-    feedback: Number,
-    createdAt: { type: Date, default: Date.now, expires: 86400 },
-  }),
-);
 export function createApp(mock: Provider = demo) {
   const app = express();
   const live = !!(process.env.GEMINI_API_KEY && process.env.GEMINI_MODEL);
@@ -55,8 +43,9 @@ export function createApp(mock: Provider = demo) {
       next();
     },
   );
+  app.use("/api", accounts, memory, regression);
   app.get("/api/config", (_, res) => {
-    res.json({ live, groq: !!process.env.GROQ_API_KEY });
+    res.json({ name: res.locals.name, live, groq: !!process.env.GROQ_API_KEY });
   });
   app.post(
     "/api/investigations",
@@ -115,31 +104,7 @@ export function createApp(mock: Provider = demo) {
         status: "running",
       });
       res.status(202).json({ id: doc.id });
-      const save = (fields: object) =>
-        Investigation.updateOne({ _id: doc._id }, fields).exec();
-      void Promise.resolve()
-        .then(() =>
-          investigate(
-            lines,
-            mode === "gemini" ? gemini() : mode === "groq" ? groq() : mock,
-            async (step) => {
-              await save({ $push: { steps: step } });
-            },
-          ),
-        )
-        .then((report) => save({ $set: { report, status: "complete" } }))
-        .catch((err) =>
-          save({
-            $set: {
-              status: "failed",
-              error:
-                err instanceof ProviderError
-                  ? err.message
-                  : "Investigation stopped. Check model access or retry with a shorter log.",
-            },
-          }),
-        )
-        .catch(() => console.error("Could not persist investigation"));
+      wake(mock);
     },
   );
   app.get("/api/investigations", async (_, res) => {
@@ -154,16 +119,19 @@ export function createApp(mock: Provider = demo) {
   });
   app.param("id", (req, res, next, id) => {
     if (!mongoose.isObjectIdOrHexString(id)) {
-      res.sendStatus(404);
+      res.status(404).json({ error: "Investigation unavailable." });
       return;
     }
     res.locals.query = { _id: id, owner: res.locals.owner };
     next();
   });
   app.get("/api/investigations/:id", async (_, res) => {
-    const d = await Investigation.findOne(res.locals.query, "-owner");
+    const d = await Investigation.findOne(
+      res.locals.query,
+      "-owner -worker -lease",
+    );
     if (!d) {
-      res.sendStatus(404);
+      res.status(404).json({ error: "Investigation unavailable." });
       return;
     }
     res.json(d);
@@ -173,7 +141,7 @@ export function createApp(mock: Provider = demo) {
       .union([z.literal(1), z.literal(-1)])
       .safeParse(req.body?.feedback);
     if (!rating.success) {
-      res.sendStatus(400);
+      res.status(400).json({ error: "Invalid feedback." });
       return;
     }
     const r = await Investigation.updateOne(res.locals.query, {
@@ -187,15 +155,21 @@ export function createApp(mock: Provider = demo) {
   });
   app.get("/api/investigations/:id/events", async (req, res) => {
     res.set({ "Content-Type": "text/event-stream", "X-Accel-Buffering": "no" });
-    let cursor = 0;
+    let cursor = 0,
+      attempt = 0;
     for (let i = 0; i < 600 && !res.destroyed; i++) {
       const doc = await Investigation.findOne(
         res.locals.query,
-        "steps status report error",
+        "steps status report error attempts",
       ).lean();
       if (!doc) {
         res.end();
         return;
+      }
+      if (doc.attempts !== attempt) {
+        if (attempt) res.write('data: {"reset":true}\n\n');
+        cursor = 0;
+        attempt = doc.attempts;
       }
       for (const step of doc.steps.slice(cursor)) {
         res.write("data: " + JSON.stringify({ step }) + "\n\n");
