@@ -1,3 +1,4 @@
+import { groq, ProviderError } from "./groq.ts";
 import express from "express";
 import { rateLimit } from "express-rate-limit";
 import mongoose from "mongoose";
@@ -12,6 +13,7 @@ const Investigation = mongoose.model(
     title: String,
     mode: String,
     status: String,
+    error: String,
     lines: [String],
     steps: [Object],
     report: Object,
@@ -54,7 +56,7 @@ export function createApp(mock: Provider = demo) {
     },
   );
   app.get("/api/config", (_, res) => {
-    res.json({ live });
+    res.json({ live, groq: !!process.env.GROQ_API_KEY });
   });
   app.post(
     "/api/investigations",
@@ -64,7 +66,7 @@ export function createApp(mock: Provider = demo) {
         .strictObject({
           log: z.string().min(1),
           title: z.string().trim().min(1).max(100),
-          mode: z.enum(["demo", "gemini"]),
+          mode: z.enum(["demo", "groq", "gemini"]),
         })
         .safeParse(req.body);
       if (
@@ -76,6 +78,10 @@ export function createApp(mock: Provider = demo) {
         return;
       }
       const { mode, log, title } = data.data;
+      if (mode === "groq" && !process.env.GROQ_API_KEY) {
+        res.status(400).json({ error: "Groq is not configured." });
+        return;
+      }
       if (mode === "gemini" && !live) {
         res.status(400).json({ error: "Gemini is not configured." });
         return;
@@ -89,20 +95,16 @@ export function createApp(mock: Provider = demo) {
         normalized.split("\n", 50001).length > 50000 ||
         normalized.split("\n").some((l) => l.length > 8192)
       ) {
-        res
-          .status(413)
-          .json({
-            error: "Maximum 50,000 lines and 8,192 characters per line.",
-          });
+        res.status(413).json({
+          error: "Maximum 50,000 lines and 8,192 characters per line.",
+        });
         return;
       }
       const lines = redact(normalized).split("\n");
       if (lines.length > 50000 || lines.some((l) => l.length > 8192)) {
-        res
-          .status(413)
-          .json({
-            error: "Maximum 50,000 lines and 8,192 characters per line.",
-          });
+        res.status(413).json({
+          error: "Maximum 50,000 lines and 8,192 characters per line.",
+        });
         return;
       }
       const doc = await Investigation.create({
@@ -119,14 +121,24 @@ export function createApp(mock: Provider = demo) {
         .then(() =>
           investigate(
             lines,
-            mode === "gemini" ? gemini() : mock,
+            mode === "gemini" ? gemini() : mode === "groq" ? groq() : mock,
             async (step) => {
               await save({ $push: { steps: step } });
             },
           ),
         )
         .then((report) => save({ $set: { report, status: "complete" } }))
-        .catch(() => save({ $set: { status: "failed" } }))
+        .catch((err) =>
+          save({
+            $set: {
+              status: "failed",
+              error:
+                err instanceof ProviderError
+                  ? err.message
+                  : "Investigation stopped. Check model access or retry with a shorter log.",
+            },
+          }),
+        )
         .catch(() => console.error("Could not persist investigation"));
     },
   );
@@ -179,7 +191,7 @@ export function createApp(mock: Provider = demo) {
     for (let i = 0; i < 600 && !res.destroyed; i++) {
       const doc = await Investigation.findOne(
         res.locals.query,
-        "steps status report",
+        "steps status report error",
       ).lean();
       if (!doc) {
         res.end();
@@ -192,7 +204,11 @@ export function createApp(mock: Provider = demo) {
       if (doc.status !== "running") {
         res.end(
           "data: " +
-            JSON.stringify({ status: doc.status, report: doc.report }) +
+            JSON.stringify({
+              status: doc.status,
+              report: doc.report,
+              error: doc.error,
+            }) +
             "\n\n",
         );
         return;
@@ -203,14 +219,12 @@ export function createApp(mock: Provider = demo) {
   });
   app.use(((err, req, res, next) => {
     if (res.headersSent) return next(err);
-    res
-      .status(err.status || 500)
-      .json({
-        error:
-          err.status === 413
-            ? "Request too large."
-            : "Cannot process this request.",
-      });
+    res.status(err.status || 500).json({
+      error:
+        err.status === 413
+          ? "Request too large."
+          : "Cannot process this request.",
+    });
   }) as express.ErrorRequestHandler);
   return app;
 }

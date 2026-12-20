@@ -19,7 +19,7 @@ export function redact(input: string) {
       "$1[SECRET]",
     )
     .replace(
-      /\b(?:sk-[\w-]{10,}|AIza[\w-]{25,}|AKIA[A-Z0-9]{16}|gh[pousr]_[\w-]+|eyJ[\w-]+\.[\w-]+\.[\w-]+)\b/g,
+      /\b(?:gsk_[A-Za-z0-9_-]{16,}|sk-[\w-]{10,}|AIza[\w-]{25,}|AKIA[A-Z0-9]{16}|gh[pousr]_[\w-]+|eyJ[\w-]+\.[\w-]+\.[\w-]+)\b/g,
       "[TOKEN]",
     )
     .replace(/[\w.+-]{1,128}@[\w.-]+\.\w+/g, "[EMAIL]")

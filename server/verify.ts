@@ -21,7 +21,9 @@ export function verify(raw: unknown, lines: string[], seen: Set<number>) {
       ...item,
       evidence: item.evidence.map((e) => ({
         ...e,
-        valid: seen.has(e.line) && !!lines[e.line - 1]?.includes(e.quote),
+        valid:
+          seen.has(e.line) &&
+          !!lines[e.line - 1]?.slice(0, 320).includes(e.quote),
       })),
     };
   }

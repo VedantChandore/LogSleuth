@@ -432,3 +432,28 @@ pre {
     align-items: start;
   }
 }
+.insights {
+  background: white;
+  border: 1px solid #dce4e6;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  padding: 16px;
+  color: #135748;
+}
+.split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 24px;
+  color: #162932;
+}
+.split > div {
+  max-height: 340px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.split select {
+  max-width: 100%;
+}
+.split label {
+  margin: 0 0 12px;
+}

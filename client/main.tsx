@@ -1,3 +1,4 @@
+import { Insights } from "./Insights.tsx";
 import React, { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -38,6 +39,7 @@ type Investigation = RecordMeta & {
   steps: Step[];
   report?: Report;
   feedback?: number;
+  error?: string;
 };
 const base = "/api/investigations";
 async function api(path: string, method = "GET", body?: unknown) {
@@ -63,7 +65,7 @@ const samples = [
 function App() {
   const [page, setPage] = useState(location.hash),
     [error, setError] = useState(""),
-    [live, setLive] = useState(false);
+    [live, setLive] = useState({ live: false, groq: false });
   useEffect(() => {
     const navigate = () => {
       setPage(location.hash);
@@ -72,7 +74,7 @@ function App() {
     };
     addEventListener("hashchange", navigate);
     api("/api/config")
-      .then((d) => setLive(d.live))
+      .then((d) => setLive(d))
       .catch((e) => setError(e.message));
     return () => removeEventListener("hashchange", navigate);
   }, []);
@@ -112,7 +114,10 @@ function App() {
   );
 }
 type Fail = { fail: (s: string) => void };
-function Home({ live, fail }: Fail & { live: boolean }) {
+function Home({
+  live,
+  fail,
+}: Fail & { live: { live: boolean; groq: boolean } }) {
   const [log, setLog] = useState(""),
     [title, setTitle] = useState("Pasted log"),
     [mode, setMode] = useState("demo"),
@@ -205,8 +210,11 @@ function Home({ live, fail }: Fail & { live: boolean }) {
             onChange={(e) => setMode(e.target.value)}
           >
             <option value="demo">Demo · rules</option>
-            <option disabled={!live} value="gemini">
-              {live ? "Gemini" : "Gemini · setup required"}
+            <option disabled={!live.groq} value="groq">
+              {live.groq ? "Groq · live" : "Groq · setup required"}
+            </option>
+            <option disabled={!live.live} value="gemini">
+              {live.live ? "Gemini" : "Gemini · setup required"}
             </option>
           </select>
           <button
@@ -223,7 +231,9 @@ function Home({ live, fail }: Fail & { live: boolean }) {
         <ShieldCheck />
         {mode === "demo"
           ? "No external AI calls."
-          : "Masked excerpts will be sent to Google Gemini."}{" "}
+          : mode === "groq"
+            ? "Masked excerpts will be sent to Groq."
+            : "Masked excerpts will be sent to Google Gemini."}{" "}
         Remove sensitive data first. Masked logs expire after 24 hours.
       </div>
       <h3>Try a sample investigation</h3>
@@ -421,6 +431,7 @@ function Case({ id, fail }: Fail & { id: string }) {
           </button>
         )}
       </div>
+      <Insights doc={d} jump={jump} />
       <div className="grid">
         <section className="viewer">
           <div className="row">
@@ -515,7 +526,7 @@ function Case({ id, fail }: Fail & { id: string }) {
           </div>
           {d.status === "failed" && (
             <p className="error">
-              Investigation stopped. Check model access, tool inputs or budget.
+              {d.error || "Investigation stopped."}
               Try demo mode.
             </p>
           )}

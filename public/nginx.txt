@@ -3,10 +3,10 @@
 2026-12-17 14:02:00 INFO  deploy payments v1.9.4 started
 2026-12-17 14:02:03 INFO  payments listening on port 8081
 2026-12-17 14:02:05 INFO  deploy completed
-2026-12-17 14:03:01 ERROR connect() failed (111: Connection refused) upstream payments:8080
-2026-12-17 14:03:01 ERROR POST /payments 502
-2026-12-17 14:03:02 ERROR GET /orders 502
-2026-12-17 14:03:04 ERROR POST /payments 502
+2026-12-17 14:03:01 ERROR connect() failed (111: Connection refused) upstream payments:8080 request_id=pay-a9
+2026-12-17 14:03:01 ERROR POST /payments 502 request_id=pay-a9
+2026-12-17 14:03:02 ERROR GET /orders 502 request_id=order-b2
+2026-12-17 14:03:04 ERROR POST /payments 502 request_id=pay-a9
 2026-12-17 14:03:07 ERROR GET /orders 502
 2026-12-17 14:04:01 ERROR POST /payments 502
 2026-12-17 14:05:03 INFO  rollback completed

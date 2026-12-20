@@ -74,3 +74,15 @@ Keep the session cookie across requests. All paths below are relative to `/api`.
 ## Development tools and attribution
 
 Codex wrote the application and tests. Code0 2.3.5 was used only through the VS Code extension's bundled local indexer. Its first catalog identified the redaction, log-query and verification functions. A later catalog listed seven Express routes, which were compared with the API source. The catalogs described the source structure. Runtime behavior was checked separately with automated tests. Code0 chat did not generate the implementation or tests.
+
+## Groq and incident triage
+
+Set `GROQ_API_KEY` in the server's ignored `.env` file and optionally set `GROQ_MODEL` (default `openai/gpt-oss-120b`). Restart, choose **Groq · live**, then run a sample. The browser never needs the key. Demo stays selected by default so external analysis is opt-in.
+
+The Groq adapter runs a local histogram, error search and context window first. It sends masked, deduplicated excerpts and metadata to Groq. The model can request up to two more searches or context windows using JSON actions before the final report. Each request has a 30-second timeout. Input sizing and usage accounting limit cost. Every action and report must pass the same schemas and evidence checks as the other providers. A failed request is surfaced as a failure, never silently replaced with a demo result.
+
+Open **Compare incidents & trace requests** on a report.
+
+- **Baseline comparison.** Choose another run from this browser. Inspect new, absent, increased and decreased patterns. The panel ranks the top 40 changes by absolute count difference. Click a current line number to inspect the first occurrence. Compare similar time windows and traffic volumes because counts are not rates. Normalization removes common timestamps and variable IDs, and may merge distinct errors.
+- **Request tracing.** Search for a request, trace or correlation ID to follow interleaved events across components. Try `pay-a9` in the proxy sample. The view shows up to 25 matching IDs and the first 30 references per ID. Reused IDs can mix unrelated requests.
+- Both operations run locally in the browser on masked records. Neither requires another model call. These are incident triage aids, not a replacement for authenticated multi-tenant monitoring.
