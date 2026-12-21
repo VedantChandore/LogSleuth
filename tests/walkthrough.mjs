@@ -29,7 +29,7 @@ async function capture() {
       "1500k",
       "-pix_fmt",
       "yuv420p",
-      "docs/walkthrough.webm",
+      "public/walkthrough.webm",
     ],
     { stdio: ["pipe", "ignore", "inherit"] },
   );

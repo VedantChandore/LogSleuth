@@ -1,0 +1,1874 @@
+2026-12-19T08:59:58.000Z INFO  [boot] Starting shop-worker v2.13.4 pid=2301 memory_limit=512MB
+2026-12-19T08:59:58.040Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_93335e7ab0122728 REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T08:59:58.060Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T08:59:58.090Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T09:00:15.397Z INFO  [reports] export started reportId=8800 user=dev.patel@example.net rows=27296
+2026-12-19T09:00:16.139Z DEBUG [cache] ReportCache.set key=report:8800 size=1 ttl=none
+2026-12-19T09:00:29.500Z INFO  [metrics] rss=119MB heapUsed=74MB reportCacheEntries=1 activeJobs=2
+2026-12-19T09:00:30.621Z INFO  [reports] export started reportId=8801 user=alice@example.com rows=25914
+2026-12-19T09:00:31.146Z DEBUG [cache] ReportCache.set key=report:8801 size=2 ttl=none
+2026-12-19T09:00:35.045Z INFO  [reports] export started reportId=8802 user=bob@example.org rows=33022
+2026-12-19T09:00:35.322Z DEBUG [cache] ReportCache.set key=report:8802 size=3 ttl=none
+2026-12-19T09:00:59.500Z INFO  [metrics] rss=126MB heapUsed=78MB reportCacheEntries=3 activeJobs=0
+2026-12-19T09:01:08.334Z INFO  [reports] export started reportId=8803 user=alice@example.com rows=14296
+2026-12-19T09:01:08.798Z DEBUG [cache] ReportCache.set key=report:8803 size=4 ttl=none
+2026-12-19T09:01:29.500Z INFO  [metrics] rss=129MB heapUsed=80MB reportCacheEntries=4 activeJobs=0
+2026-12-19T09:01:31.925Z INFO  [reports] export started reportId=8804 user=dev.patel@example.net rows=25539
+2026-12-19T09:01:32.151Z DEBUG [cache] ReportCache.set key=report:8804 size=5 ttl=none
+2026-12-19T09:01:33.641Z INFO  [reports] export started reportId=8805 user=carol.d@example.com rows=11921
+2026-12-19T09:01:34.420Z DEBUG [cache] ReportCache.set key=report:8805 size=6 ttl=none
+2026-12-19T09:01:59.500Z INFO  [metrics] rss=135MB heapUsed=84MB reportCacheEntries=6 activeJobs=1
+2026-12-19T09:02:07.758Z INFO  [reports] export started reportId=8807 user=carol.d@example.com rows=29392
+2026-12-19T09:02:08.325Z DEBUG [cache] ReportCache.set key=report:8807 size=8 ttl=none
+2026-12-19T09:02:12.563Z INFO  [reports] export started reportId=8806 user=meera.k@example.com rows=17939
+2026-12-19T09:02:12.899Z DEBUG [cache] ReportCache.set key=report:8806 size=7 ttl=none
+2026-12-19T09:02:16.525Z INFO  [reports] export started reportId=8808 user=meera.k@example.com rows=6623
+2026-12-19T09:02:16.970Z DEBUG [cache] ReportCache.set key=report:8808 size=9 ttl=none
+2026-12-19T09:02:29.500Z INFO  [metrics] rss=148MB heapUsed=92MB reportCacheEntries=9 activeJobs=0
+2026-12-19T09:02:39.680Z INFO  [reports] export started reportId=8809 user=dev.patel@example.net rows=20217
+2026-12-19T09:02:40.495Z DEBUG [cache] ReportCache.set key=report:8809 size=10 ttl=none
+2026-12-19T09:02:59.500Z INFO  [metrics] rss=149MB heapUsed=92MB reportCacheEntries=10 activeJobs=0
+2026-12-19T09:03:16.802Z INFO  [reports] export started reportId=8810 user=carol.d@example.com rows=15798
+2026-12-19T09:03:17.278Z DEBUG [cache] ReportCache.set key=report:8810 size=11 ttl=none
+2026-12-19T09:03:29.500Z INFO  [metrics] rss=152MB heapUsed=94MB reportCacheEntries=11 activeJobs=0
+2026-12-19T09:03:35.194Z INFO  [reports] export started reportId=8811 user=carol.d@example.com rows=7490
+2026-12-19T09:03:36.063Z DEBUG [cache] ReportCache.set key=report:8811 size=12 ttl=none
+2026-12-19T09:03:40.234Z INFO  [reports] export started reportId=8812 user=carol.d@example.com rows=35980
+2026-12-19T09:03:40.651Z DEBUG [cache] ReportCache.set key=report:8812 size=13 ttl=none
+2026-12-19T09:03:49.236Z INFO  [reports] export started reportId=8813 user=carol.d@example.com rows=23216
+2026-12-19T09:03:49.604Z DEBUG [cache] ReportCache.set key=report:8813 size=14 ttl=none
+2026-12-19T09:03:59.500Z INFO  [metrics] rss=165MB heapUsed=102MB reportCacheEntries=14 activeJobs=1
+2026-12-19T09:04:13.399Z INFO  [reports] export started reportId=8816 user=carol.d@example.com rows=31669
+2026-12-19T09:04:13.946Z DEBUG [cache] ReportCache.set key=report:8816 size=17 ttl=none
+2026-12-19T09:04:14.661Z INFO  [reports] export started reportId=8814 user=bob@example.org rows=27270
+2026-12-19T09:04:14.835Z INFO  [reports] export started reportId=8815 user=alice@example.com rows=24714
+2026-12-19T09:04:14.921Z DEBUG [cache] ReportCache.set key=report:8814 size=15 ttl=none
+2026-12-19T09:04:15.209Z DEBUG [cache] ReportCache.set key=report:8815 size=16 ttl=none
+2026-12-19T09:04:29.500Z INFO  [metrics] rss=172MB heapUsed=107MB reportCacheEntries=17 activeJobs=0
+2026-12-19T09:04:42.577Z INFO  [reports] export started reportId=8817 user=bob@example.org rows=24919
+2026-12-19T09:04:43.077Z DEBUG [cache] ReportCache.set key=report:8817 size=18 ttl=none
+2026-12-19T09:04:59.500Z INFO  [metrics] rss=178MB heapUsed=110MB reportCacheEntries=18 activeJobs=2
+2026-12-19T09:05:02.667Z INFO  [reports] export started reportId=8819 user=bob@example.org rows=20917
+2026-12-19T09:05:03.234Z DEBUG [cache] ReportCache.set key=report:8819 size=20 ttl=none
+2026-12-19T09:05:17.575Z INFO  [reports] export started reportId=8818 user=meera.k@example.com rows=18147
+2026-12-19T09:05:18.332Z DEBUG [cache] ReportCache.set key=report:8818 size=19 ttl=none
+2026-12-19T09:05:19.342Z INFO  [reports] export started reportId=8820 user=dev.patel@example.net rows=27121
+2026-12-19T09:05:20.038Z DEBUG [cache] ReportCache.set key=report:8820 size=21 ttl=none
+2026-12-19T09:05:29.500Z INFO  [metrics] rss=185MB heapUsed=115MB reportCacheEntries=21 activeJobs=1
+2026-12-19T09:05:41.654Z INFO  [reports] export started reportId=8821 user=carol.d@example.com rows=30869
+2026-12-19T09:05:42.348Z DEBUG [cache] ReportCache.set key=report:8821 size=22 ttl=none
+2026-12-19T09:05:59.500Z INFO  [metrics] rss=187MB heapUsed=116MB reportCacheEntries=22 activeJobs=2
+2026-12-19T09:06:08.749Z INFO  [reports] export started reportId=8823 user=dev.patel@example.net rows=12730
+2026-12-19T09:06:09.387Z DEBUG [cache] ReportCache.set key=report:8823 size=24 ttl=none
+2026-12-19T09:06:22.818Z INFO  [reports] export started reportId=8822 user=dev.patel@example.net rows=32937
+2026-12-19T09:06:23.650Z DEBUG [cache] ReportCache.set key=report:8822 size=23 ttl=none
+2026-12-19T09:06:29.500Z INFO  [metrics] rss=192MB heapUsed=119MB reportCacheEntries=24 activeJobs=3
+2026-12-19T09:06:33.729Z INFO  [reports] export started reportId=8824 user=meera.k@example.com rows=14619
+2026-12-19T09:06:34.619Z DEBUG [cache] ReportCache.set key=report:8824 size=25 ttl=none
+2026-12-19T09:06:59.500Z INFO  [metrics] rss=199MB heapUsed=123MB reportCacheEntries=25 activeJobs=0
+2026-12-19T09:07:09.054Z INFO  [reports] export started reportId=8825 user=alice@example.com rows=9211
+2026-12-19T09:07:09.632Z DEBUG [cache] ReportCache.set key=report:8825 size=26 ttl=none
+2026-12-19T09:07:29.500Z INFO  [metrics] rss=203MB heapUsed=126MB reportCacheEntries=26 activeJobs=0
+2026-12-19T09:07:41.798Z INFO  [reports] export started reportId=8827 user=carol.d@example.com rows=22789
+2026-12-19T09:07:42.438Z DEBUG [cache] ReportCache.set key=report:8827 size=28 ttl=none
+2026-12-19T09:07:42.525Z INFO  [reports] export started reportId=8826 user=bob@example.org rows=24153
+2026-12-19T09:07:42.738Z DEBUG [cache] ReportCache.set key=report:8826 size=27 ttl=none
+2026-12-19T09:07:59.500Z INFO  [metrics] rss=206MB heapUsed=128MB reportCacheEntries=28 activeJobs=1
+2026-12-19T09:08:01.014Z INFO  [reports] export started reportId=8828 user=carol.d@example.com rows=21560
+2026-12-19T09:08:01.359Z DEBUG [cache] ReportCache.set key=report:8828 size=29 ttl=none
+2026-12-19T09:08:02.602Z INFO  [reports] export started reportId=8829 user=alice@example.com rows=35206
+2026-12-19T09:08:02.973Z DEBUG [cache] ReportCache.set key=report:8829 size=30 ttl=none
+2026-12-19T09:08:05.050Z INFO  [reports] export started reportId=8830 user=dev.patel@example.net rows=27233
+2026-12-19T09:08:05.556Z DEBUG [cache] ReportCache.set key=report:8830 size=31 ttl=none
+2026-12-19T09:08:29.500Z INFO  [metrics] rss=219MB heapUsed=136MB reportCacheEntries=31 activeJobs=0
+2026-12-19T09:08:30.565Z INFO  [reports] export started reportId=8831 user=alice@example.com rows=36434
+2026-12-19T09:08:31.387Z DEBUG [cache] ReportCache.set key=report:8831 size=32 ttl=none
+2026-12-19T09:08:45.929Z INFO  [reports] export started reportId=8833 user=meera.k@example.com rows=12586
+2026-12-19T09:08:46.658Z DEBUG [cache] ReportCache.set key=report:8833 size=34 ttl=none
+2026-12-19T09:08:56.703Z INFO  [reports] export started reportId=8832 user=alice@example.com rows=5133
+2026-12-19T09:08:56.943Z DEBUG [cache] ReportCache.set key=report:8832 size=33 ttl=none
+2026-12-19T09:08:59.500Z INFO  [metrics] rss=229MB heapUsed=142MB reportCacheEntries=34 activeJobs=3
+2026-12-19T09:09:19.037Z INFO  [reports] export started reportId=8834 user=bob@example.org rows=28049
+2026-12-19T09:09:19.429Z DEBUG [cache] ReportCache.set key=report:8834 size=35 ttl=none
+2026-12-19T09:09:20.266Z INFO  [reports] export started reportId=8836 user=dev.patel@example.net rows=31825
+2026-12-19T09:09:20.692Z DEBUG [cache] ReportCache.set key=report:8836 size=37 ttl=none
+2026-12-19T09:09:24.697Z INFO  [reports] export started reportId=8835 user=meera.k@example.com rows=29206
+2026-12-19T09:09:25.352Z DEBUG [cache] ReportCache.set key=report:8835 size=36 ttl=none
+2026-12-19T09:09:29.500Z INFO  [metrics] rss=236MB heapUsed=146MB reportCacheEntries=37 activeJobs=2
+2026-12-19T09:09:32.382Z INFO  [reports] export started reportId=8838 user=carol.d@example.com rows=34997
+2026-12-19T09:09:32.946Z DEBUG [cache] ReportCache.set key=report:8838 size=39 ttl=none
+2026-12-19T09:09:36.560Z INFO  [reports] export started reportId=8837 user=dev.patel@example.net rows=23678
+2026-12-19T09:09:37.390Z DEBUG [cache] ReportCache.set key=report:8837 size=38 ttl=none
+2026-12-19T09:09:39.195Z INFO  [reports] export started reportId=8839 user=dev.patel@example.net rows=32162
+2026-12-19T09:09:39.539Z DEBUG [cache] ReportCache.set key=report:8839 size=40 ttl=none
+2026-12-19T09:09:59.500Z INFO  [metrics] rss=244MB heapUsed=151MB reportCacheEntries=40 activeJobs=1
+2026-12-19T09:10:22.073Z INFO  [reports] export started reportId=8840 user=alice@example.com rows=18684
+2026-12-19T09:10:22.697Z DEBUG [cache] ReportCache.set key=report:8840 size=41 ttl=none
+2026-12-19T09:10:29.500Z INFO  [metrics] rss=248MB heapUsed=154MB reportCacheEntries=41 activeJobs=0
+2026-12-19T09:10:30.891Z INFO  [reports] export started reportId=8841 user=meera.k@example.com rows=26517
+2026-12-19T09:10:31.602Z DEBUG [cache] ReportCache.set key=report:8841 size=42 ttl=none
+2026-12-19T09:10:46.247Z INFO  [reports] export started reportId=8842 user=carol.d@example.com rows=4169
+2026-12-19T09:10:46.686Z DEBUG [cache] ReportCache.set key=report:8842 size=43 ttl=none
+2026-12-19T09:10:59.500Z INFO  [metrics] rss=257MB heapUsed=159MB reportCacheEntries=43 activeJobs=1
+2026-12-19T09:11:17.902Z INFO  [reports] export started reportId=8845 user=meera.k@example.com rows=5203
+2026-12-19T09:11:17.922Z INFO  [reports] export started reportId=8843 user=carol.d@example.com rows=4628
+2026-12-19T09:11:18.294Z DEBUG [cache] ReportCache.set key=report:8845 size=46 ttl=none
+2026-12-19T09:11:18.417Z DEBUG [cache] ReportCache.set key=report:8843 size=44 ttl=none
+2026-12-19T09:11:21.152Z INFO  [reports] export started reportId=8844 user=alice@example.com rows=3095
+2026-12-19T09:11:21.736Z DEBUG [cache] ReportCache.set key=report:8844 size=45 ttl=none
+2026-12-19T09:11:29.500Z INFO  [metrics] rss=267MB heapUsed=166MB reportCacheEntries=46 activeJobs=3
+2026-12-19T09:11:36.104Z INFO  [reports] export started reportId=8848 user=carol.d@example.com rows=16324
+2026-12-19T09:11:36.468Z DEBUG [cache] ReportCache.set key=report:8848 size=49 ttl=none
+2026-12-19T09:11:39.666Z INFO  [reports] export started reportId=8846 user=bob@example.org rows=34478
+2026-12-19T09:11:40.433Z DEBUG [cache] ReportCache.set key=report:8846 size=47 ttl=none
+2026-12-19T09:11:44.875Z INFO  [reports] export started reportId=8847 user=alice@example.com rows=22470
+2026-12-19T09:11:45.446Z DEBUG [cache] ReportCache.set key=report:8847 size=48 ttl=none
+2026-12-19T09:11:59.500Z INFO  [metrics] rss=275MB heapUsed=171MB reportCacheEntries=49 activeJobs=1
+2026-12-19T09:12:05.693Z INFO  [reports] export started reportId=8849 user=bob@example.org rows=28136
+2026-12-19T09:12:06.251Z DEBUG [cache] ReportCache.set key=report:8849 size=50 ttl=none
+2026-12-19T09:12:29.500Z INFO  [metrics] rss=276MB heapUsed=171MB reportCacheEntries=50 activeJobs=1
+2026-12-19T09:12:55.233Z INFO  [reports] export started reportId=8850 user=meera.k@example.com rows=14672
+2026-12-19T09:12:56.052Z DEBUG [cache] ReportCache.set key=report:8850 size=51 ttl=none
+2026-12-19T09:12:59.500Z INFO  [metrics] rss=284MB heapUsed=176MB reportCacheEntries=51 activeJobs=0
+2026-12-19T09:13:04.163Z INFO  [reports] export started reportId=8851 user=meera.k@example.com rows=5441
+2026-12-19T09:13:04.740Z DEBUG [cache] ReportCache.set key=report:8851 size=52 ttl=none
+2026-12-19T09:13:29.500Z INFO  [metrics] rss=286MB heapUsed=177MB reportCacheEntries=52 activeJobs=3
+2026-12-19T09:13:54.794Z INFO  [reports] export started reportId=8852 user=meera.k@example.com rows=31018
+2026-12-19T09:13:55.429Z DEBUG [cache] ReportCache.set key=report:8852 size=53 ttl=none
+2026-12-19T09:13:59.500Z INFO  [metrics] rss=287MB heapUsed=178MB reportCacheEntries=53 activeJobs=3
+2026-12-19T09:14:07.573Z INFO  [reports] export started reportId=8854 user=carol.d@example.com rows=5584
+2026-12-19T09:14:07.913Z DEBUG [cache] ReportCache.set key=report:8854 size=55 ttl=none
+2026-12-19T09:14:12.061Z INFO  [reports] export started reportId=8853 user=carol.d@example.com rows=23083
+2026-12-19T09:14:12.718Z DEBUG [cache] ReportCache.set key=report:8853 size=54 ttl=none
+2026-12-19T09:14:23.064Z INFO  [reports] export started reportId=8855 user=carol.d@example.com rows=11989
+2026-12-19T09:14:23.401Z DEBUG [cache] ReportCache.set key=report:8855 size=56 ttl=none
+2026-12-19T09:14:29.500Z INFO  [metrics] rss=300MB heapUsed=186MB reportCacheEntries=56 activeJobs=3
+2026-12-19T09:14:31.823Z INFO  [reports] export started reportId=8857 user=bob@example.org rows=23794
+2026-12-19T09:14:32.538Z DEBUG [cache] ReportCache.set key=report:8857 size=58 ttl=none
+2026-12-19T09:14:34.996Z INFO  [reports] export started reportId=8856 user=meera.k@example.com rows=36818
+2026-12-19T09:14:35.458Z DEBUG [cache] ReportCache.set key=report:8856 size=57 ttl=none
+2026-12-19T09:14:47.633Z INFO  [reports] export started reportId=8858 user=alice@example.com rows=39140
+2026-12-19T09:14:48.229Z DEBUG [cache] ReportCache.set key=report:8858 size=59 ttl=none
+2026-12-19T09:14:59.500Z INFO  [metrics] rss=309MB heapUsed=192MB reportCacheEntries=59 activeJobs=2
+2026-12-19T09:15:01.360Z INFO  [reports] export started reportId=8861 user=bob@example.org rows=30869
+2026-12-19T09:15:02.041Z DEBUG [cache] ReportCache.set key=report:8861 size=62 ttl=none
+2026-12-19T09:15:13.710Z INFO  [reports] export started reportId=8860 user=dev.patel@example.net rows=34508
+2026-12-19T09:15:13.921Z DEBUG [cache] ReportCache.set key=report:8860 size=61 ttl=none
+2026-12-19T09:15:24.066Z INFO  [reports] export started reportId=8859 user=dev.patel@example.net rows=10988
+2026-12-19T09:15:24.403Z DEBUG [cache] ReportCache.set key=report:8859 size=60 ttl=none
+2026-12-19T09:15:29.500Z INFO  [metrics] rss=317MB heapUsed=197MB reportCacheEntries=62 activeJobs=1
+2026-12-19T09:15:33.423Z INFO  [reports] export started reportId=8863 user=carol.d@example.com rows=5238
+2026-12-19T09:15:34.107Z DEBUG [cache] ReportCache.set key=report:8863 size=64 ttl=none
+2026-12-19T09:15:35.604Z INFO  [reports] export started reportId=8862 user=carol.d@example.com rows=11412
+2026-12-19T09:15:36.406Z DEBUG [cache] ReportCache.set key=report:8862 size=63 ttl=none
+2026-12-19T09:15:37.048Z INFO  [reports] export started reportId=8864 user=alice@example.com rows=8840
+2026-12-19T09:15:37.922Z DEBUG [cache] ReportCache.set key=report:8864 size=65 ttl=none
+2026-12-19T09:15:59.500Z INFO  [metrics] rss=324MB heapUsed=201MB reportCacheEntries=65 activeJobs=3
+2026-12-19T09:16:06.252Z INFO  [reports] export started reportId=8865 user=dev.patel@example.net rows=31900
+2026-12-19T09:16:06.836Z DEBUG [cache] ReportCache.set key=report:8865 size=66 ttl=none
+2026-12-19T09:16:26.909Z INFO  [reports] export started reportId=8866 user=meera.k@example.com rows=7591
+2026-12-19T09:16:27.469Z DEBUG [cache] ReportCache.set key=report:8866 size=67 ttl=none
+2026-12-19T09:16:29.500Z INFO  [metrics] rss=335MB heapUsed=208MB reportCacheEntries=67 activeJobs=0
+2026-12-19T09:16:43.570Z INFO  [reports] export started reportId=8869 user=carol.d@example.com rows=12123
+2026-12-19T09:16:44.348Z DEBUG [cache] ReportCache.set key=report:8869 size=70 ttl=none
+2026-12-19T09:16:56.048Z INFO  [reports] export started reportId=8867 user=meera.k@example.com rows=38254
+2026-12-19T09:16:56.664Z INFO  [reports] export started reportId=8868 user=alice@example.com rows=9283
+2026-12-19T09:16:56.841Z DEBUG [cache] ReportCache.set key=report:8867 size=68 ttl=none
+2026-12-19T09:16:57.285Z DEBUG [cache] ReportCache.set key=report:8868 size=69 ttl=none
+2026-12-19T09:16:59.500Z INFO  [metrics] rss=340MB heapUsed=211MB reportCacheEntries=70 activeJobs=2
+2026-12-19T09:17:07.029Z INFO  [reports] export started reportId=8870 user=meera.k@example.com rows=12837
+2026-12-19T09:17:07.468Z DEBUG [cache] ReportCache.set key=report:8870 size=71 ttl=none
+2026-12-19T09:17:29.500Z INFO  [metrics] rss=343MB heapUsed=213MB reportCacheEntries=71 activeJobs=0
+2026-12-19T09:17:34.357Z INFO  [reports] export started reportId=8871 user=meera.k@example.com rows=35678
+2026-12-19T09:17:34.591Z DEBUG [cache] ReportCache.set key=report:8871 size=72 ttl=none
+2026-12-19T09:17:59.500Z INFO  [metrics] rss=351MB heapUsed=218MB reportCacheEntries=72 activeJobs=0
+2026-12-19T09:18:04.592Z INFO  [reports] export started reportId=8872 user=bob@example.org rows=23878
+2026-12-19T09:18:05.377Z DEBUG [cache] ReportCache.set key=report:8872 size=73 ttl=none
+2026-12-19T09:18:22.235Z INFO  [reports] export started reportId=8873 user=alice@example.com rows=34423
+2026-12-19T09:18:22.660Z DEBUG [cache] ReportCache.set key=report:8873 size=74 ttl=none
+2026-12-19T09:18:29.500Z INFO  [metrics] rss=356MB heapUsed=221MB reportCacheEntries=74 activeJobs=0
+2026-12-19T09:18:40.864Z INFO  [reports] export started reportId=8874 user=dev.patel@example.net rows=6785
+2026-12-19T09:18:41.727Z DEBUG [cache] ReportCache.set key=report:8874 size=75 ttl=none
+2026-12-19T09:18:49.874Z INFO  [reports] export started reportId=8876 user=dev.patel@example.net rows=15276
+2026-12-19T09:18:50.394Z DEBUG [cache] ReportCache.set key=report:8876 size=77 ttl=none
+2026-12-19T09:18:50.783Z INFO  [reports] export started reportId=8875 user=carol.d@example.com rows=19394
+2026-12-19T09:18:51.611Z DEBUG [cache] ReportCache.set key=report:8875 size=76 ttl=none
+2026-12-19T09:18:59.500Z INFO  [metrics] rss=366MB heapUsed=227MB reportCacheEntries=77 activeJobs=3
+2026-12-19T09:19:13.150Z INFO  [reports] export started reportId=8877 user=bob@example.org rows=5069
+2026-12-19T09:19:13.556Z DEBUG [cache] ReportCache.set key=report:8877 size=78 ttl=none
+2026-12-19T09:19:29.500Z INFO  [metrics] rss=366MB heapUsed=227MB reportCacheEntries=78 activeJobs=0
+2026-12-19T09:19:33.769Z INFO  [reports] export started reportId=8878 user=dev.patel@example.net rows=22029
+2026-12-19T09:19:34.009Z DEBUG [cache] ReportCache.set key=report:8878 size=79 ttl=none
+2026-12-19T09:19:59.500Z INFO  [metrics] rss=370MB heapUsed=229MB reportCacheEntries=79 activeJobs=1
+2026-12-19T09:20:22.954Z INFO  [reports] export started reportId=8879 user=dev.patel@example.net rows=27915
+2026-12-19T09:20:23.541Z DEBUG [cache] ReportCache.set key=report:8879 size=80 ttl=none
+2026-12-19T09:20:29.500Z INFO  [metrics] rss=374MB heapUsed=232MB reportCacheEntries=80 activeJobs=0
+2026-12-19T09:20:43.571Z INFO  [reports] export started reportId=8881 user=meera.k@example.com rows=4816
+2026-12-19T09:20:43.884Z DEBUG [cache] ReportCache.set key=report:8881 size=82 ttl=none
+2026-12-19T09:20:51.183Z INFO  [reports] export started reportId=8880 user=dev.patel@example.net rows=8482
+2026-12-19T09:20:51.623Z DEBUG [cache] ReportCache.set key=report:8880 size=81 ttl=none
+2026-12-19T09:20:59.500Z INFO  [metrics] rss=379MB heapUsed=235MB reportCacheEntries=82 activeJobs=3
+2026-12-19T09:21:16.905Z INFO  [reports] export started reportId=8882 user=meera.k@example.com rows=20975
+2026-12-19T09:21:17.465Z DEBUG [cache] ReportCache.set key=report:8882 size=83 ttl=none
+2026-12-19T09:21:29.500Z INFO  [metrics] rss=386MB heapUsed=239MB reportCacheEntries=83 activeJobs=1
+2026-12-19T09:21:30.999Z INFO  [reports] export started reportId=8885 user=bob@example.org rows=29534
+2026-12-19T09:21:31.305Z DEBUG [cache] ReportCache.set key=report:8885 size=86 ttl=none
+2026-12-19T09:21:34.888Z INFO  [reports] export started reportId=8884 user=meera.k@example.com rows=17537
+2026-12-19T09:21:35.604Z DEBUG [cache] ReportCache.set key=report:8884 size=85 ttl=none
+2026-12-19T09:21:44.422Z INFO  [reports] export started reportId=8883 user=meera.k@example.com rows=14846
+2026-12-19T09:21:45.199Z DEBUG [cache] ReportCache.set key=report:8883 size=84 ttl=none
+2026-12-19T09:21:59.500Z INFO  [metrics] rss=391MB heapUsed=242MB reportCacheEntries=86 activeJobs=1
+2026-12-19T09:22:12.895Z INFO  [reports] export started reportId=8886 user=meera.k@example.com rows=8666
+2026-12-19T09:22:13.484Z DEBUG [cache] ReportCache.set key=report:8886 size=87 ttl=none
+2026-12-19T09:22:21.906Z INFO  [reports] export started reportId=8887 user=alice@example.com rows=33359
+2026-12-19T09:22:22.153Z INFO  [reports] export started reportId=8888 user=meera.k@example.com rows=27379
+2026-12-19T09:22:22.500Z DEBUG [cache] ReportCache.set key=report:8887 size=88 ttl=none
+2026-12-19T09:22:22.927Z DEBUG [cache] ReportCache.set key=report:8888 size=89 ttl=none
+2026-12-19T09:22:29.500Z INFO  [metrics] rss=402MB heapUsed=249MB reportCacheEntries=89 activeJobs=3
+2026-12-19T09:22:43.792Z INFO  [reports] export started reportId=8891 user=carol.d@example.com rows=28924
+2026-12-19T09:22:44.682Z DEBUG [cache] ReportCache.set key=report:8891 size=92 ttl=none
+2026-12-19T09:22:46.279Z INFO  [reports] export started reportId=8889 user=alice@example.com rows=31301
+2026-12-19T09:22:46.720Z DEBUG [cache] ReportCache.set key=report:8889 size=90 ttl=none
+2026-12-19T09:22:52.591Z INFO  [reports] export started reportId=8890 user=carol.d@example.com rows=2902
+2026-12-19T09:22:52.816Z DEBUG [cache] ReportCache.set key=report:8890 size=91 ttl=none
+2026-12-19T09:22:59.500Z INFO  [metrics] rss=415MB heapUsed=257MB reportCacheEntries=92 activeJobs=0
+2026-12-19T09:23:01.992Z INFO  [reports] export started reportId=8892 user=bob@example.org rows=24452
+2026-12-19T09:23:02.448Z DEBUG [cache] ReportCache.set key=report:8892 size=93 ttl=none
+2026-12-19T09:23:14.792Z INFO  [reports] export started reportId=8893 user=bob@example.org rows=30754
+2026-12-19T09:23:15.167Z DEBUG [cache] ReportCache.set key=report:8893 size=94 ttl=none
+2026-12-19T09:23:29.500Z INFO  [metrics] rss=420MB heapUsed=260MB reportCacheEntries=94 activeJobs=3
+2026-12-19T09:23:49.099Z INFO  [reports] export started reportId=8894 user=bob@example.org rows=33597
+2026-12-19T09:23:49.902Z DEBUG [cache] ReportCache.set key=report:8894 size=95 ttl=none
+2026-12-19T09:23:59.500Z INFO  [metrics] rss=420MB heapUsed=260MB reportCacheEntries=95 activeJobs=1
+2026-12-19T09:24:17.104Z INFO  [reports] export started reportId=8895 user=carol.d@example.com rows=37545
+2026-12-19T09:24:17.809Z DEBUG [cache] ReportCache.set key=report:8895 size=96 ttl=none
+2026-12-19T09:24:22.800Z INFO  [reports] export started reportId=8896 user=dev.patel@example.net rows=4818
+2026-12-19T09:24:23.486Z DEBUG [cache] ReportCache.set key=report:8896 size=97 ttl=none
+2026-12-19T09:24:29.500Z INFO  [metrics] rss=426MB heapUsed=264MB reportCacheEntries=97 activeJobs=1
+2026-12-19T09:24:46.206Z INFO  [reports] export started reportId=8898 user=carol.d@example.com rows=38902
+2026-12-19T09:24:46.414Z DEBUG [cache] ReportCache.set key=report:8898 size=99 ttl=none
+2026-12-19T09:24:47.520Z INFO  [reports] export started reportId=8897 user=bob@example.org rows=26806
+2026-12-19T09:24:47.932Z DEBUG [cache] ReportCache.set key=report:8897 size=98 ttl=none
+2026-12-19T09:24:59.500Z INFO  [metrics] rss=434MB heapUsed=269MB reportCacheEntries=99 activeJobs=1
+2026-12-19T09:25:09.176Z INFO  [reports] export started reportId=8900 user=alice@example.com rows=13849
+2026-12-19T09:25:09.986Z DEBUG [cache] ReportCache.set key=report:8900 size=101 ttl=none
+2026-12-19T09:25:15.141Z INFO  [reports] export started reportId=8899 user=dev.patel@example.net rows=17205
+2026-12-19T09:25:16.033Z DEBUG [cache] ReportCache.set key=report:8899 size=100 ttl=none
+2026-12-19T09:25:22.299Z INFO  [reports] export started reportId=8901 user=dev.patel@example.net rows=36753
+2026-12-19T09:25:22.970Z DEBUG [cache] ReportCache.set key=report:8901 size=102 ttl=none
+2026-12-19T09:25:29.500Z INFO  [metrics] rss=444MB heapUsed=275MB reportCacheEntries=102 activeJobs=1
+2026-12-19T09:25:29.600Z WARN  [metrics] memory pressure: rss=444MB of 512MB limit
+2026-12-19T09:25:45.748Z INFO  [reports] export started reportId=8903 user=bob@example.org rows=15786
+2026-12-19T09:25:46.561Z DEBUG [cache] ReportCache.set key=report:8903 size=104 ttl=none
+2026-12-19T09:25:48.981Z INFO  [reports] export started reportId=8904 user=alice@example.com rows=15455
+2026-12-19T09:25:49.524Z DEBUG [cache] ReportCache.set key=report:8904 size=105 ttl=none
+2026-12-19T09:25:50.823Z INFO  [reports] export started reportId=8902 user=carol.d@example.com rows=7836
+2026-12-19T09:25:51.148Z DEBUG [cache] ReportCache.set key=report:8902 size=103 ttl=none
+2026-12-19T09:25:59.500Z INFO  [metrics] rss=454MB heapUsed=281MB reportCacheEntries=105 activeJobs=2
+2026-12-19T09:25:59.600Z WARN  [metrics] memory pressure: rss=454MB of 512MB limit
+2026-12-19T09:26:13.496Z INFO  [reports] export started reportId=8905 user=bob@example.org rows=5361
+2026-12-19T09:26:14.299Z DEBUG [cache] ReportCache.set key=report:8905 size=106 ttl=none
+2026-12-19T09:26:18.724Z INFO  [reports] export started reportId=8906 user=carol.d@example.com rows=22722
+2026-12-19T09:26:19.372Z DEBUG [cache] ReportCache.set key=report:8906 size=107 ttl=none
+2026-12-19T09:26:29.500Z INFO  [metrics] rss=460MB heapUsed=285MB reportCacheEntries=107 activeJobs=0
+2026-12-19T09:26:29.600Z WARN  [metrics] memory pressure: rss=460MB of 512MB limit
+2026-12-19T09:26:38.302Z INFO  [reports] export started reportId=8909 user=alice@example.com rows=3680
+2026-12-19T09:26:38.949Z DEBUG [cache] ReportCache.set key=report:8909 size=110 ttl=none
+2026-12-19T09:26:49.539Z INFO  [reports] export started reportId=8908 user=meera.k@example.com rows=24562
+2026-12-19T09:26:50.162Z DEBUG [cache] ReportCache.set key=report:8908 size=109 ttl=none
+2026-12-19T09:26:56.744Z INFO  [reports] export started reportId=8907 user=carol.d@example.com rows=31738
+2026-12-19T09:26:57.391Z DEBUG [cache] ReportCache.set key=report:8907 size=108 ttl=none
+2026-12-19T09:26:59.500Z INFO  [metrics] rss=467MB heapUsed=290MB reportCacheEntries=110 activeJobs=1
+2026-12-19T09:26:59.600Z WARN  [metrics] memory pressure: rss=467MB of 512MB limit
+2026-12-19T09:27:02.539Z INFO  [reports] export started reportId=8910 user=bob@example.org rows=39431
+2026-12-19T09:27:03.243Z DEBUG [cache] ReportCache.set key=report:8910 size=111 ttl=none
+2026-12-19T09:27:12.965Z INFO  [reports] export started reportId=8911 user=meera.k@example.com rows=7774
+2026-12-19T09:27:13.857Z DEBUG [cache] ReportCache.set key=report:8911 size=112 ttl=none
+2026-12-19T09:27:29.500Z INFO  [metrics] rss=476MB heapUsed=295MB reportCacheEntries=112 activeJobs=1
+2026-12-19T09:27:29.600Z WARN  [metrics] memory pressure: rss=476MB of 512MB limit
+2026-12-19T09:27:32.810Z INFO  [reports] export started reportId=8914 user=bob@example.org rows=28776
+2026-12-19T09:27:33.440Z DEBUG [cache] ReportCache.set key=report:8914 size=115 ttl=none
+2026-12-19T09:27:34.492Z INFO  [reports] export started reportId=8912 user=dev.patel@example.net rows=31657
+2026-12-19T09:27:35.111Z DEBUG [cache] ReportCache.set key=report:8912 size=113 ttl=none
+2026-12-19T09:27:42.824Z INFO  [reports] export started reportId=8913 user=dev.patel@example.net rows=26109
+2026-12-19T09:27:43.487Z DEBUG [cache] ReportCache.set key=report:8913 size=114 ttl=none
+2026-12-19T09:27:59.500Z INFO  [metrics] rss=486MB heapUsed=301MB reportCacheEntries=115 activeJobs=2
+2026-12-19T09:27:59.600Z WARN  [metrics] memory pressure: rss=486MB of 512MB limit
+2026-12-19T09:28:09.041Z INFO  [reports] export started reportId=8916 user=carol.d@example.com rows=38262
+2026-12-19T09:28:09.579Z DEBUG [cache] ReportCache.set key=report:8916 size=117 ttl=none
+2026-12-19T09:28:21.010Z INFO  [reports] export started reportId=8915 user=dev.patel@example.net rows=20896
+2026-12-19T09:28:21.772Z DEBUG [cache] ReportCache.set key=report:8915 size=116 ttl=none
+2026-12-19T09:28:29.500Z INFO  [metrics] rss=494MB heapUsed=306MB reportCacheEntries=117 activeJobs=1
+2026-12-19T09:28:29.600Z WARN  [metrics] memory pressure: rss=494MB of 512MB limit
+2026-12-19T09:28:36.166Z INFO  [reports] export started reportId=8919 user=carol.d@example.com rows=2861
+2026-12-19T09:28:36.405Z DEBUG [cache] ReportCache.set key=report:8919 size=120 ttl=none
+2026-12-19T09:28:48.335Z INFO  [reports] export started reportId=8917 user=bob@example.org rows=32530
+2026-12-19T09:28:48.835Z DEBUG [cache] ReportCache.set key=report:8917 size=118 ttl=none
+2026-12-19T09:28:53.082Z INFO  [reports] export started reportId=8918 user=dev.patel@example.net rows=38749
+2026-12-19T09:28:53.584Z DEBUG [cache] ReportCache.set key=report:8918 size=119 ttl=none
+2026-12-19T09:28:59.500Z INFO  [metrics] rss=502MB heapUsed=311MB reportCacheEntries=120 activeJobs=2
+2026-12-19T09:28:59.900Z WARN  [gc] Mark-sweep 502.2 (512.0) -> 501.8 (512.0) MB, 412.3 / 0.0 ms (average mu = 0.121) allocation failure; scavenge might not succeed
+Dec 19 09:29:00 ip-10-0-2-15 kernel: [48211.552] Memory cgroup out of memory: Killed process 2301 (node) total-vm:1412312kB, anon-rss:536132kB, file-rss:0kB, shmem-rss:0kB
+Dec 19 09:29:00 ip-10-0-2-15 dockerd[812]: container shop-worker exited with code 137 (OOMKilled=true)
+2026-12-19T09:29:02.900Z INFO  [docker] restart policy: always, restarting shop-worker
+2026-12-19T09:29:03.400Z INFO  [boot] Starting shop-worker v2.13.4 pid=2302 memory_limit=512MB
+2026-12-19T09:29:03.440Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_298bd6979e70def4 REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T09:29:03.460Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T09:29:03.490Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T09:29:24.286Z INFO  [reports] export started reportId=8920 user=dev.patel@example.net rows=13860
+2026-12-19T09:29:24.499Z DEBUG [cache] ReportCache.set key=report:8920 size=1 ttl=none
+2026-12-19T09:29:33.400Z INFO  [metrics] rss=120MB heapUsed=74MB reportCacheEntries=1 activeJobs=1
+2026-12-19T09:29:42.255Z INFO  [reports] export started reportId=8921 user=meera.k@example.com rows=18158
+2026-12-19T09:29:42.533Z DEBUG [cache] ReportCache.set key=report:8921 size=2 ttl=none
+2026-12-19T09:30:03.400Z INFO  [metrics] rss=126MB heapUsed=78MB reportCacheEntries=2 activeJobs=3
+2026-12-19T09:30:07.033Z INFO  [reports] export started reportId=8922 user=carol.d@example.com rows=8283
+2026-12-19T09:30:07.551Z DEBUG [cache] ReportCache.set key=report:8922 size=3 ttl=none
+2026-12-19T09:30:33.400Z INFO  [metrics] rss=131MB heapUsed=81MB reportCacheEntries=3 activeJobs=1
+2026-12-19T09:30:38.730Z INFO  [reports] export started reportId=8923 user=carol.d@example.com rows=8752
+2026-12-19T09:30:39.069Z DEBUG [cache] ReportCache.set key=report:8923 size=4 ttl=none
+2026-12-19T09:31:03.400Z INFO  [metrics] rss=131MB heapUsed=81MB reportCacheEntries=4 activeJobs=2
+2026-12-19T09:31:16.232Z INFO  [reports] export started reportId=8924 user=bob@example.org rows=11536
+2026-12-19T09:31:16.440Z DEBUG [cache] ReportCache.set key=report:8924 size=5 ttl=none
+2026-12-19T09:31:33.400Z INFO  [metrics] rss=132MB heapUsed=82MB reportCacheEntries=5 activeJobs=0
+2026-12-19T09:31:54.406Z INFO  [reports] export started reportId=8925 user=bob@example.org rows=12064
+2026-12-19T09:31:54.765Z DEBUG [cache] ReportCache.set key=report:8925 size=6 ttl=none
+2026-12-19T09:31:58.593Z INFO  [reports] export started reportId=8926 user=alice@example.com rows=10564
+2026-12-19T09:31:59.353Z DEBUG [cache] ReportCache.set key=report:8926 size=7 ttl=none
+2026-12-19T09:32:03.400Z INFO  [metrics] rss=138MB heapUsed=86MB reportCacheEntries=7 activeJobs=1
+2026-12-19T09:32:08.474Z INFO  [reports] export started reportId=8928 user=dev.patel@example.net rows=27860
+2026-12-19T09:32:09.274Z DEBUG [cache] ReportCache.set key=report:8928 size=9 ttl=none
+2026-12-19T09:32:29.756Z INFO  [reports] export started reportId=8927 user=dev.patel@example.net rows=33802
+2026-12-19T09:32:30.011Z DEBUG [cache] ReportCache.set key=report:8927 size=8 ttl=none
+2026-12-19T09:32:33.400Z INFO  [metrics] rss=146MB heapUsed=91MB reportCacheEntries=9 activeJobs=1
+2026-12-19T09:32:43.534Z INFO  [reports] export started reportId=8929 user=bob@example.org rows=37303
+2026-12-19T09:32:43.952Z DEBUG [cache] ReportCache.set key=report:8929 size=10 ttl=none
+2026-12-19T09:32:58.546Z INFO  [reports] export started reportId=8930 user=meera.k@example.com rows=19341
+2026-12-19T09:32:58.776Z DEBUG [cache] ReportCache.set key=report:8930 size=11 ttl=none
+2026-12-19T09:33:03.400Z INFO  [metrics] rss=155MB heapUsed=96MB reportCacheEntries=11 activeJobs=2
+2026-12-19T09:33:26.617Z INFO  [reports] export started reportId=8931 user=carol.d@example.com rows=17237
+2026-12-19T09:33:27.142Z DEBUG [cache] ReportCache.set key=report:8931 size=12 ttl=none
+2026-12-19T09:33:29.258Z INFO  [reports] export started reportId=8932 user=dev.patel@example.net rows=33982
+2026-12-19T09:33:29.803Z DEBUG [cache] ReportCache.set key=report:8932 size=13 ttl=none
+2026-12-19T09:33:33.400Z INFO  [metrics] rss=162MB heapUsed=100MB reportCacheEntries=13 activeJobs=3
+2026-12-19T09:33:49.464Z INFO  [reports] export started reportId=8933 user=meera.k@example.com rows=22982
+2026-12-19T09:33:49.708Z DEBUG [cache] ReportCache.set key=report:8933 size=14 ttl=none
+2026-12-19T09:34:03.400Z INFO  [metrics] rss=163MB heapUsed=101MB reportCacheEntries=14 activeJobs=3
+2026-12-19T09:34:22.051Z INFO  [reports] export started reportId=8934 user=carol.d@example.com rows=6213
+2026-12-19T09:34:22.919Z DEBUG [cache] ReportCache.set key=report:8934 size=15 ttl=none
+2026-12-19T09:34:33.400Z INFO  [metrics] rss=169MB heapUsed=105MB reportCacheEntries=15 activeJobs=2
+2026-12-19T09:34:57.967Z INFO  [reports] export started reportId=8936 user=carol.d@example.com rows=3574
+2026-12-19T09:34:58.511Z INFO  [reports] export started reportId=8935 user=alice@example.com rows=22360
+2026-12-19T09:34:58.827Z DEBUG [cache] ReportCache.set key=report:8936 size=17 ttl=none
+2026-12-19T09:34:59.339Z DEBUG [cache] ReportCache.set key=report:8935 size=16 ttl=none
+2026-12-19T09:35:03.400Z INFO  [metrics] rss=170MB heapUsed=105MB reportCacheEntries=17 activeJobs=3
+2026-12-19T09:35:05.675Z INFO  [reports] export started reportId=8938 user=dev.patel@example.net rows=12226
+2026-12-19T09:35:06.530Z DEBUG [cache] ReportCache.set key=report:8938 size=19 ttl=none
+2026-12-19T09:35:27.453Z INFO  [reports] export started reportId=8937 user=carol.d@example.com rows=34515
+2026-12-19T09:35:27.977Z DEBUG [cache] ReportCache.set key=report:8937 size=18 ttl=none
+2026-12-19T09:35:29.519Z INFO  [reports] export started reportId=8939 user=dev.patel@example.net rows=20966
+2026-12-19T09:35:30.196Z DEBUG [cache] ReportCache.set key=report:8939 size=20 ttl=none
+2026-12-19T09:35:33.400Z INFO  [metrics] rss=182MB heapUsed=113MB reportCacheEntries=20 activeJobs=1
+2026-12-19T09:35:36.720Z INFO  [reports] export started reportId=8940 user=meera.k@example.com rows=29133
+2026-12-19T09:35:37.447Z DEBUG [cache] ReportCache.set key=report:8940 size=21 ttl=none
+2026-12-19T09:35:44.157Z INFO  [reports] export started reportId=8942 user=carol.d@example.com rows=16890
+2026-12-19T09:35:44.767Z DEBUG [cache] ReportCache.set key=report:8942 size=23 ttl=none
+2026-12-19T09:36:00.142Z INFO  [reports] export started reportId=8941 user=dev.patel@example.net rows=37876
+2026-12-19T09:36:00.356Z DEBUG [cache] ReportCache.set key=report:8941 size=22 ttl=none
+2026-12-19T09:36:03.400Z INFO  [metrics] rss=191MB heapUsed=118MB reportCacheEntries=23 activeJobs=3
+2026-12-19T09:36:09.210Z INFO  [reports] export started reportId=8944 user=carol.d@example.com rows=11537
+2026-12-19T09:36:10.048Z DEBUG [cache] ReportCache.set key=report:8944 size=25 ttl=none
+2026-12-19T09:36:17.976Z INFO  [reports] export started reportId=8943 user=bob@example.org rows=33820
+2026-12-19T09:36:18.589Z DEBUG [cache] ReportCache.set key=report:8943 size=24 ttl=none
+2026-12-19T09:36:27.254Z INFO  [reports] export started reportId=8945 user=bob@example.org rows=27806
+2026-12-19T09:36:27.765Z DEBUG [cache] ReportCache.set key=report:8945 size=26 ttl=none
+2026-12-19T09:36:33.400Z INFO  [metrics] rss=202MB heapUsed=125MB reportCacheEntries=26 activeJobs=1
+2026-12-19T09:36:47.968Z INFO  [reports] export started reportId=8946 user=carol.d@example.com rows=25183
+2026-12-19T09:36:48.279Z DEBUG [cache] ReportCache.set key=report:8946 size=27 ttl=none
+2026-12-19T09:36:51.653Z INFO  [reports] export started reportId=8948 user=alice@example.com rows=13952
+2026-12-19T09:36:51.883Z DEBUG [cache] ReportCache.set key=report:8948 size=29 ttl=none
+2026-12-19T09:36:54.499Z INFO  [reports] export started reportId=8947 user=meera.k@example.com rows=30110
+2026-12-19T09:36:55.258Z DEBUG [cache] ReportCache.set key=report:8947 size=28 ttl=none
+2026-12-19T09:37:03.400Z INFO  [metrics] rss=210MB heapUsed=130MB reportCacheEntries=29 activeJobs=0
+2026-12-19T09:37:17.132Z INFO  [reports] export started reportId=8949 user=bob@example.org rows=21922
+2026-12-19T09:37:17.967Z DEBUG [cache] ReportCache.set key=report:8949 size=30 ttl=none
+2026-12-19T09:37:22.854Z INFO  [reports] export started reportId=8950 user=alice@example.com rows=18474
+2026-12-19T09:37:23.197Z DEBUG [cache] ReportCache.set key=report:8950 size=31 ttl=none
+2026-12-19T09:37:25.616Z INFO  [reports] export started reportId=8951 user=meera.k@example.com rows=28431
+2026-12-19T09:37:25.875Z DEBUG [cache] ReportCache.set key=report:8951 size=32 ttl=none
+2026-12-19T09:37:33.400Z INFO  [metrics] rss=221MB heapUsed=137MB reportCacheEntries=32 activeJobs=2
+2026-12-19T09:37:46.295Z INFO  [reports] export started reportId=8952 user=meera.k@example.com rows=3537
+2026-12-19T09:37:46.827Z DEBUG [cache] ReportCache.set key=report:8952 size=33 ttl=none
+2026-12-19T09:37:57.214Z INFO  [reports] export started reportId=8953 user=carol.d@example.com rows=20486
+2026-12-19T09:37:57.531Z DEBUG [cache] ReportCache.set key=report:8953 size=34 ttl=none
+2026-12-19T09:38:03.400Z INFO  [metrics] rss=227MB heapUsed=141MB reportCacheEntries=34 activeJobs=0
+2026-12-19T09:38:05.299Z INFO  [reports] export started reportId=8955 user=carol.d@example.com rows=29334
+2026-12-19T09:38:06.103Z DEBUG [cache] ReportCache.set key=report:8955 size=36 ttl=none
+2026-12-19T09:38:12.286Z INFO  [reports] export started reportId=8954 user=alice@example.com rows=36007
+2026-12-19T09:38:12.787Z DEBUG [cache] ReportCache.set key=report:8954 size=35 ttl=none
+2026-12-19T09:38:33.400Z INFO  [metrics] rss=230MB heapUsed=143MB reportCacheEntries=36 activeJobs=3
+2026-12-19T09:38:34.843Z INFO  [reports] export started reportId=8956 user=alice@example.com rows=9540
+2026-12-19T09:38:35.508Z INFO  [reports] export started reportId=8958 user=carol.d@example.com rows=30500
+2026-12-19T09:38:35.542Z DEBUG [cache] ReportCache.set key=report:8956 size=37 ttl=none
+2026-12-19T09:38:35.738Z DEBUG [cache] ReportCache.set key=report:8958 size=39 ttl=none
+2026-12-19T09:38:38.777Z INFO  [reports] export started reportId=8957 user=bob@example.org rows=5096
+2026-12-19T09:38:39.104Z DEBUG [cache] ReportCache.set key=report:8957 size=38 ttl=none
+2026-12-19T09:39:03.400Z INFO  [metrics] rss=245MB heapUsed=152MB reportCacheEntries=39 activeJobs=2
+2026-12-19T09:39:08.327Z INFO  [reports] export started reportId=8960 user=meera.k@example.com rows=10788
+2026-12-19T09:39:09.038Z DEBUG [cache] ReportCache.set key=report:8960 size=41 ttl=none
+2026-12-19T09:39:23.122Z INFO  [reports] export started reportId=8959 user=alice@example.com rows=35993
+2026-12-19T09:39:23.793Z DEBUG [cache] ReportCache.set key=report:8959 size=40 ttl=none
+2026-12-19T09:39:26.114Z INFO  [reports] export started reportId=8961 user=meera.k@example.com rows=29035
+2026-12-19T09:39:26.915Z DEBUG [cache] ReportCache.set key=report:8961 size=42 ttl=none
+2026-12-19T09:39:33.400Z INFO  [metrics] rss=253MB heapUsed=157MB reportCacheEntries=42 activeJobs=0
+2026-12-19T09:39:49.222Z INFO  [reports] export started reportId=8963 user=bob@example.org rows=30878
+2026-12-19T09:39:49.832Z INFO  [reports] export started reportId=8962 user=dev.patel@example.net rows=33282
+2026-12-19T09:39:50.087Z DEBUG [cache] ReportCache.set key=report:8963 size=44 ttl=none
+2026-12-19T09:39:50.643Z DEBUG [cache] ReportCache.set key=report:8962 size=43 ttl=none
+2026-12-19T09:39:59.266Z INFO  [reports] export started reportId=8964 user=carol.d@example.com rows=16461
+2026-12-19T09:39:59.787Z DEBUG [cache] ReportCache.set key=report:8964 size=45 ttl=none
+2026-12-19T09:40:03.400Z INFO  [metrics] rss=262MB heapUsed=162MB reportCacheEntries=45 activeJobs=0
+2026-12-19T09:40:10.264Z INFO  [reports] export started reportId=8965 user=dev.patel@example.net rows=23644
+2026-12-19T09:40:11.151Z DEBUG [cache] ReportCache.set key=report:8965 size=46 ttl=none
+2026-12-19T09:40:33.400Z INFO  [metrics] rss=266MB heapUsed=165MB reportCacheEntries=46 activeJobs=1
+2026-12-19T09:40:43.768Z INFO  [reports] export started reportId=8967 user=dev.patel@example.net rows=26180
+2026-12-19T09:40:44.006Z DEBUG [cache] ReportCache.set key=report:8967 size=48 ttl=none
+2026-12-19T09:40:55.781Z INFO  [reports] export started reportId=8966 user=dev.patel@example.net rows=27473
+2026-12-19T09:40:56.031Z DEBUG [cache] ReportCache.set key=report:8966 size=47 ttl=none
+2026-12-19T09:41:03.400Z INFO  [metrics] rss=273MB heapUsed=169MB reportCacheEntries=48 activeJobs=2
+2026-12-19T09:41:15.848Z INFO  [reports] export started reportId=8969 user=dev.patel@example.net rows=18808
+2026-12-19T09:41:16.581Z DEBUG [cache] ReportCache.set key=report:8969 size=50 ttl=none
+2026-12-19T09:41:18.960Z INFO  [reports] export started reportId=8968 user=dev.patel@example.net rows=19894
+2026-12-19T09:41:19.734Z DEBUG [cache] ReportCache.set key=report:8968 size=49 ttl=none
+2026-12-19T09:41:25.125Z INFO  [reports] export started reportId=8970 user=alice@example.com rows=13438
+2026-12-19T09:41:25.954Z DEBUG [cache] ReportCache.set key=report:8970 size=51 ttl=none
+2026-12-19T09:41:33.400Z INFO  [metrics] rss=282MB heapUsed=175MB reportCacheEntries=51 activeJobs=1
+2026-12-19T09:41:47.153Z INFO  [reports] export started reportId=8972 user=bob@example.org rows=7108
+2026-12-19T09:41:47.570Z DEBUG [cache] ReportCache.set key=report:8972 size=53 ttl=none
+2026-12-19T09:41:54.098Z INFO  [reports] export started reportId=8971 user=dev.patel@example.net rows=28060
+2026-12-19T09:41:54.995Z DEBUG [cache] ReportCache.set key=report:8971 size=52 ttl=none
+2026-12-19T09:42:03.400Z INFO  [metrics] rss=287MB heapUsed=178MB reportCacheEntries=53 activeJobs=0
+2026-12-19T09:42:13.310Z INFO  [reports] export started reportId=8973 user=meera.k@example.com rows=12319
+2026-12-19T09:42:14.106Z DEBUG [cache] ReportCache.set key=report:8973 size=54 ttl=none
+2026-12-19T09:42:33.400Z INFO  [metrics] rss=294MB heapUsed=182MB reportCacheEntries=54 activeJobs=3
+2026-12-19T09:42:37.800Z INFO  [reports] export started reportId=8974 user=dev.patel@example.net rows=26131
+2026-12-19T09:42:38.524Z DEBUG [cache] ReportCache.set key=report:8974 size=55 ttl=none
+2026-12-19T09:42:49.893Z INFO  [reports] export started reportId=8975 user=carol.d@example.com rows=13690
+2026-12-19T09:42:50.655Z DEBUG [cache] ReportCache.set key=report:8975 size=56 ttl=none
+2026-12-19T09:43:03.400Z INFO  [metrics] rss=299MB heapUsed=185MB reportCacheEntries=56 activeJobs=1
+2026-12-19T09:43:17.068Z INFO  [reports] export started reportId=8976 user=alice@example.com rows=5338
+2026-12-19T09:43:17.341Z DEBUG [cache] ReportCache.set key=report:8976 size=57 ttl=none
+2026-12-19T09:43:33.400Z INFO  [metrics] rss=302MB heapUsed=187MB reportCacheEntries=57 activeJobs=3
+2026-12-19T09:43:49.431Z INFO  [reports] export started reportId=8977 user=carol.d@example.com rows=15120
+2026-12-19T09:43:49.769Z DEBUG [cache] ReportCache.set key=report:8977 size=58 ttl=none
+2026-12-19T09:44:03.400Z INFO  [metrics] rss=301MB heapUsed=187MB reportCacheEntries=58 activeJobs=0
+2026-12-19T09:44:04.666Z INFO  [reports] export started reportId=8978 user=alice@example.com rows=33654
+2026-12-19T09:44:05.340Z DEBUG [cache] ReportCache.set key=report:8978 size=59 ttl=none
+2026-12-19T09:44:12.365Z INFO  [reports] export started reportId=8980 user=carol.d@example.com rows=21270
+2026-12-19T09:44:13.035Z DEBUG [cache] ReportCache.set key=report:8980 size=61 ttl=none
+2026-12-19T09:44:16.089Z INFO  [reports] export started reportId=8979 user=alice@example.com rows=15612
+2026-12-19T09:44:16.395Z DEBUG [cache] ReportCache.set key=report:8979 size=60 ttl=none
+2026-12-19T09:44:33.400Z INFO  [metrics] rss=310MB heapUsed=192MB reportCacheEntries=61 activeJobs=3
+2026-12-19T09:44:44.484Z INFO  [reports] export started reportId=8981 user=meera.k@example.com rows=27241
+2026-12-19T09:44:44.685Z DEBUG [cache] ReportCache.set key=report:8981 size=62 ttl=none
+2026-12-19T09:45:03.400Z INFO  [metrics] rss=313MB heapUsed=194MB reportCacheEntries=62 activeJobs=0
+2026-12-19T09:45:07.345Z INFO  [reports] export started reportId=8983 user=alice@example.com rows=17819
+2026-12-19T09:45:07.655Z DEBUG [cache] ReportCache.set key=report:8983 size=64 ttl=none
+2026-12-19T09:45:24.109Z INFO  [reports] export started reportId=8982 user=alice@example.com rows=24974
+2026-12-19T09:45:24.860Z DEBUG [cache] ReportCache.set key=report:8982 size=63 ttl=none
+2026-12-19T09:45:33.400Z INFO  [metrics] rss=324MB heapUsed=201MB reportCacheEntries=64 activeJobs=3
+2026-12-19T09:45:37.526Z INFO  [reports] export started reportId=8985 user=carol.d@example.com rows=5373
+2026-12-19T09:45:37.912Z DEBUG [cache] ReportCache.set key=report:8985 size=66 ttl=none
+2026-12-19T09:46:00.819Z INFO  [reports] export started reportId=8984 user=dev.patel@example.net rows=10974
+2026-12-19T09:46:01.285Z DEBUG [cache] ReportCache.set key=report:8984 size=65 ttl=none
+2026-12-19T09:46:03.400Z INFO  [metrics] rss=326MB heapUsed=202MB reportCacheEntries=66 activeJobs=2
+2026-12-19T09:46:18.233Z INFO  [reports] export started reportId=8986 user=bob@example.org rows=10834
+2026-12-19T09:46:18.867Z DEBUG [cache] ReportCache.set key=report:8986 size=67 ttl=none
+2026-12-19T09:46:27.547Z INFO  [reports] export started reportId=8987 user=meera.k@example.com rows=8111
+2026-12-19T09:46:28.313Z DEBUG [cache] ReportCache.set key=report:8987 size=68 ttl=none
+2026-12-19T09:46:33.400Z INFO  [metrics] rss=333MB heapUsed=206MB reportCacheEntries=68 activeJobs=2
+2026-12-19T09:46:56.759Z INFO  [reports] export started reportId=8988 user=bob@example.org rows=34072
+2026-12-19T09:46:57.242Z DEBUG [cache] ReportCache.set key=report:8988 size=69 ttl=none
+2026-12-19T09:47:03.400Z INFO  [metrics] rss=338MB heapUsed=210MB reportCacheEntries=69 activeJobs=0
+2026-12-19T09:47:05.123Z INFO  [reports] export started reportId=8990 user=carol.d@example.com rows=14763
+2026-12-19T09:47:05.764Z DEBUG [cache] ReportCache.set key=report:8990 size=71 ttl=none
+2026-12-19T09:47:11.293Z INFO  [reports] export started reportId=8989 user=bob@example.org rows=32873
+2026-12-19T09:47:11.901Z DEBUG [cache] ReportCache.set key=report:8989 size=70 ttl=none
+2026-12-19T09:47:26.114Z INFO  [reports] export started reportId=8991 user=alice@example.com rows=36119
+2026-12-19T09:47:26.843Z DEBUG [cache] ReportCache.set key=report:8991 size=72 ttl=none
+2026-12-19T09:47:30.000Z ERROR [mailer] ECONNRESET smtp.example.com:587 (will retry in 60s)
+2026-12-19T09:47:33.400Z INFO  [metrics] rss=349MB heapUsed=216MB reportCacheEntries=72 activeJobs=2
+2026-12-19T09:47:37.862Z INFO  [reports] export started reportId=8992 user=alice@example.com rows=28603
+2026-12-19T09:47:38.193Z DEBUG [cache] ReportCache.set key=report:8992 size=73 ttl=none
+2026-12-19T09:47:39.769Z INFO  [reports] export started reportId=8993 user=alice@example.com rows=6398
+2026-12-19T09:47:40.493Z DEBUG [cache] ReportCache.set key=report:8993 size=74 ttl=none
+2026-12-19T09:47:45.259Z INFO  [reports] export started reportId=8994 user=carol.d@example.com rows=15328
+2026-12-19T09:47:46.119Z DEBUG [cache] ReportCache.set key=report:8994 size=75 ttl=none
+2026-12-19T09:48:03.400Z INFO  [metrics] rss=358MB heapUsed=222MB reportCacheEntries=75 activeJobs=1
+2026-12-19T09:48:16.810Z INFO  [reports] export started reportId=8995 user=dev.patel@example.net rows=19128
+2026-12-19T09:48:17.665Z DEBUG [cache] ReportCache.set key=report:8995 size=76 ttl=none
+2026-12-19T09:48:33.400Z INFO  [metrics] rss=363MB heapUsed=225MB reportCacheEntries=76 activeJobs=1
+2026-12-19T09:48:45.390Z INFO  [reports] export started reportId=8997 user=alice@example.com rows=16946
+2026-12-19T09:48:46.194Z DEBUG [cache] ReportCache.set key=report:8997 size=78 ttl=none
+2026-12-19T09:48:55.789Z INFO  [reports] export started reportId=8996 user=alice@example.com rows=16884
+2026-12-19T09:48:56.270Z DEBUG [cache] ReportCache.set key=report:8996 size=77 ttl=none
+2026-12-19T09:48:59.874Z INFO  [reports] export started reportId=8998 user=dev.patel@example.net rows=3854
+2026-12-19T09:49:00.266Z DEBUG [cache] ReportCache.set key=report:8998 size=79 ttl=none
+2026-12-19T09:49:03.400Z INFO  [metrics] rss=371MB heapUsed=230MB reportCacheEntries=79 activeJobs=1
+2026-12-19T09:49:14.639Z INFO  [reports] export started reportId=9001 user=bob@example.org rows=17590
+2026-12-19T09:49:15.052Z DEBUG [cache] ReportCache.set key=report:9001 size=82 ttl=none
+2026-12-19T09:49:21.735Z INFO  [reports] export started reportId=9000 user=bob@example.org rows=15651
+2026-12-19T09:49:22.454Z DEBUG [cache] ReportCache.set key=report:9000 size=81 ttl=none
+2026-12-19T09:49:28.569Z INFO  [reports] export started reportId=8999 user=alice@example.com rows=19363
+2026-12-19T09:49:29.273Z DEBUG [cache] ReportCache.set key=report:8999 size=80 ttl=none
+2026-12-19T09:49:33.400Z INFO  [metrics] rss=379MB heapUsed=235MB reportCacheEntries=82 activeJobs=0
+2026-12-19T09:49:36.936Z INFO  [reports] export started reportId=9003 user=dev.patel@example.net rows=29030
+2026-12-19T09:49:37.579Z DEBUG [cache] ReportCache.set key=report:9003 size=84 ttl=none
+2026-12-19T09:49:43.607Z INFO  [reports] export started reportId=9002 user=meera.k@example.com rows=30655
+2026-12-19T09:49:44.224Z DEBUG [cache] ReportCache.set key=report:9002 size=83 ttl=none
+2026-12-19T09:49:49.519Z INFO  [reports] export started reportId=9004 user=meera.k@example.com rows=14714
+2026-12-19T09:49:50.086Z DEBUG [cache] ReportCache.set key=report:9004 size=85 ttl=none
+2026-12-19T09:50:03.400Z INFO  [metrics] rss=393MB heapUsed=244MB reportCacheEntries=85 activeJobs=0
+2026-12-19T09:50:19.657Z INFO  [reports] export started reportId=9006 user=meera.k@example.com rows=23941
+2026-12-19T09:50:19.968Z DEBUG [cache] ReportCache.set key=report:9006 size=87 ttl=none
+2026-12-19T09:50:28.864Z INFO  [reports] export started reportId=9005 user=dev.patel@example.net rows=7268
+2026-12-19T09:50:29.637Z DEBUG [cache] ReportCache.set key=report:9005 size=86 ttl=none
+2026-12-19T09:50:33.400Z INFO  [metrics] rss=396MB heapUsed=246MB reportCacheEntries=87 activeJobs=1
+2026-12-19T09:50:43.604Z INFO  [reports] export started reportId=9008 user=meera.k@example.com rows=32094
+2026-12-19T09:50:44.292Z DEBUG [cache] ReportCache.set key=report:9008 size=89 ttl=none
+2026-12-19T09:50:46.140Z INFO  [reports] export started reportId=9007 user=meera.k@example.com rows=24831
+2026-12-19T09:50:46.514Z DEBUG [cache] ReportCache.set key=report:9007 size=88 ttl=none
+2026-12-19T09:51:03.400Z INFO  [metrics] rss=401MB heapUsed=249MB reportCacheEntries=89 activeJobs=1
+2026-12-19T09:51:11.583Z INFO  [reports] export started reportId=9009 user=dev.patel@example.net rows=39351
+2026-12-19T09:51:12.201Z DEBUG [cache] ReportCache.set key=report:9009 size=90 ttl=none
+2026-12-19T09:51:19.069Z INFO  [reports] export started reportId=9010 user=dev.patel@example.net rows=34289
+2026-12-19T09:51:19.859Z DEBUG [cache] ReportCache.set key=report:9010 size=91 ttl=none
+2026-12-19T09:51:33.400Z INFO  [metrics] rss=409MB heapUsed=254MB reportCacheEntries=91 activeJobs=2
+2026-12-19T09:51:40.131Z INFO  [reports] export started reportId=9011 user=dev.patel@example.net rows=15780
+2026-12-19T09:51:40.888Z DEBUG [cache] ReportCache.set key=report:9011 size=92 ttl=none
+2026-12-19T09:52:03.400Z INFO  [metrics] rss=413MB heapUsed=256MB reportCacheEntries=92 activeJobs=3
+2026-12-19T09:52:12.083Z INFO  [reports] export started reportId=9014 user=meera.k@example.com rows=11448
+2026-12-19T09:52:12.388Z DEBUG [cache] ReportCache.set key=report:9014 size=95 ttl=none
+2026-12-19T09:52:17.492Z INFO  [reports] export started reportId=9013 user=alice@example.com rows=36969
+2026-12-19T09:52:18.229Z DEBUG [cache] ReportCache.set key=report:9013 size=94 ttl=none
+2026-12-19T09:52:21.388Z INFO  [reports] export started reportId=9012 user=alice@example.com rows=21709
+2026-12-19T09:52:22.269Z DEBUG [cache] ReportCache.set key=report:9012 size=93 ttl=none
+2026-12-19T09:52:33.400Z INFO  [metrics] rss=420MB heapUsed=260MB reportCacheEntries=95 activeJobs=2
+2026-12-19T09:52:37.554Z INFO  [reports] export started reportId=9015 user=dev.patel@example.net rows=2960
+2026-12-19T09:52:37.908Z INFO  [reports] export started reportId=9017 user=meera.k@example.com rows=4582
+2026-12-19T09:52:38.048Z DEBUG [cache] ReportCache.set key=report:9015 size=96 ttl=none
+2026-12-19T09:52:38.147Z DEBUG [cache] ReportCache.set key=report:9017 size=98 ttl=none
+2026-12-19T09:52:41.867Z INFO  [reports] export started reportId=9016 user=alice@example.com rows=21498
+2026-12-19T09:52:42.309Z DEBUG [cache] ReportCache.set key=report:9016 size=97 ttl=none
+2026-12-19T09:53:03.400Z INFO  [metrics] rss=434MB heapUsed=269MB reportCacheEntries=98 activeJobs=2
+2026-12-19T09:53:08.748Z INFO  [reports] export started reportId=9019 user=bob@example.org rows=35255
+2026-12-19T09:53:09.580Z DEBUG [cache] ReportCache.set key=report:9019 size=100 ttl=none
+2026-12-19T09:53:11.640Z INFO  [reports] export started reportId=9020 user=bob@example.org rows=22350
+2026-12-19T09:53:11.854Z DEBUG [cache] ReportCache.set key=report:9020 size=101 ttl=none
+2026-12-19T09:53:24.528Z INFO  [reports] export started reportId=9018 user=carol.d@example.com rows=4492
+2026-12-19T09:53:24.948Z DEBUG [cache] ReportCache.set key=report:9018 size=99 ttl=none
+2026-12-19T09:53:33.400Z INFO  [metrics] rss=442MB heapUsed=274MB reportCacheEntries=101 activeJobs=0
+2026-12-19T09:53:33.500Z WARN  [metrics] memory pressure: rss=442MB of 512MB limit
+2026-12-19T09:53:35.307Z INFO  [reports] export started reportId=9022 user=dev.patel@example.net rows=39726
+2026-12-19T09:53:35.896Z DEBUG [cache] ReportCache.set key=report:9022 size=103 ttl=none
+2026-12-19T09:53:39.264Z INFO  [reports] export started reportId=9021 user=alice@example.com rows=22913
+2026-12-19T09:53:39.579Z DEBUG [cache] ReportCache.set key=report:9021 size=102 ttl=none
+2026-12-19T09:54:03.400Z INFO  [metrics] rss=449MB heapUsed=278MB reportCacheEntries=103 activeJobs=3
+2026-12-19T09:54:03.500Z WARN  [metrics] memory pressure: rss=449MB of 512MB limit
+2026-12-19T09:54:04.687Z INFO  [reports] export started reportId=9025 user=meera.k@example.com rows=5411
+2026-12-19T09:54:05.404Z DEBUG [cache] ReportCache.set key=report:9025 size=106 ttl=none
+2026-12-19T09:54:22.348Z INFO  [reports] export started reportId=9024 user=carol.d@example.com rows=39437
+2026-12-19T09:54:23.185Z DEBUG [cache] ReportCache.set key=report:9024 size=105 ttl=none
+2026-12-19T09:54:26.942Z INFO  [reports] export started reportId=9023 user=alice@example.com rows=29377
+2026-12-19T09:54:27.200Z DEBUG [cache] ReportCache.set key=report:9023 size=104 ttl=none
+2026-12-19T09:54:33.400Z INFO  [metrics] rss=455MB heapUsed=282MB reportCacheEntries=106 activeJobs=2
+2026-12-19T09:54:33.500Z WARN  [metrics] memory pressure: rss=455MB of 512MB limit
+2026-12-19T09:54:57.636Z INFO  [reports] export started reportId=9026 user=carol.d@example.com rows=19148
+2026-12-19T09:54:58.535Z DEBUG [cache] ReportCache.set key=report:9026 size=107 ttl=none
+2026-12-19T09:55:03.400Z INFO  [metrics] rss=461MB heapUsed=286MB reportCacheEntries=107 activeJobs=2
+2026-12-19T09:55:03.500Z WARN  [metrics] memory pressure: rss=461MB of 512MB limit
+2026-12-19T09:55:07.171Z INFO  [reports] export started reportId=9027 user=bob@example.org rows=21504
+2026-12-19T09:55:07.955Z DEBUG [cache] ReportCache.set key=report:9027 size=108 ttl=none
+2026-12-19T09:55:33.400Z INFO  [metrics] rss=461MB heapUsed=286MB reportCacheEntries=108 activeJobs=0
+2026-12-19T09:55:33.500Z WARN  [metrics] memory pressure: rss=461MB of 512MB limit
+2026-12-19T09:55:37.766Z INFO  [reports] export started reportId=9028 user=meera.k@example.com rows=37800
+2026-12-19T09:55:38.344Z DEBUG [cache] ReportCache.set key=report:9028 size=109 ttl=none
+2026-12-19T09:56:03.400Z INFO  [metrics] rss=464MB heapUsed=288MB reportCacheEntries=109 activeJobs=3
+2026-12-19T09:56:03.500Z WARN  [metrics] memory pressure: rss=464MB of 512MB limit
+2026-12-19T09:56:20.336Z INFO  [reports] export started reportId=9029 user=bob@example.org rows=30953
+2026-12-19T09:56:21.000Z DEBUG [cache] ReportCache.set key=report:9029 size=110 ttl=none
+2026-12-19T09:56:33.400Z INFO  [metrics] rss=471MB heapUsed=292MB reportCacheEntries=110 activeJobs=0
+2026-12-19T09:56:33.500Z WARN  [metrics] memory pressure: rss=471MB of 512MB limit
+2026-12-19T09:56:53.525Z INFO  [reports] export started reportId=9031 user=alice@example.com rows=20223
+2026-12-19T09:56:54.024Z DEBUG [cache] ReportCache.set key=report:9031 size=112 ttl=none
+2026-12-19T09:56:57.569Z INFO  [reports] export started reportId=9030 user=carol.d@example.com rows=5018
+2026-12-19T09:56:58.031Z DEBUG [cache] ReportCache.set key=report:9030 size=111 ttl=none
+2026-12-19T09:57:03.400Z INFO  [metrics] rss=479MB heapUsed=297MB reportCacheEntries=112 activeJobs=1
+2026-12-19T09:57:03.500Z WARN  [metrics] memory pressure: rss=479MB of 512MB limit
+2026-12-19T09:57:15.280Z INFO  [reports] export started reportId=9032 user=meera.k@example.com rows=39807
+2026-12-19T09:57:16.151Z DEBUG [cache] ReportCache.set key=report:9032 size=113 ttl=none
+2026-12-19T09:57:25.108Z INFO  [reports] export started reportId=9033 user=meera.k@example.com rows=6896
+2026-12-19T09:57:25.762Z DEBUG [cache] ReportCache.set key=report:9033 size=114 ttl=none
+2026-12-19T09:57:33.400Z INFO  [metrics] rss=480MB heapUsed=298MB reportCacheEntries=114 activeJobs=2
+2026-12-19T09:57:33.500Z WARN  [metrics] memory pressure: rss=480MB of 512MB limit
+2026-12-19T09:57:36.918Z INFO  [reports] export started reportId=9034 user=dev.patel@example.net rows=26073
+2026-12-19T09:57:37.301Z DEBUG [cache] ReportCache.set key=report:9034 size=115 ttl=none
+2026-12-19T09:58:03.400Z INFO  [metrics] rss=485MB heapUsed=301MB reportCacheEntries=115 activeJobs=0
+2026-12-19T09:58:03.500Z WARN  [metrics] memory pressure: rss=485MB of 512MB limit
+2026-12-19T09:58:28.518Z INFO  [reports] export started reportId=9036 user=meera.k@example.com rows=27542
+2026-12-19T09:58:28.685Z INFO  [reports] export started reportId=9035 user=alice@example.com rows=29958
+2026-12-19T09:58:28.972Z DEBUG [cache] ReportCache.set key=report:9036 size=117 ttl=none
+2026-12-19T09:58:29.496Z DEBUG [cache] ReportCache.set key=report:9035 size=116 ttl=none
+2026-12-19T09:58:33.400Z INFO  [metrics] rss=491MB heapUsed=304MB reportCacheEntries=117 activeJobs=1
+2026-12-19T09:58:33.500Z WARN  [metrics] memory pressure: rss=491MB of 512MB limit
+2026-12-19T09:58:36.269Z INFO  [reports] export started reportId=9037 user=bob@example.org rows=21518
+2026-12-19T09:58:36.851Z DEBUG [cache] ReportCache.set key=report:9037 size=118 ttl=none
+2026-12-19T09:59:03.400Z INFO  [metrics] rss=496MB heapUsed=308MB reportCacheEntries=118 activeJobs=1
+2026-12-19T09:59:03.500Z WARN  [metrics] memory pressure: rss=496MB of 512MB limit
+2026-12-19T09:59:06.307Z INFO  [reports] export started reportId=9038 user=alice@example.com rows=14649
+2026-12-19T09:59:06.717Z DEBUG [cache] ReportCache.set key=report:9038 size=119 ttl=none
+2026-12-19T09:59:18.380Z INFO  [reports] export started reportId=9039 user=meera.k@example.com rows=28967
+2026-12-19T09:59:18.978Z DEBUG [cache] ReportCache.set key=report:9039 size=120 ttl=none
+2026-12-19T09:59:19.425Z INFO  [reports] export started reportId=9040 user=bob@example.org rows=18689
+2026-12-19T09:59:19.881Z DEBUG [cache] ReportCache.set key=report:9040 size=121 ttl=none
+2026-12-19T09:59:33.400Z INFO  [metrics] rss=502MB heapUsed=311MB reportCacheEntries=121 activeJobs=2
+2026-12-19T09:59:33.800Z WARN  [gc] Mark-sweep 502.2 (512.0) -> 501.8 (512.0) MB, 412.3 / 0.0 ms (average mu = 0.121) allocation failure; scavenge might not succeed
+Dec 19 09:59:34 ip-10-0-2-15 kernel: [50011.552] Memory cgroup out of memory: Killed process 2302 (node) total-vm:1412312kB, anon-rss:536132kB, file-rss:0kB, shmem-rss:0kB
+Dec 19 09:59:34 ip-10-0-2-15 dockerd[812]: container shop-worker exited with code 137 (OOMKilled=true)
+2026-12-19T09:59:36.800Z INFO  [docker] restart policy: always, restarting shop-worker
+2026-12-19T09:59:37.300Z INFO  [boot] Starting shop-worker v2.13.4 pid=2303 memory_limit=512MB
+2026-12-19T09:59:37.340Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_be604d0f709b368f REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T09:59:37.360Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T09:59:37.390Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T09:59:54.413Z INFO  [reports] export started reportId=9041 user=bob@example.org rows=11098
+2026-12-19T09:59:54.908Z DEBUG [cache] ReportCache.set key=report:9041 size=1 ttl=none
+2026-12-19T10:00:07.300Z INFO  [metrics] rss=122MB heapUsed=76MB reportCacheEntries=1 activeJobs=1
+2026-12-19T10:00:12.045Z INFO  [reports] export started reportId=9042 user=carol.d@example.com rows=2131
+2026-12-19T10:00:12.492Z DEBUG [cache] ReportCache.set key=report:9042 size=2 ttl=none
+2026-12-19T10:00:13.160Z INFO  [reports] export started reportId=9043 user=alice@example.com rows=15081
+2026-12-19T10:00:13.882Z DEBUG [cache] ReportCache.set key=report:9043 size=3 ttl=none
+2026-12-19T10:00:37.300Z INFO  [metrics] rss=126MB heapUsed=78MB reportCacheEntries=3 activeJobs=2
+2026-12-19T10:00:48.497Z INFO  [reports] export started reportId=9044 user=dev.patel@example.net rows=34142
+2026-12-19T10:00:49.275Z DEBUG [cache] ReportCache.set key=report:9044 size=4 ttl=none
+2026-12-19T10:00:52.325Z INFO  [reports] export started reportId=9045 user=carol.d@example.com rows=24170
+2026-12-19T10:00:53.008Z DEBUG [cache] ReportCache.set key=report:9045 size=5 ttl=none
+2026-12-19T10:01:07.300Z INFO  [metrics] rss=134MB heapUsed=83MB reportCacheEntries=5 activeJobs=3
+2026-12-19T10:01:10.173Z INFO  [reports] export started reportId=9046 user=dev.patel@example.net rows=31503
+2026-12-19T10:01:10.795Z DEBUG [cache] ReportCache.set key=report:9046 size=6 ttl=none
+2026-12-19T10:01:15.784Z INFO  [reports] export started reportId=9048 user=alice@example.com rows=18939
+2026-12-19T10:01:16.383Z DEBUG [cache] ReportCache.set key=report:9048 size=8 ttl=none
+2026-12-19T10:01:34.475Z INFO  [reports] export started reportId=9047 user=meera.k@example.com rows=17986
+2026-12-19T10:01:35.321Z DEBUG [cache] ReportCache.set key=report:9047 size=7 ttl=none
+2026-12-19T10:01:37.300Z INFO  [metrics] rss=145MB heapUsed=90MB reportCacheEntries=8 activeJobs=0
+2026-12-19T10:01:54.512Z INFO  [reports] export started reportId=9050 user=alice@example.com rows=34149
+2026-12-19T10:01:55.249Z DEBUG [cache] ReportCache.set key=report:9050 size=10 ttl=none
+2026-12-19T10:01:55.750Z INFO  [reports] export started reportId=9051 user=dev.patel@example.net rows=2832
+2026-12-19T10:01:56.522Z DEBUG [cache] ReportCache.set key=report:9051 size=11 ttl=none
+2026-12-19T10:02:04.606Z INFO  [reports] export started reportId=9049 user=bob@example.org rows=5955
+2026-12-19T10:02:05.097Z DEBUG [cache] ReportCache.set key=report:9049 size=9 ttl=none
+2026-12-19T10:02:07.300Z INFO  [metrics] rss=154MB heapUsed=95MB reportCacheEntries=11 activeJobs=2
+2026-12-19T10:02:09.643Z INFO  [reports] export started reportId=9052 user=carol.d@example.com rows=21995
+2026-12-19T10:02:09.880Z DEBUG [cache] ReportCache.set key=report:9052 size=12 ttl=none
+2026-12-19T10:02:10.925Z INFO  [reports] export started reportId=9053 user=dev.patel@example.net rows=21397
+2026-12-19T10:02:11.577Z DEBUG [cache] ReportCache.set key=report:9053 size=13 ttl=none
+2026-12-19T10:02:37.300Z INFO  [metrics] rss=157MB heapUsed=97MB reportCacheEntries=13 activeJobs=0
+2026-12-19T10:02:40.429Z INFO  [reports] export started reportId=9054 user=bob@example.org rows=2777
+2026-12-19T10:02:40.645Z DEBUG [cache] ReportCache.set key=report:9054 size=14 ttl=none
+2026-12-19T10:03:03.962Z INFO  [reports] export started reportId=9055 user=dev.patel@example.net rows=31431
+2026-12-19T10:03:04.589Z DEBUG [cache] ReportCache.set key=report:9055 size=15 ttl=none
+2026-12-19T10:03:07.300Z INFO  [metrics] rss=166MB heapUsed=103MB reportCacheEntries=15 activeJobs=3
+2026-12-19T10:03:12.000Z WARN  [redis] command timeout after 5000ms (GET session:7731), retrying
+2026-12-19T10:03:12.159Z INFO  [reports] export started reportId=9056 user=bob@example.org rows=25480
+2026-12-19T10:03:12.715Z DEBUG [cache] ReportCache.set key=report:9056 size=16 ttl=none
+2026-12-19T10:03:37.300Z INFO  [metrics] rss=172MB heapUsed=107MB reportCacheEntries=16 activeJobs=1
+2026-12-19T10:03:39.395Z INFO  [reports] export started reportId=9058 user=alice@example.com rows=6800
+2026-12-19T10:03:40.073Z DEBUG [cache] ReportCache.set key=report:9058 size=18 ttl=none
+2026-12-19T10:03:54.889Z INFO  [reports] export started reportId=9057 user=bob@example.org rows=12583
+2026-12-19T10:03:55.644Z DEBUG [cache] ReportCache.set key=report:9057 size=17 ttl=none
+2026-12-19T10:04:07.300Z INFO  [metrics] rss=178MB heapUsed=110MB reportCacheEntries=18 activeJobs=0
+2026-12-19T10:04:09.663Z INFO  [reports] export started reportId=9060 user=dev.patel@example.net rows=33616
+2026-12-19T10:04:10.530Z DEBUG [cache] ReportCache.set key=report:9060 size=20 ttl=none
+2026-12-19T10:04:21.276Z INFO  [reports] export started reportId=9059 user=meera.k@example.com rows=29657
+2026-12-19T10:04:22.011Z DEBUG [cache] ReportCache.set key=report:9059 size=19 ttl=none
+2026-12-19T10:04:23.553Z INFO  [reports] export started reportId=9061 user=carol.d@example.com rows=4309
+2026-12-19T10:04:23.918Z DEBUG [cache] ReportCache.set key=report:9061 size=21 ttl=none
+2026-12-19T10:04:37.300Z INFO  [metrics] rss=183MB heapUsed=113MB reportCacheEntries=21 activeJobs=2
+2026-12-19T10:04:52.141Z INFO  [reports] export started reportId=9062 user=carol.d@example.com rows=3468
+2026-12-19T10:04:52.892Z DEBUG [cache] ReportCache.set key=report:9062 size=22 ttl=none
+2026-12-19T10:05:07.300Z INFO  [metrics] rss=190MB heapUsed=118MB reportCacheEntries=22 activeJobs=1
+2026-12-19T10:05:11.266Z INFO  [reports] export started reportId=9063 user=dev.patel@example.net rows=32440
+2026-12-19T10:05:11.953Z DEBUG [cache] ReportCache.set key=report:9063 size=23 ttl=none
+2026-12-19T10:05:37.300Z INFO  [metrics] rss=189MB heapUsed=117MB reportCacheEntries=23 activeJobs=1
+2026-12-19T10:06:02.350Z INFO  [reports] export started reportId=9064 user=bob@example.org rows=14741
+2026-12-19T10:06:03.016Z DEBUG [cache] ReportCache.set key=report:9064 size=24 ttl=none
+2026-12-19T10:06:07.300Z INFO  [metrics] rss=196MB heapUsed=122MB reportCacheEntries=24 activeJobs=3
+2026-12-19T10:06:24.850Z INFO  [reports] export started reportId=9065 user=carol.d@example.com rows=37564
+2026-12-19T10:06:25.466Z DEBUG [cache] ReportCache.set key=report:9065 size=25 ttl=none
+2026-12-19T10:06:37.300Z INFO  [metrics] rss=197MB heapUsed=122MB reportCacheEntries=25 activeJobs=2
+2026-12-19T10:07:02.362Z INFO  [reports] export started reportId=9066 user=carol.d@example.com rows=3718
+2026-12-19T10:07:03.262Z DEBUG [cache] ReportCache.set key=report:9066 size=26 ttl=none
+2026-12-19T10:07:07.300Z INFO  [metrics] rss=202MB heapUsed=125MB reportCacheEntries=26 activeJobs=3
+2026-12-19T10:07:28.811Z INFO  [reports] export started reportId=9068 user=dev.patel@example.net rows=5493
+2026-12-19T10:07:29.431Z DEBUG [cache] ReportCache.set key=report:9068 size=28 ttl=none
+2026-12-19T10:07:33.245Z INFO  [reports] export started reportId=9067 user=dev.patel@example.net rows=32800
+2026-12-19T10:07:33.785Z DEBUG [cache] ReportCache.set key=report:9067 size=27 ttl=none
+2026-12-19T10:07:37.300Z INFO  [metrics] rss=206MB heapUsed=128MB reportCacheEntries=28 activeJobs=3
+2026-12-19T10:07:59.055Z INFO  [reports] export started reportId=9070 user=meera.k@example.com rows=12601
+2026-12-19T10:07:59.385Z DEBUG [cache] ReportCache.set key=report:9070 size=30 ttl=none
+2026-12-19T10:08:03.127Z INFO  [reports] export started reportId=9069 user=dev.patel@example.net rows=29457
+2026-12-19T10:08:03.730Z DEBUG [cache] ReportCache.set key=report:9069 size=29 ttl=none
+2026-12-19T10:08:07.300Z INFO  [metrics] rss=213MB heapUsed=132MB reportCacheEntries=30 activeJobs=1
+2026-12-19T10:08:31.251Z INFO  [reports] export started reportId=9071 user=dev.patel@example.net rows=2127
+2026-12-19T10:08:31.779Z DEBUG [cache] ReportCache.set key=report:9071 size=31 ttl=none
+2026-12-19T10:08:32.443Z INFO  [reports] export started reportId=9072 user=bob@example.org rows=21713
+2026-12-19T10:08:33.002Z DEBUG [cache] ReportCache.set key=report:9072 size=32 ttl=none
+2026-12-19T10:08:37.300Z INFO  [metrics] rss=221MB heapUsed=137MB reportCacheEntries=32 activeJobs=2
+2026-12-19T10:09:04.198Z INFO  [reports] export started reportId=9073 user=dev.patel@example.net rows=22915
+2026-12-19T10:09:04.703Z DEBUG [cache] ReportCache.set key=report:9073 size=33 ttl=none
+2026-12-19T10:09:07.300Z INFO  [metrics] rss=225MB heapUsed=140MB reportCacheEntries=33 activeJobs=3
+2026-12-19T10:09:29.894Z INFO  [reports] export started reportId=9074 user=bob@example.org rows=24846
+2026-12-19T10:09:30.199Z DEBUG [cache] ReportCache.set key=report:9074 size=34 ttl=none
+2026-12-19T10:09:37.300Z INFO  [metrics] rss=224MB heapUsed=139MB reportCacheEntries=34 activeJobs=1
+2026-12-19T10:09:49.401Z INFO  [reports] export started reportId=9075 user=meera.k@example.com rows=14475
+2026-12-19T10:09:49.879Z DEBUG [cache] ReportCache.set key=report:9075 size=35 ttl=none
+2026-12-19T10:10:07.300Z INFO  [metrics] rss=231MB heapUsed=143MB reportCacheEntries=35 activeJobs=1
+2026-12-19T10:10:12.120Z INFO  [reports] export started reportId=9076 user=carol.d@example.com rows=37130
+2026-12-19T10:10:12.929Z DEBUG [cache] ReportCache.set key=report:9076 size=36 ttl=none
+2026-12-19T10:10:29.467Z INFO  [reports] export started reportId=9077 user=alice@example.com rows=15662
+2026-12-19T10:10:30.211Z DEBUG [cache] ReportCache.set key=report:9077 size=37 ttl=none
+2026-12-19T10:10:34.380Z INFO  [reports] export started reportId=9078 user=carol.d@example.com rows=18612
+2026-12-19T10:10:35.238Z DEBUG [cache] ReportCache.set key=report:9078 size=38 ttl=none
+2026-12-19T10:10:37.300Z INFO  [metrics] rss=240MB heapUsed=149MB reportCacheEntries=38 activeJobs=2
+2026-12-19T10:10:38.515Z INFO  [reports] export started reportId=9080 user=carol.d@example.com rows=12204
+2026-12-19T10:10:39.335Z DEBUG [cache] ReportCache.set key=report:9080 size=40 ttl=none
+2026-12-19T10:10:49.079Z INFO  [reports] export started reportId=9081 user=meera.k@example.com rows=3106
+2026-12-19T10:10:49.577Z DEBUG [cache] ReportCache.set key=report:9081 size=41 ttl=none
+2026-12-19T10:10:56.298Z INFO  [reports] export started reportId=9079 user=dev.patel@example.net rows=11242
+2026-12-19T10:10:56.939Z DEBUG [cache] ReportCache.set key=report:9079 size=39 ttl=none
+2026-12-19T10:11:07.300Z INFO  [metrics] rss=252MB heapUsed=156MB reportCacheEntries=41 activeJobs=2
+2026-12-19T10:11:11.729Z INFO  [reports] export started reportId=9082 user=dev.patel@example.net rows=36054
+2026-12-19T10:11:12.092Z DEBUG [cache] ReportCache.set key=report:9082 size=42 ttl=none
+2026-12-19T10:11:37.300Z INFO  [metrics] rss=251MB heapUsed=156MB reportCacheEntries=42 activeJobs=1
+2026-12-19T10:11:50.797Z INFO  [reports] export started reportId=9083 user=alice@example.com rows=10520
+2026-12-19T10:11:50.852Z INFO  [reports] export started reportId=9084 user=meera.k@example.com rows=18182
+2026-12-19T10:11:51.153Z DEBUG [cache] ReportCache.set key=report:9083 size=43 ttl=none
+2026-12-19T10:11:51.502Z DEBUG [cache] ReportCache.set key=report:9084 size=44 ttl=none
+2026-12-19T10:12:07.300Z INFO  [metrics] rss=258MB heapUsed=160MB reportCacheEntries=44 activeJobs=3
+2026-12-19T10:12:13.723Z INFO  [reports] export started reportId=9085 user=meera.k@example.com rows=27525
+2026-12-19T10:12:14.135Z DEBUG [cache] ReportCache.set key=report:9085 size=45 ttl=none
+2026-12-19T10:12:37.300Z INFO  [metrics] rss=261MB heapUsed=162MB reportCacheEntries=45 activeJobs=0
+2026-12-19T10:12:39.648Z INFO  [reports] export started reportId=9086 user=carol.d@example.com rows=29439
+2026-12-19T10:12:39.881Z DEBUG [cache] ReportCache.set key=report:9086 size=46 ttl=none
+2026-12-19T10:13:07.300Z INFO  [metrics] rss=266MB heapUsed=165MB reportCacheEntries=46 activeJobs=3
+2026-12-19T10:13:22.650Z INFO  [reports] export started reportId=9087 user=alice@example.com rows=39059
+2026-12-19T10:13:23.430Z DEBUG [cache] ReportCache.set key=report:9087 size=47 ttl=none
+2026-12-19T10:13:37.300Z INFO  [metrics] rss=271MB heapUsed=168MB reportCacheEntries=47 activeJobs=1
+2026-12-19T10:13:54.977Z INFO  [reports] export started reportId=9088 user=dev.patel@example.net rows=17556
+2026-12-19T10:13:55.862Z DEBUG [cache] ReportCache.set key=report:9088 size=48 ttl=none
+2026-12-19T10:13:56.428Z INFO  [reports] export started reportId=9090 user=dev.patel@example.net rows=4663
+2026-12-19T10:13:56.699Z DEBUG [cache] ReportCache.set key=report:9090 size=50 ttl=none
+2026-12-19T10:13:58.850Z INFO  [reports] export started reportId=9089 user=dev.patel@example.net rows=39718
+2026-12-19T10:13:59.734Z DEBUG [cache] ReportCache.set key=report:9089 size=49 ttl=none
+2026-12-19T10:14:07.300Z INFO  [metrics] rss=275MB heapUsed=171MB reportCacheEntries=50 activeJobs=0
+2026-12-19T10:14:32.988Z INFO  [reports] export started reportId=9091 user=bob@example.org rows=7390
+2026-12-19T10:14:33.008Z INFO  [reports] export started reportId=9092 user=bob@example.org rows=2238
+2026-12-19T10:14:33.660Z DEBUG [cache] ReportCache.set key=report:9092 size=52 ttl=none
+2026-12-19T10:14:33.846Z DEBUG [cache] ReportCache.set key=report:9091 size=51 ttl=none
+2026-12-19T10:14:37.300Z INFO  [metrics] rss=285MB heapUsed=177MB reportCacheEntries=52 activeJobs=0
+2026-12-19T10:14:41.706Z INFO  [reports] export started reportId=9095 user=bob@example.org rows=37285
+2026-12-19T10:14:42.387Z DEBUG [cache] ReportCache.set key=report:9095 size=55 ttl=none
+2026-12-19T10:14:42.478Z INFO  [reports] export started reportId=9093 user=carol.d@example.com rows=35988
+2026-12-19T10:14:43.306Z DEBUG [cache] ReportCache.set key=report:9093 size=53 ttl=none
+2026-12-19T10:14:47.269Z INFO  [reports] export started reportId=9094 user=bob@example.org rows=33013
+2026-12-19T10:14:47.739Z DEBUG [cache] ReportCache.set key=report:9094 size=54 ttl=none
+2026-12-19T10:15:07.300Z INFO  [metrics] rss=291MB heapUsed=180MB reportCacheEntries=55 activeJobs=0
+2026-12-19T10:15:22.156Z INFO  [reports] export started reportId=9097 user=carol.d@example.com rows=35497
+2026-12-19T10:15:22.973Z DEBUG [cache] ReportCache.set key=report:9097 size=57 ttl=none
+2026-12-19T10:15:27.754Z INFO  [reports] export started reportId=9096 user=carol.d@example.com rows=38568
+2026-12-19T10:15:28.018Z DEBUG [cache] ReportCache.set key=report:9096 size=56 ttl=none
+2026-12-19T10:15:37.300Z INFO  [metrics] rss=300MB heapUsed=186MB reportCacheEntries=57 activeJobs=0
+2026-12-19T10:15:43.971Z INFO  [reports] export started reportId=9099 user=meera.k@example.com rows=13417
+2026-12-19T10:15:44.851Z DEBUG [cache] ReportCache.set key=report:9099 size=59 ttl=none
+2026-12-19T10:15:49.496Z INFO  [reports] export started reportId=9100 user=alice@example.com rows=27193
+2026-12-19T10:15:50.039Z DEBUG [cache] ReportCache.set key=report:9100 size=60 ttl=none
+2026-12-19T10:16:02.109Z INFO  [reports] export started reportId=9098 user=alice@example.com rows=9958
+2026-12-19T10:16:02.674Z DEBUG [cache] ReportCache.set key=report:9098 size=58 ttl=none
+2026-12-19T10:16:07.300Z INFO  [metrics] rss=310MB heapUsed=192MB reportCacheEntries=60 activeJobs=0
+2026-12-19T10:16:13.048Z INFO  [reports] export started reportId=9103 user=bob@example.org rows=26043
+2026-12-19T10:16:13.662Z DEBUG [cache] ReportCache.set key=report:9103 size=63 ttl=none
+2026-12-19T10:16:15.833Z INFO  [reports] export started reportId=9101 user=carol.d@example.com rows=9628
+2026-12-19T10:16:16.052Z DEBUG [cache] ReportCache.set key=report:9101 size=61 ttl=none
+2026-12-19T10:16:16.257Z INFO  [reports] export started reportId=9102 user=meera.k@example.com rows=11803
+2026-12-19T10:16:16.990Z DEBUG [cache] ReportCache.set key=report:9102 size=62 ttl=none
+2026-12-19T10:16:37.300Z INFO  [metrics] rss=318MB heapUsed=197MB reportCacheEntries=63 activeJobs=3
+2026-12-19T10:16:44.678Z INFO  [reports] export started reportId=9106 user=bob@example.org rows=11094
+2026-12-19T10:16:45.496Z DEBUG [cache] ReportCache.set key=report:9106 size=66 ttl=none
+2026-12-19T10:16:59.207Z INFO  [reports] export started reportId=9104 user=dev.patel@example.net rows=38405
+2026-12-19T10:16:59.766Z DEBUG [cache] ReportCache.set key=report:9104 size=64 ttl=none
+2026-12-19T10:17:04.286Z INFO  [reports] export started reportId=9105 user=alice@example.com rows=6135
+2026-12-19T10:17:04.613Z DEBUG [cache] ReportCache.set key=report:9105 size=65 ttl=none
+2026-12-19T10:17:07.300Z INFO  [metrics] rss=331MB heapUsed=205MB reportCacheEntries=66 activeJobs=2
+2026-12-19T10:17:30.386Z INFO  [reports] export started reportId=9107 user=carol.d@example.com rows=37572
+2026-12-19T10:17:31.283Z DEBUG [cache] ReportCache.set key=report:9107 size=67 ttl=none
+2026-12-19T10:17:37.300Z INFO  [metrics] rss=333MB heapUsed=206MB reportCacheEntries=67 activeJobs=2
+2026-12-19T10:17:43.079Z INFO  [reports] export started reportId=9110 user=carol.d@example.com rows=31724
+2026-12-19T10:17:43.740Z DEBUG [cache] ReportCache.set key=report:9110 size=70 ttl=none
+2026-12-19T10:17:48.205Z INFO  [reports] export started reportId=9109 user=meera.k@example.com rows=18496
+2026-12-19T10:17:48.914Z DEBUG [cache] ReportCache.set key=report:9109 size=69 ttl=none
+2026-12-19T10:17:56.624Z INFO  [reports] export started reportId=9108 user=meera.k@example.com rows=33947
+2026-12-19T10:17:57.168Z DEBUG [cache] ReportCache.set key=report:9108 size=68 ttl=none
+2026-12-19T10:18:07.300Z INFO  [metrics] rss=340MB heapUsed=211MB reportCacheEntries=70 activeJobs=0
+2026-12-19T10:18:15.171Z INFO  [reports] export started reportId=9112 user=carol.d@example.com rows=18817
+2026-12-19T10:18:15.980Z DEBUG [cache] ReportCache.set key=report:9112 size=72 ttl=none
+2026-12-19T10:18:30.125Z INFO  [reports] export started reportId=9111 user=dev.patel@example.net rows=12409
+2026-12-19T10:18:30.931Z DEBUG [cache] ReportCache.set key=report:9111 size=71 ttl=none
+2026-12-19T10:18:37.300Z INFO  [metrics] rss=350MB heapUsed=217MB reportCacheEntries=72 activeJobs=0
+2026-12-19T10:18:39.867Z INFO  [reports] export started reportId=9114 user=dev.patel@example.net rows=4255
+2026-12-19T10:18:40.035Z INFO  [reports] export started reportId=9115 user=meera.k@example.com rows=35691
+2026-12-19T10:18:40.406Z DEBUG [cache] ReportCache.set key=report:9115 size=75 ttl=none
+2026-12-19T10:18:40.491Z DEBUG [cache] ReportCache.set key=report:9114 size=74 ttl=none
+2026-12-19T10:18:46.413Z INFO  [reports] export started reportId=9113 user=carol.d@example.com rows=9214
+2026-12-19T10:18:47.044Z DEBUG [cache] ReportCache.set key=report:9113 size=73 ttl=none
+2026-12-19T10:19:07.300Z INFO  [metrics] rss=357MB heapUsed=221MB reportCacheEntries=75 activeJobs=2
+2026-12-19T10:19:19.384Z INFO  [reports] export started reportId=9116 user=carol.d@example.com rows=38612
+2026-12-19T10:19:20.273Z DEBUG [cache] ReportCache.set key=report:9116 size=76 ttl=none
+2026-12-19T10:19:37.300Z INFO  [metrics] rss=364MB heapUsed=226MB reportCacheEntries=76 activeJobs=2
+2026-12-19T10:19:50.628Z INFO  [reports] export started reportId=9118 user=alice@example.com rows=22785
+2026-12-19T10:19:50.986Z DEBUG [cache] ReportCache.set key=report:9118 size=78 ttl=none
+2026-12-19T10:19:57.575Z INFO  [reports] export started reportId=9119 user=dev.patel@example.net rows=9700
+2026-12-19T10:19:58.433Z DEBUG [cache] ReportCache.set key=report:9119 size=79 ttl=none
+2026-12-19T10:20:04.075Z INFO  [reports] export started reportId=9117 user=alice@example.com rows=29946
+2026-12-19T10:20:04.587Z DEBUG [cache] ReportCache.set key=report:9117 size=77 ttl=none
+2026-12-19T10:20:07.300Z INFO  [metrics] rss=369MB heapUsed=229MB reportCacheEntries=79 activeJobs=0
+2026-12-19T10:20:10.630Z INFO  [reports] export started reportId=9120 user=carol.d@example.com rows=26134
+2026-12-19T10:20:11.463Z DEBUG [cache] ReportCache.set key=report:9120 size=80 ttl=none
+2026-12-19T10:20:17.461Z INFO  [reports] export started reportId=9122 user=bob@example.org rows=18335
+2026-12-19T10:20:18.281Z DEBUG [cache] ReportCache.set key=report:9122 size=82 ttl=none
+2026-12-19T10:20:29.611Z INFO  [reports] export started reportId=9121 user=dev.patel@example.net rows=2547
+2026-12-19T10:20:30.489Z DEBUG [cache] ReportCache.set key=report:9121 size=81 ttl=none
+2026-12-19T10:20:37.300Z INFO  [metrics] rss=381MB heapUsed=236MB reportCacheEntries=82 activeJobs=0
+2026-12-19T10:20:42.964Z INFO  [reports] export started reportId=9124 user=meera.k@example.com rows=21926
+2026-12-19T10:20:43.538Z DEBUG [cache] ReportCache.set key=report:9124 size=84 ttl=none
+2026-12-19T10:20:57.412Z INFO  [reports] export started reportId=9123 user=meera.k@example.com rows=20926
+2026-12-19T10:20:58.018Z DEBUG [cache] ReportCache.set key=report:9123 size=83 ttl=none
+2026-12-19T10:21:07.300Z INFO  [metrics] rss=385MB heapUsed=239MB reportCacheEntries=84 activeJobs=0
+2026-12-19T10:21:17.823Z INFO  [reports] export started reportId=9126 user=dev.patel@example.net rows=18198
+2026-12-19T10:21:18.237Z DEBUG [cache] ReportCache.set key=report:9126 size=86 ttl=none
+2026-12-19T10:21:26.292Z INFO  [reports] export started reportId=9127 user=dev.patel@example.net rows=6793
+2026-12-19T10:21:26.592Z DEBUG [cache] ReportCache.set key=report:9127 size=87 ttl=none
+2026-12-19T10:21:27.728Z INFO  [reports] export started reportId=9125 user=meera.k@example.com rows=22465
+2026-12-19T10:21:28.099Z DEBUG [cache] ReportCache.set key=report:9125 size=85 ttl=none
+2026-12-19T10:21:37.300Z INFO  [metrics] rss=398MB heapUsed=247MB reportCacheEntries=87 activeJobs=1
+2026-12-19T10:21:40.481Z INFO  [reports] export started reportId=9129 user=bob@example.org rows=7312
+2026-12-19T10:21:40.537Z INFO  [reports] export started reportId=9128 user=dev.patel@example.net rows=26972
+2026-12-19T10:21:41.098Z DEBUG [cache] ReportCache.set key=report:9128 size=88 ttl=none
+2026-12-19T10:21:41.359Z DEBUG [cache] ReportCache.set key=report:9129 size=89 ttl=none
+2026-12-19T10:22:07.300Z INFO  [metrics] rss=404MB heapUsed=250MB reportCacheEntries=89 activeJobs=2
+2026-12-19T10:22:28.568Z INFO  [reports] export started reportId=9131 user=carol.d@example.com rows=32112
+2026-12-19T10:22:29.412Z DEBUG [cache] ReportCache.set key=report:9131 size=91 ttl=none
+2026-12-19T10:22:31.178Z INFO  [reports] export started reportId=9132 user=carol.d@example.com rows=15900
+2026-12-19T10:22:31.637Z DEBUG [cache] ReportCache.set key=report:9132 size=92 ttl=none
+2026-12-19T10:22:33.566Z INFO  [reports] export started reportId=9130 user=dev.patel@example.net rows=6349
+2026-12-19T10:22:33.921Z DEBUG [cache] ReportCache.set key=report:9130 size=90 ttl=none
+2026-12-19T10:22:37.300Z INFO  [metrics] rss=410MB heapUsed=254MB reportCacheEntries=92 activeJobs=3
+2026-12-19T10:22:52.860Z INFO  [reports] export started reportId=9133 user=carol.d@example.com rows=12215
+2026-12-19T10:22:53.647Z DEBUG [cache] ReportCache.set key=report:9133 size=93 ttl=none
+2026-12-19T10:23:07.300Z INFO  [metrics] rss=414MB heapUsed=257MB reportCacheEntries=93 activeJobs=3
+2026-12-19T10:23:12.779Z INFO  [reports] export started reportId=9136 user=carol.d@example.com rows=23811
+2026-12-19T10:23:13.338Z DEBUG [cache] ReportCache.set key=report:9136 size=96 ttl=none
+2026-12-19T10:23:21.583Z INFO  [reports] export started reportId=9135 user=alice@example.com rows=37300
+2026-12-19T10:23:21.837Z DEBUG [cache] ReportCache.set key=report:9135 size=95 ttl=none
+2026-12-19T10:23:28.163Z INFO  [reports] export started reportId=9134 user=dev.patel@example.net rows=10983
+2026-12-19T10:23:28.597Z DEBUG [cache] ReportCache.set key=report:9134 size=94 ttl=none
+2026-12-19T10:23:37.300Z INFO  [metrics] rss=424MB heapUsed=263MB reportCacheEntries=96 activeJobs=1
+2026-12-19T10:23:44.220Z INFO  [reports] export started reportId=9139 user=bob@example.org rows=13695
+2026-12-19T10:23:44.487Z INFO  [reports] export started reportId=9138 user=bob@example.org rows=37187
+2026-12-19T10:23:44.829Z DEBUG [cache] ReportCache.set key=report:9139 size=99 ttl=none
+2026-12-19T10:23:45.031Z DEBUG [cache] ReportCache.set key=report:9138 size=98 ttl=none
+2026-12-19T10:23:51.555Z INFO  [reports] export started reportId=9137 user=alice@example.com rows=11328
+2026-12-19T10:23:51.796Z DEBUG [cache] ReportCache.set key=report:9137 size=97 ttl=none
+2026-12-19T10:24:07.300Z INFO  [metrics] rss=432MB heapUsed=268MB reportCacheEntries=99 activeJobs=3
+2026-12-19T10:24:12.977Z INFO  [reports] export started reportId=9141 user=alice@example.com rows=16323
+2026-12-19T10:24:13.783Z DEBUG [cache] ReportCache.set key=report:9141 size=101 ttl=none
+2026-12-19T10:24:22.141Z INFO  [reports] export started reportId=9142 user=dev.patel@example.net rows=6913
+2026-12-19T10:24:23.033Z DEBUG [cache] ReportCache.set key=report:9142 size=102 ttl=none
+2026-12-19T10:24:28.293Z INFO  [reports] export started reportId=9140 user=alice@example.com rows=15343
+2026-12-19T10:24:28.513Z DEBUG [cache] ReportCache.set key=report:9140 size=100 ttl=none
+2026-12-19T10:24:37.300Z INFO  [metrics] rss=443MB heapUsed=275MB reportCacheEntries=102 activeJobs=3
+2026-12-19T10:24:37.400Z WARN  [metrics] memory pressure: rss=443MB of 512MB limit
+2026-12-19T10:24:43.156Z INFO  [reports] export started reportId=9143 user=dev.patel@example.net rows=22617
+2026-12-19T10:24:43.379Z DEBUG [cache] ReportCache.set key=report:9143 size=103 ttl=none
+2026-12-19T10:24:51.234Z INFO  [reports] export started reportId=9144 user=alice@example.com rows=17519
+2026-12-19T10:24:51.735Z DEBUG [cache] ReportCache.set key=report:9144 size=104 ttl=none
+2026-12-19T10:25:07.300Z INFO  [metrics] rss=450MB heapUsed=279MB reportCacheEntries=104 activeJobs=2
+2026-12-19T10:25:07.400Z WARN  [metrics] memory pressure: rss=450MB of 512MB limit
+2026-12-19T10:25:20.662Z INFO  [reports] export started reportId=9146 user=meera.k@example.com rows=33703
+2026-12-19T10:25:21.341Z DEBUG [cache] ReportCache.set key=report:9146 size=106 ttl=none
+2026-12-19T10:25:30.240Z INFO  [reports] export started reportId=9145 user=bob@example.org rows=36458
+2026-12-19T10:25:30.980Z DEBUG [cache] ReportCache.set key=report:9145 size=105 ttl=none
+2026-12-19T10:25:37.300Z INFO  [metrics] rss=460MB heapUsed=285MB reportCacheEntries=106 activeJobs=0
+2026-12-19T10:25:37.400Z WARN  [metrics] memory pressure: rss=460MB of 512MB limit
+2026-12-19T10:26:00.164Z INFO  [reports] export started reportId=9147 user=dev.patel@example.net rows=34693
+2026-12-19T10:26:00.916Z DEBUG [cache] ReportCache.set key=report:9147 size=107 ttl=none
+2026-12-19T10:26:07.300Z INFO  [metrics] rss=463MB heapUsed=287MB reportCacheEntries=107 activeJobs=3
+2026-12-19T10:26:07.400Z WARN  [metrics] memory pressure: rss=463MB of 512MB limit
+2026-12-19T10:26:11.467Z INFO  [reports] export started reportId=9148 user=carol.d@example.com rows=24886
+2026-12-19T10:26:11.760Z DEBUG [cache] ReportCache.set key=report:9148 size=108 ttl=none
+2026-12-19T10:26:37.300Z INFO  [metrics] rss=462MB heapUsed=286MB reportCacheEntries=108 activeJobs=1
+2026-12-19T10:26:37.400Z WARN  [metrics] memory pressure: rss=462MB of 512MB limit
+2026-12-19T10:26:44.584Z INFO  [reports] export started reportId=9151 user=carol.d@example.com rows=5382
+2026-12-19T10:26:45.170Z DEBUG [cache] ReportCache.set key=report:9151 size=111 ttl=none
+2026-12-19T10:26:55.005Z INFO  [reports] export started reportId=9149 user=alice@example.com rows=13684
+2026-12-19T10:26:55.249Z DEBUG [cache] ReportCache.set key=report:9149 size=109 ttl=none
+2026-12-19T10:26:58.361Z INFO  [reports] export started reportId=9150 user=bob@example.org rows=14220
+2026-12-19T10:26:59.148Z DEBUG [cache] ReportCache.set key=report:9150 size=110 ttl=none
+2026-12-19T10:27:07.300Z INFO  [metrics] rss=474MB heapUsed=294MB reportCacheEntries=111 activeJobs=0
+2026-12-19T10:27:07.400Z WARN  [metrics] memory pressure: rss=474MB of 512MB limit
+2026-12-19T10:27:18.398Z INFO  [reports] export started reportId=9152 user=alice@example.com rows=20975
+2026-12-19T10:27:18.779Z DEBUG [cache] ReportCache.set key=report:9152 size=112 ttl=none
+2026-12-19T10:27:37.300Z INFO  [metrics] rss=476MB heapUsed=295MB reportCacheEntries=112 activeJobs=3
+2026-12-19T10:27:37.400Z WARN  [metrics] memory pressure: rss=476MB of 512MB limit
+2026-12-19T10:27:47.862Z INFO  [reports] export started reportId=9153 user=meera.k@example.com rows=39738
+2026-12-19T10:27:48.240Z DEBUG [cache] ReportCache.set key=report:9153 size=113 ttl=none
+2026-12-19T10:27:53.366Z INFO  [reports] export started reportId=9154 user=bob@example.org rows=34620
+2026-12-19T10:27:53.772Z DEBUG [cache] ReportCache.set key=report:9154 size=114 ttl=none
+2026-12-19T10:28:07.300Z INFO  [metrics] rss=484MB heapUsed=300MB reportCacheEntries=114 activeJobs=1
+2026-12-19T10:28:07.400Z WARN  [metrics] memory pressure: rss=484MB of 512MB limit
+2026-12-19T10:28:15.946Z INFO  [reports] export started reportId=9155 user=dev.patel@example.net rows=7789
+2026-12-19T10:28:16.604Z DEBUG [cache] ReportCache.set key=report:9155 size=115 ttl=none
+2026-12-19T10:28:37.300Z INFO  [metrics] rss=487MB heapUsed=302MB reportCacheEntries=115 activeJobs=3
+2026-12-19T10:28:37.400Z WARN  [metrics] memory pressure: rss=487MB of 512MB limit
+2026-12-19T10:28:48.186Z INFO  [reports] export started reportId=9156 user=carol.d@example.com rows=18787
+2026-12-19T10:28:48.658Z DEBUG [cache] ReportCache.set key=report:9156 size=116 ttl=none
+2026-12-19T10:29:07.300Z INFO  [metrics] rss=489MB heapUsed=303MB reportCacheEntries=116 activeJobs=3
+2026-12-19T10:29:07.400Z WARN  [metrics] memory pressure: rss=489MB of 512MB limit
+2026-12-19T10:29:19.404Z INFO  [reports] export started reportId=9157 user=meera.k@example.com rows=27890
+2026-12-19T10:29:20.117Z DEBUG [cache] ReportCache.set key=report:9157 size=117 ttl=none
+2026-12-19T10:29:37.300Z INFO  [metrics] rss=490MB heapUsed=304MB reportCacheEntries=117 activeJobs=1
+2026-12-19T10:29:37.400Z WARN  [metrics] memory pressure: rss=490MB of 512MB limit
+2026-12-19T10:29:42.203Z INFO  [reports] export started reportId=9158 user=carol.d@example.com rows=6162
+2026-12-19T10:29:42.978Z DEBUG [cache] ReportCache.set key=report:9158 size=118 ttl=none
+2026-12-19T10:30:07.300Z INFO  [metrics] rss=496MB heapUsed=308MB reportCacheEntries=118 activeJobs=2
+2026-12-19T10:30:07.400Z WARN  [metrics] memory pressure: rss=496MB of 512MB limit
+2026-12-19T10:30:09.647Z INFO  [reports] export started reportId=9159 user=carol.d@example.com rows=13696
+2026-12-19T10:30:10.144Z DEBUG [cache] ReportCache.set key=report:9159 size=119 ttl=none
+2026-12-19T10:30:11.636Z INFO  [reports] export started reportId=9160 user=alice@example.com rows=32165
+2026-12-19T10:30:12.020Z DEBUG [cache] ReportCache.set key=report:9160 size=120 ttl=none
+2026-12-19T10:30:19.945Z INFO  [reports] export started reportId=9161 user=carol.d@example.com rows=17749
+2026-12-19T10:30:20.275Z DEBUG [cache] ReportCache.set key=report:9161 size=121 ttl=none
+2026-12-19T10:30:37.300Z INFO  [metrics] rss=507MB heapUsed=314MB reportCacheEntries=121 activeJobs=3
+2026-12-19T10:30:37.700Z WARN  [gc] Mark-sweep 507.2 (512.0) -> 506.8 (512.0) MB, 412.3 / 0.0 ms (average mu = 0.121) allocation failure; scavenge might not succeed
+Dec 19 10:30:37 ip-10-0-2-15 kernel: [51811.552] Memory cgroup out of memory: Killed process 2303 (node) total-vm:1412312kB, anon-rss:536132kB, file-rss:0kB, shmem-rss:0kB
+Dec 19 10:30:38 ip-10-0-2-15 dockerd[812]: container shop-worker exited with code 137 (OOMKilled=true)
+2026-12-19T10:30:40.700Z INFO  [docker] restart policy: always, restarting shop-worker
+2026-12-19T10:30:41.200Z INFO  [boot] Starting shop-worker v2.13.4 pid=2304 memory_limit=512MB
+2026-12-19T10:30:41.240Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_1e71a3fb5f8bf8ed REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T10:30:41.260Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T10:30:41.290Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T10:31:04.268Z INFO  [reports] export started reportId=9162 user=meera.k@example.com rows=9044
+2026-12-19T10:31:05.110Z DEBUG [cache] ReportCache.set key=report:9162 size=1 ttl=none
+2026-12-19T10:31:11.200Z INFO  [metrics] rss=121MB heapUsed=75MB reportCacheEntries=1 activeJobs=2
+2026-12-19T10:31:13.157Z INFO  [reports] export started reportId=9163 user=carol.d@example.com rows=34728
+2026-12-19T10:31:13.712Z DEBUG [cache] ReportCache.set key=report:9163 size=2 ttl=none
+2026-12-19T10:31:41.200Z INFO  [metrics] rss=127MB heapUsed=79MB reportCacheEntries=2 activeJobs=0
+2026-12-19T10:31:44.295Z INFO  [reports] export started reportId=9165 user=alice@example.com rows=16321
+2026-12-19T10:31:44.581Z DEBUG [cache] ReportCache.set key=report:9165 size=4 ttl=none
+2026-12-19T10:31:52.726Z INFO  [reports] export started reportId=9164 user=dev.patel@example.net rows=8336
+2026-12-19T10:31:53.360Z DEBUG [cache] ReportCache.set key=report:9164 size=3 ttl=none
+2026-12-19T10:31:56.223Z INFO  [reports] export started reportId=9166 user=bob@example.org rows=13279
+2026-12-19T10:31:57.086Z DEBUG [cache] ReportCache.set key=report:9166 size=5 ttl=none
+2026-12-19T10:32:11.200Z INFO  [metrics] rss=136MB heapUsed=84MB reportCacheEntries=5 activeJobs=3
+2026-12-19T10:32:19.930Z INFO  [reports] export started reportId=9167 user=meera.k@example.com rows=4897
+2026-12-19T10:32:20.205Z DEBUG [cache] ReportCache.set key=report:9167 size=6 ttl=none
+2026-12-19T10:32:23.357Z INFO  [reports] export started reportId=9169 user=bob@example.org rows=10505
+2026-12-19T10:32:23.818Z DEBUG [cache] ReportCache.set key=report:9169 size=8 ttl=none
+2026-12-19T10:32:35.332Z INFO  [reports] export started reportId=9168 user=bob@example.org rows=25925
+2026-12-19T10:32:35.827Z DEBUG [cache] ReportCache.set key=report:9168 size=7 ttl=none
+2026-12-19T10:32:41.200Z INFO  [metrics] rss=144MB heapUsed=89MB reportCacheEntries=8 activeJobs=2
+2026-12-19T10:32:44.208Z INFO  [reports] export started reportId=9170 user=carol.d@example.com rows=5309
+2026-12-19T10:32:44.295Z INFO  [reports] export started reportId=9171 user=carol.d@example.com rows=22874
+2026-12-19T10:32:44.431Z DEBUG [cache] ReportCache.set key=report:9170 size=9 ttl=none
+2026-12-19T10:32:44.853Z DEBUG [cache] ReportCache.set key=report:9171 size=10 ttl=none
+2026-12-19T10:33:11.200Z INFO  [metrics] rss=152MB heapUsed=94MB reportCacheEntries=10 activeJobs=3
+2026-12-19T10:33:32.566Z INFO  [reports] export started reportId=9172 user=carol.d@example.com rows=31716
+2026-12-19T10:33:33.455Z DEBUG [cache] ReportCache.set key=report:9172 size=11 ttl=none
+2026-12-19T10:33:41.200Z INFO  [metrics] rss=153MB heapUsed=95MB reportCacheEntries=11 activeJobs=2
+2026-12-19T10:34:00.880Z INFO  [reports] export started reportId=9173 user=carol.d@example.com rows=21530
+2026-12-19T10:34:01.682Z DEBUG [cache] ReportCache.set key=report:9173 size=12 ttl=none
+2026-12-19T10:34:02.986Z INFO  [reports] export started reportId=9174 user=bob@example.org rows=25973
+2026-12-19T10:34:03.747Z DEBUG [cache] ReportCache.set key=report:9174 size=13 ttl=none
+2026-12-19T10:34:11.200Z INFO  [metrics] rss=157MB heapUsed=97MB reportCacheEntries=13 activeJobs=0
+2026-12-19T10:34:14.825Z INFO  [reports] export started reportId=9176 user=bob@example.org rows=13645
+2026-12-19T10:34:15.478Z DEBUG [cache] ReportCache.set key=report:9176 size=15 ttl=none
+2026-12-19T10:34:22.986Z INFO  [reports] export started reportId=9175 user=carol.d@example.com rows=22314
+2026-12-19T10:34:23.692Z DEBUG [cache] ReportCache.set key=report:9175 size=14 ttl=none
+2026-12-19T10:34:41.200Z INFO  [metrics] rss=165MB heapUsed=102MB reportCacheEntries=15 activeJobs=2
+2026-12-19T10:34:47.556Z INFO  [reports] export started reportId=9177 user=carol.d@example.com rows=3921
+2026-12-19T10:34:48.162Z DEBUG [cache] ReportCache.set key=report:9177 size=16 ttl=none
+2026-12-19T10:35:02.575Z INFO  [reports] export started reportId=9178 user=alice@example.com rows=8444
+2026-12-19T10:35:03.273Z DEBUG [cache] ReportCache.set key=report:9178 size=17 ttl=none
+2026-12-19T10:35:11.200Z INFO  [metrics] rss=171MB heapUsed=106MB reportCacheEntries=17 activeJobs=2
+2026-12-19T10:35:14.524Z INFO  [reports] export started reportId=9180 user=meera.k@example.com rows=23085
+2026-12-19T10:35:15.046Z DEBUG [cache] ReportCache.set key=report:9180 size=19 ttl=none
+2026-12-19T10:35:35.493Z INFO  [reports] export started reportId=9181 user=bob@example.org rows=29549
+2026-12-19T10:35:35.838Z DEBUG [cache] ReportCache.set key=report:9181 size=20 ttl=none
+2026-12-19T10:35:38.149Z INFO  [reports] export started reportId=9179 user=dev.patel@example.net rows=12577
+2026-12-19T10:35:39.039Z DEBUG [cache] ReportCache.set key=report:9179 size=18 ttl=none
+2026-12-19T10:35:41.200Z INFO  [metrics] rss=185MB heapUsed=115MB reportCacheEntries=20 activeJobs=3
+2026-12-19T10:35:46.785Z INFO  [reports] export started reportId=9182 user=alice@example.com rows=33571
+2026-12-19T10:35:47.523Z DEBUG [cache] ReportCache.set key=report:9182 size=21 ttl=none
+2026-12-19T10:36:11.200Z INFO  [metrics] rss=186MB heapUsed=115MB reportCacheEntries=21 activeJobs=1
+2026-12-19T10:36:30.659Z INFO  [reports] export started reportId=9184 user=carol.d@example.com rows=4045
+2026-12-19T10:36:31.141Z DEBUG [cache] ReportCache.set key=report:9184 size=23 ttl=none
+2026-12-19T10:36:33.013Z INFO  [reports] export started reportId=9183 user=dev.patel@example.net rows=22095
+2026-12-19T10:36:33.593Z DEBUG [cache] ReportCache.set key=report:9183 size=22 ttl=none
+2026-12-19T10:36:36.117Z INFO  [reports] export started reportId=9185 user=carol.d@example.com rows=35592
+2026-12-19T10:36:36.917Z DEBUG [cache] ReportCache.set key=report:9185 size=24 ttl=none
+2026-12-19T10:36:41.200Z INFO  [metrics] rss=197MB heapUsed=122MB reportCacheEntries=24 activeJobs=1
+2026-12-19T10:36:47.366Z INFO  [reports] export started reportId=9187 user=bob@example.org rows=8223
+2026-12-19T10:36:47.566Z DEBUG [cache] ReportCache.set key=report:9187 size=26 ttl=none
+2026-12-19T10:36:49.336Z INFO  [reports] export started reportId=9186 user=alice@example.com rows=6347
+2026-12-19T10:36:50.102Z DEBUG [cache] ReportCache.set key=report:9186 size=25 ttl=none
+2026-12-19T10:36:52.630Z INFO  [reports] export started reportId=9188 user=bob@example.org rows=11267
+2026-12-19T10:36:52.969Z DEBUG [cache] ReportCache.set key=report:9188 size=27 ttl=none
+2026-12-19T10:37:11.200Z INFO  [metrics] rss=204MB heapUsed=126MB reportCacheEntries=27 activeJobs=2
+2026-12-19T10:37:16.895Z INFO  [reports] export started reportId=9189 user=alice@example.com rows=6851
+2026-12-19T10:37:17.392Z DEBUG [cache] ReportCache.set key=report:9189 size=28 ttl=none
+2026-12-19T10:37:41.200Z INFO  [metrics] rss=206MB heapUsed=128MB reportCacheEntries=28 activeJobs=0
+2026-12-19T10:37:55.319Z INFO  [reports] export started reportId=9190 user=meera.k@example.com rows=13918
+2026-12-19T10:37:55.888Z DEBUG [cache] ReportCache.set key=report:9190 size=29 ttl=none
+2026-12-19T10:38:00.651Z INFO  [reports] export started reportId=9191 user=bob@example.org rows=30563
+2026-12-19T10:38:01.431Z DEBUG [cache] ReportCache.set key=report:9191 size=30 ttl=none
+2026-12-19T10:38:11.200Z INFO  [metrics] rss=212MB heapUsed=131MB reportCacheEntries=30 activeJobs=2
+2026-12-19T10:38:14.343Z INFO  [reports] export started reportId=9193 user=meera.k@example.com rows=8679
+2026-12-19T10:38:15.150Z DEBUG [cache] ReportCache.set key=report:9193 size=32 ttl=none
+2026-12-19T10:38:23.472Z INFO  [reports] export started reportId=9192 user=alice@example.com rows=24406
+2026-12-19T10:38:24.304Z DEBUG [cache] ReportCache.set key=report:9192 size=31 ttl=none
+2026-12-19T10:38:41.200Z INFO  [metrics] rss=221MB heapUsed=137MB reportCacheEntries=32 activeJobs=3
+2026-12-19T10:38:42.476Z INFO  [reports] export started reportId=9196 user=carol.d@example.com rows=8609
+2026-12-19T10:38:42.765Z DEBUG [cache] ReportCache.set key=report:9196 size=35 ttl=none
+2026-12-19T10:38:43.800Z INFO  [reports] export started reportId=9194 user=bob@example.org rows=10709
+2026-12-19T10:38:44.009Z DEBUG [cache] ReportCache.set key=report:9194 size=33 ttl=none
+2026-12-19T10:38:56.284Z INFO  [reports] export started reportId=9195 user=alice@example.com rows=21269
+2026-12-19T10:38:56.662Z DEBUG [cache] ReportCache.set key=report:9195 size=34 ttl=none
+2026-12-19T10:39:11.200Z INFO  [metrics] rss=230MB heapUsed=143MB reportCacheEntries=35 activeJobs=0
+2026-12-19T10:39:20.009Z INFO  [reports] export started reportId=9198 user=meera.k@example.com rows=37023
+2026-12-19T10:39:20.568Z DEBUG [cache] ReportCache.set key=report:9198 size=37 ttl=none
+2026-12-19T10:39:24.568Z INFO  [reports] export started reportId=9197 user=alice@example.com rows=29912
+2026-12-19T10:39:24.910Z DEBUG [cache] ReportCache.set key=report:9197 size=36 ttl=none
+2026-12-19T10:39:41.200Z INFO  [metrics] rss=236MB heapUsed=146MB reportCacheEntries=37 activeJobs=3
+2026-12-19T10:40:05.158Z INFO  [reports] export started reportId=9199 user=alice@example.com rows=29421
+2026-12-19T10:40:05.969Z DEBUG [cache] ReportCache.set key=report:9199 size=38 ttl=none
+2026-12-19T10:40:11.200Z INFO  [metrics] rss=238MB heapUsed=148MB reportCacheEntries=38 activeJobs=0
+2026-12-19T10:40:19.440Z INFO  [reports] export started reportId=9200 user=carol.d@example.com rows=21453
+2026-12-19T10:40:20.027Z DEBUG [cache] ReportCache.set key=report:9200 size=39 ttl=none
+2026-12-19T10:40:37.781Z INFO  [reports] export started reportId=9201 user=alice@example.com rows=21871
+2026-12-19T10:40:38.660Z DEBUG [cache] ReportCache.set key=report:9201 size=40 ttl=none
+2026-12-19T10:40:41.200Z INFO  [metrics] rss=247MB heapUsed=153MB reportCacheEntries=40 activeJobs=3
+2026-12-19T10:41:02.056Z INFO  [reports] export started reportId=9202 user=dev.patel@example.net rows=30448
+2026-12-19T10:41:02.415Z DEBUG [cache] ReportCache.set key=report:9202 size=41 ttl=none
+2026-12-19T10:41:11.200Z INFO  [metrics] rss=247MB heapUsed=153MB reportCacheEntries=41 activeJobs=0
+2026-12-19T10:41:22.182Z INFO  [reports] export started reportId=9204 user=bob@example.org rows=10785
+2026-12-19T10:41:23.011Z DEBUG [cache] ReportCache.set key=report:9204 size=43 ttl=none
+2026-12-19T10:41:38.501Z INFO  [reports] export started reportId=9203 user=dev.patel@example.net rows=22846
+2026-12-19T10:41:39.356Z DEBUG [cache] ReportCache.set key=report:9203 size=42 ttl=none
+2026-12-19T10:41:41.200Z INFO  [metrics] rss=258MB heapUsed=160MB reportCacheEntries=43 activeJobs=2
+2026-12-19T10:41:50.289Z INFO  [reports] export started reportId=9205 user=dev.patel@example.net rows=4910
+2026-12-19T10:41:50.806Z DEBUG [cache] ReportCache.set key=report:9205 size=44 ttl=none
+2026-12-19T10:41:55.181Z INFO  [reports] export started reportId=9206 user=dev.patel@example.net rows=28596
+2026-12-19T10:41:55.739Z DEBUG [cache] ReportCache.set key=report:9206 size=45 ttl=none
+2026-12-19T10:42:01.644Z INFO  [reports] export started reportId=9207 user=dev.patel@example.net rows=25948
+2026-12-19T10:42:02.478Z DEBUG [cache] ReportCache.set key=report:9207 size=46 ttl=none
+2026-12-19T10:42:11.200Z INFO  [metrics] rss=265MB heapUsed=164MB reportCacheEntries=46 activeJobs=0
+2026-12-19T10:42:22.950Z INFO  [reports] export started reportId=9208 user=meera.k@example.com rows=22416
+2026-12-19T10:42:23.522Z DEBUG [cache] ReportCache.set key=report:9208 size=47 ttl=none
+2026-12-19T10:42:41.200Z INFO  [metrics] rss=267MB heapUsed=166MB reportCacheEntries=47 activeJobs=2
+2026-12-19T10:42:58.962Z INFO  [reports] export started reportId=9209 user=dev.patel@example.net rows=38802
+2026-12-19T10:42:59.287Z DEBUG [cache] ReportCache.set key=report:9209 size=48 ttl=none
+2026-12-19T10:43:11.200Z INFO  [metrics] rss=274MB heapUsed=170MB reportCacheEntries=48 activeJobs=3
+2026-12-19T10:43:12.241Z INFO  [reports] export started reportId=9211 user=meera.k@example.com rows=32066
+2026-12-19T10:43:12.485Z DEBUG [cache] ReportCache.set key=report:9211 size=50 ttl=none
+2026-12-19T10:43:17.996Z INFO  [reports] export started reportId=9210 user=dev.patel@example.net rows=32540
+2026-12-19T10:43:18.590Z DEBUG [cache] ReportCache.set key=report:9210 size=49 ttl=none
+2026-12-19T10:43:41.200Z INFO  [metrics] rss=280MB heapUsed=174MB reportCacheEntries=50 activeJobs=1
+2026-12-19T10:43:57.849Z INFO  [reports] export started reportId=9214 user=carol.d@example.com rows=20606
+2026-12-19T10:43:58.185Z DEBUG [cache] ReportCache.set key=report:9214 size=53 ttl=none
+2026-12-19T10:44:03.886Z INFO  [reports] export started reportId=9213 user=carol.d@example.com rows=38618
+2026-12-19T10:44:04.612Z DEBUG [cache] ReportCache.set key=report:9213 size=52 ttl=none
+2026-12-19T10:44:08.061Z INFO  [reports] export started reportId=9212 user=dev.patel@example.net rows=35622
+2026-12-19T10:44:08.711Z DEBUG [cache] ReportCache.set key=report:9212 size=51 ttl=none
+2026-12-19T10:44:11.200Z INFO  [metrics] rss=288MB heapUsed=179MB reportCacheEntries=53 activeJobs=3
+2026-12-19T10:44:17.984Z INFO  [reports] export started reportId=9215 user=alice@example.com rows=25029
+2026-12-19T10:44:18.662Z DEBUG [cache] ReportCache.set key=report:9215 size=54 ttl=none
+2026-12-19T10:44:41.200Z INFO  [metrics] rss=292MB heapUsed=181MB reportCacheEntries=54 activeJobs=1
+2026-12-19T10:44:43.668Z INFO  [reports] export started reportId=9218 user=alice@example.com rows=20404
+2026-12-19T10:44:44.334Z DEBUG [cache] ReportCache.set key=report:9218 size=57 ttl=none
+2026-12-19T10:44:50.900Z INFO  [reports] export started reportId=9217 user=carol.d@example.com rows=22078
+2026-12-19T10:44:51.188Z DEBUG [cache] ReportCache.set key=report:9217 size=56 ttl=none
+2026-12-19T10:44:54.406Z INFO  [reports] export started reportId=9216 user=carol.d@example.com rows=33083
+2026-12-19T10:44:54.902Z DEBUG [cache] ReportCache.set key=report:9216 size=55 ttl=none
+2026-12-19T10:45:11.200Z INFO  [metrics] rss=302MB heapUsed=187MB reportCacheEntries=57 activeJobs=1
+2026-12-19T10:45:13.425Z INFO  [reports] export started reportId=9221 user=carol.d@example.com rows=8990
+2026-12-19T10:45:14.250Z DEBUG [cache] ReportCache.set key=report:9221 size=60 ttl=none
+2026-12-19T10:45:22.259Z INFO  [reports] export started reportId=9220 user=alice@example.com rows=17075
+2026-12-19T10:45:23.147Z DEBUG [cache] ReportCache.set key=report:9220 size=59 ttl=none
+2026-12-19T10:45:36.788Z INFO  [reports] export started reportId=9219 user=meera.k@example.com rows=29649
+2026-12-19T10:45:37.591Z DEBUG [cache] ReportCache.set key=report:9219 size=58 ttl=none
+2026-12-19T10:45:41.200Z INFO  [metrics] rss=310MB heapUsed=192MB reportCacheEntries=60 activeJobs=3
+2026-12-19T10:45:46.455Z INFO  [reports] export started reportId=9222 user=alice@example.com rows=8358
+2026-12-19T10:45:47.127Z DEBUG [cache] ReportCache.set key=report:9222 size=61 ttl=none
+2026-12-19T10:46:07.366Z INFO  [reports] export started reportId=9223 user=dev.patel@example.net rows=12462
+2026-12-19T10:46:08.014Z DEBUG [cache] ReportCache.set key=report:9223 size=62 ttl=none
+2026-12-19T10:46:11.200Z INFO  [metrics] rss=314MB heapUsed=195MB reportCacheEntries=62 activeJobs=3
+2026-12-19T10:46:12.611Z INFO  [reports] export started reportId=9225 user=dev.patel@example.net rows=20767
+2026-12-19T10:46:13.142Z DEBUG [cache] ReportCache.set key=report:9225 size=64 ttl=none
+2026-12-19T10:46:14.174Z INFO  [reports] export started reportId=9226 user=dev.patel@example.net rows=35560
+2026-12-19T10:46:14.709Z DEBUG [cache] ReportCache.set key=report:9226 size=65 ttl=none
+2026-12-19T10:46:24.654Z INFO  [reports] export started reportId=9224 user=carol.d@example.com rows=7378
+2026-12-19T10:46:24.862Z DEBUG [cache] ReportCache.set key=report:9224 size=63 ttl=none
+2026-12-19T10:46:41.200Z INFO  [metrics] rss=328MB heapUsed=203MB reportCacheEntries=65 activeJobs=2
+2026-12-19T10:47:01.140Z INFO  [reports] export started reportId=9227 user=dev.patel@example.net rows=39683
+2026-12-19T10:47:01.464Z DEBUG [cache] ReportCache.set key=report:9227 size=66 ttl=none
+2026-12-19T10:47:11.200Z INFO  [metrics] rss=330MB heapUsed=205MB reportCacheEntries=66 activeJobs=1
+2026-12-19T10:47:22.424Z INFO  [reports] export started reportId=9228 user=meera.k@example.com rows=16876
+2026-12-19T10:47:22.896Z DEBUG [cache] ReportCache.set key=report:9228 size=67 ttl=none
+2026-12-19T10:47:27.063Z INFO  [reports] export started reportId=9229 user=bob@example.org rows=25398
+2026-12-19T10:47:27.946Z DEBUG [cache] ReportCache.set key=report:9229 size=68 ttl=none
+2026-12-19T10:47:41.200Z INFO  [metrics] rss=333MB heapUsed=206MB reportCacheEntries=68 activeJobs=1
+2026-12-19T10:48:00.912Z INFO  [reports] export started reportId=9230 user=dev.patel@example.net rows=11527
+2026-12-19T10:48:01.220Z DEBUG [cache] ReportCache.set key=report:9230 size=69 ttl=none
+2026-12-19T10:48:11.200Z INFO  [metrics] rss=336MB heapUsed=208MB reportCacheEntries=69 activeJobs=1
+2026-12-19T10:48:32.771Z INFO  [reports] export started reportId=9231 user=bob@example.org rows=24709
+2026-12-19T10:48:33.463Z DEBUG [cache] ReportCache.set key=report:9231 size=70 ttl=none
+2026-12-19T10:48:41.200Z INFO  [metrics] rss=343MB heapUsed=213MB reportCacheEntries=70 activeJobs=2
+2026-12-19T10:48:44.562Z INFO  [reports] export started reportId=9232 user=dev.patel@example.net rows=35529
+2026-12-19T10:48:45.143Z DEBUG [cache] ReportCache.set key=report:9232 size=71 ttl=none
+2026-12-19T10:48:47.242Z INFO  [reports] export started reportId=9233 user=alice@example.com rows=11188
+2026-12-19T10:48:47.468Z DEBUG [cache] ReportCache.set key=report:9233 size=72 ttl=none
+2026-12-19T10:49:11.200Z INFO  [metrics] rss=346MB heapUsed=215MB reportCacheEntries=72 activeJobs=0
+2026-12-19T10:49:13.522Z INFO  [reports] export started reportId=9235 user=dev.patel@example.net rows=20275
+2026-12-19T10:49:13.866Z DEBUG [cache] ReportCache.set key=report:9235 size=74 ttl=none
+2026-12-19T10:49:38.428Z INFO  [reports] export started reportId=9234 user=bob@example.org rows=29502
+2026-12-19T10:49:38.828Z DEBUG [cache] ReportCache.set key=report:9234 size=73 ttl=none
+2026-12-19T10:49:41.200Z INFO  [metrics] rss=354MB heapUsed=219MB reportCacheEntries=74 activeJobs=0
+2026-12-19T10:49:59.494Z INFO  [reports] export started reportId=9236 user=bob@example.org rows=24438
+2026-12-19T10:50:00.022Z DEBUG [cache] ReportCache.set key=report:9236 size=75 ttl=none
+2026-12-19T10:50:11.200Z INFO  [metrics] rss=360MB heapUsed=223MB reportCacheEntries=75 activeJobs=2
+2026-12-19T10:50:31.964Z INFO  [reports] export started reportId=9237 user=bob@example.org rows=33743
+2026-12-19T10:50:32.199Z DEBUG [cache] ReportCache.set key=report:9237 size=76 ttl=none
+2026-12-19T10:50:41.200Z INFO  [metrics] rss=359MB heapUsed=223MB reportCacheEntries=76 activeJobs=3
+2026-12-19T10:50:44.737Z INFO  [reports] export started reportId=9240 user=meera.k@example.com rows=7248
+2026-12-19T10:50:45.386Z DEBUG [cache] ReportCache.set key=report:9240 size=79 ttl=none
+2026-12-19T10:50:48.673Z INFO  [reports] export started reportId=9238 user=bob@example.org rows=17929
+2026-12-19T10:50:49.447Z DEBUG [cache] ReportCache.set key=report:9238 size=77 ttl=none
+2026-12-19T10:50:50.200Z INFO  [reports] export started reportId=9239 user=dev.patel@example.net rows=11255
+2026-12-19T10:50:50.623Z DEBUG [cache] ReportCache.set key=report:9239 size=78 ttl=none
+2026-12-19T10:51:11.200Z INFO  [metrics] rss=368MB heapUsed=228MB reportCacheEntries=79 activeJobs=3
+2026-12-19T10:51:24.311Z INFO  [reports] export started reportId=9241 user=carol.d@example.com rows=17967
+2026-12-19T10:51:24.691Z DEBUG [cache] ReportCache.set key=report:9241 size=80 ttl=none
+2026-12-19T10:51:41.200Z INFO  [metrics] rss=371MB heapUsed=230MB reportCacheEntries=80 activeJobs=0
+2026-12-19T10:52:02.920Z INFO  [reports] export started reportId=9242 user=bob@example.org rows=4588
+2026-12-19T10:52:03.658Z DEBUG [cache] ReportCache.set key=report:9242 size=81 ttl=none
+2026-12-19T10:52:11.200Z INFO  [metrics] rss=379MB heapUsed=235MB reportCacheEntries=81 activeJobs=1
+2026-12-19T10:52:13.067Z INFO  [reports] export started reportId=9243 user=meera.k@example.com rows=5047
+2026-12-19T10:52:13.962Z DEBUG [cache] ReportCache.set key=report:9243 size=82 ttl=none
+2026-12-19T10:52:17.290Z INFO  [reports] export started reportId=9245 user=dev.patel@example.net rows=7370
+2026-12-19T10:52:17.533Z DEBUG [cache] ReportCache.set key=report:9245 size=84 ttl=none
+2026-12-19T10:52:26.630Z INFO  [reports] export started reportId=9244 user=meera.k@example.com rows=19926
+2026-12-19T10:52:27.025Z DEBUG [cache] ReportCache.set key=report:9244 size=83 ttl=none
+2026-12-19T10:52:41.200Z INFO  [metrics] rss=386MB heapUsed=239MB reportCacheEntries=84 activeJobs=0
+2026-12-19T10:52:45.178Z INFO  [reports] export started reportId=9246 user=carol.d@example.com rows=7411
+2026-12-19T10:52:45.788Z DEBUG [cache] ReportCache.set key=report:9246 size=85 ttl=none
+2026-12-19T10:53:08.109Z INFO  [reports] export started reportId=9247 user=alice@example.com rows=29213
+2026-12-19T10:53:08.365Z DEBUG [cache] ReportCache.set key=report:9247 size=86 ttl=none
+2026-12-19T10:53:11.200Z INFO  [metrics] rss=394MB heapUsed=244MB reportCacheEntries=86 activeJobs=1
+2026-12-19T10:53:23.803Z INFO  [reports] export started reportId=9248 user=meera.k@example.com rows=29988
+2026-12-19T10:53:24.682Z DEBUG [cache] ReportCache.set key=report:9248 size=87 ttl=none
+2026-12-19T10:53:26.827Z INFO  [reports] export started reportId=9249 user=meera.k@example.com rows=8753
+2026-12-19T10:53:27.549Z DEBUG [cache] ReportCache.set key=report:9249 size=88 ttl=none
+2026-12-19T10:53:35.555Z INFO  [reports] export started reportId=9250 user=bob@example.org rows=19268
+2026-12-19T10:53:36.384Z DEBUG [cache] ReportCache.set key=report:9250 size=89 ttl=none
+2026-12-19T10:53:41.200Z INFO  [metrics] rss=406MB heapUsed=252MB reportCacheEntries=89 activeJobs=0
+2026-12-19T10:53:46.605Z INFO  [reports] export started reportId=9251 user=dev.patel@example.net rows=27502
+2026-12-19T10:53:47.443Z DEBUG [cache] ReportCache.set key=report:9251 size=90 ttl=none
+2026-12-19T10:54:11.200Z INFO  [metrics] rss=406MB heapUsed=252MB reportCacheEntries=90 activeJobs=2
+2026-12-19T10:54:19.297Z INFO  [reports] export started reportId=9252 user=bob@example.org rows=12374
+2026-12-19T10:54:19.678Z DEBUG [cache] ReportCache.set key=report:9252 size=91 ttl=none
+2026-12-19T10:54:32.835Z INFO  [reports] export started reportId=9254 user=alice@example.com rows=18885
+2026-12-19T10:54:33.237Z DEBUG [cache] ReportCache.set key=report:9254 size=93 ttl=none
+2026-12-19T10:54:38.463Z INFO  [reports] export started reportId=9253 user=carol.d@example.com rows=34946
+2026-12-19T10:54:38.818Z DEBUG [cache] ReportCache.set key=report:9253 size=92 ttl=none
+2026-12-19T10:54:41.200Z INFO  [metrics] rss=414MB heapUsed=257MB reportCacheEntries=93 activeJobs=1
+2026-12-19T10:54:44.138Z INFO  [reports] export started reportId=9255 user=bob@example.org rows=10931
+2026-12-19T10:54:44.486Z DEBUG [cache] ReportCache.set key=report:9255 size=94 ttl=none
+2026-12-19T10:54:53.982Z INFO  [reports] export started reportId=9256 user=carol.d@example.com rows=29885
+2026-12-19T10:54:54.243Z DEBUG [cache] ReportCache.set key=report:9256 size=95 ttl=none
+2026-12-19T10:55:11.200Z INFO  [metrics] rss=423MB heapUsed=262MB reportCacheEntries=95 activeJobs=2
+2026-12-19T10:55:26.410Z INFO  [reports] export started reportId=9257 user=dev.patel@example.net rows=2882
+2026-12-19T10:55:26.981Z DEBUG [cache] ReportCache.set key=report:9257 size=96 ttl=none
+2026-12-19T10:55:32.962Z INFO  [reports] export started reportId=9259 user=dev.patel@example.net rows=31182
+2026-12-19T10:55:33.687Z DEBUG [cache] ReportCache.set key=report:9259 size=98 ttl=none
+2026-12-19T10:55:36.779Z INFO  [reports] export started reportId=9258 user=alice@example.com rows=10622
+2026-12-19T10:55:37.051Z DEBUG [cache] ReportCache.set key=report:9258 size=97 ttl=none
+2026-12-19T10:55:41.200Z INFO  [metrics] rss=430MB heapUsed=267MB reportCacheEntries=98 activeJobs=3
+2026-12-19T10:55:58.991Z INFO  [reports] export started reportId=9260 user=carol.d@example.com rows=13898
+2026-12-19T10:55:59.737Z DEBUG [cache] ReportCache.set key=report:9260 size=99 ttl=none
+2026-12-19T10:56:11.200Z INFO  [metrics] rss=433MB heapUsed=268MB reportCacheEntries=99 activeJobs=3
+2026-12-19T10:56:15.617Z INFO  [reports] export started reportId=9261 user=alice@example.com rows=33119
+2026-12-19T10:56:16.337Z DEBUG [cache] ReportCache.set key=report:9261 size=100 ttl=none
+2026-12-19T10:56:23.971Z INFO  [reports] export started reportId=9262 user=dev.patel@example.net rows=19276
+2026-12-19T10:56:24.233Z DEBUG [cache] ReportCache.set key=report:9262 size=101 ttl=none
+2026-12-19T10:56:41.200Z INFO  [metrics] rss=442MB heapUsed=274MB reportCacheEntries=101 activeJobs=2
+2026-12-19T10:56:41.300Z WARN  [metrics] memory pressure: rss=442MB of 512MB limit
+2026-12-19T10:56:44.453Z INFO  [reports] export started reportId=9263 user=dev.patel@example.net rows=20166
+2026-12-19T10:56:45.340Z DEBUG [cache] ReportCache.set key=report:9263 size=102 ttl=none
+2026-12-19T10:57:05.803Z INFO  [reports] export started reportId=9264 user=bob@example.org rows=39245
+2026-12-19T10:57:06.231Z DEBUG [cache] ReportCache.set key=report:9264 size=103 ttl=none
+2026-12-19T10:57:11.200Z INFO  [metrics] rss=446MB heapUsed=277MB reportCacheEntries=103 activeJobs=3
+2026-12-19T10:57:11.300Z WARN  [metrics] memory pressure: rss=446MB of 512MB limit
+2026-12-19T10:57:19.576Z INFO  [reports] export started reportId=9265 user=meera.k@example.com rows=3854
+2026-12-19T10:57:20.455Z DEBUG [cache] ReportCache.set key=report:9265 size=104 ttl=none
+2026-12-19T10:57:41.200Z INFO  [metrics] rss=450MB heapUsed=279MB reportCacheEntries=104 activeJobs=1
+2026-12-19T10:57:41.300Z WARN  [metrics] memory pressure: rss=450MB of 512MB limit
+2026-12-19T10:57:50.658Z INFO  [reports] export started reportId=9266 user=meera.k@example.com rows=20568
+2026-12-19T10:57:51.122Z DEBUG [cache] ReportCache.set key=report:9266 size=105 ttl=none
+2026-12-19T10:58:11.200Z INFO  [metrics] rss=456MB heapUsed=283MB reportCacheEntries=105 activeJobs=1
+2026-12-19T10:58:11.300Z WARN  [metrics] memory pressure: rss=456MB of 512MB limit
+2026-12-19T10:58:22.760Z INFO  [reports] export started reportId=9268 user=meera.k@example.com rows=17585
+2026-12-19T10:58:23.024Z DEBUG [cache] ReportCache.set key=report:9268 size=107 ttl=none
+2026-12-19T10:58:37.261Z INFO  [reports] export started reportId=9267 user=alice@example.com rows=4701
+2026-12-19T10:58:37.973Z DEBUG [cache] ReportCache.set key=report:9267 size=106 ttl=none
+2026-12-19T10:58:38.230Z INFO  [reports] export started reportId=9269 user=carol.d@example.com rows=33029
+2026-12-19T10:58:38.792Z DEBUG [cache] ReportCache.set key=report:9269 size=108 ttl=none
+2026-12-19T10:58:41.200Z INFO  [metrics] rss=465MB heapUsed=288MB reportCacheEntries=108 activeJobs=2
+2026-12-19T10:58:41.300Z WARN  [metrics] memory pressure: rss=465MB of 512MB limit
+2026-12-19T10:58:46.147Z INFO  [reports] export started reportId=9272 user=dev.patel@example.net rows=9741
+2026-12-19T10:58:46.249Z INFO  [reports] export started reportId=9270 user=carol.d@example.com rows=35427
+2026-12-19T10:58:46.492Z DEBUG [cache] ReportCache.set key=report:9270 size=109 ttl=none
+2026-12-19T10:58:46.582Z DEBUG [cache] ReportCache.set key=report:9272 size=111 ttl=none
+2026-12-19T10:58:52.763Z INFO  [reports] export started reportId=9271 user=carol.d@example.com rows=24497
+2026-12-19T10:58:53.567Z DEBUG [cache] ReportCache.set key=report:9271 size=110 ttl=none
+2026-12-19T10:59:11.200Z INFO  [metrics] rss=474MB heapUsed=294MB reportCacheEntries=111 activeJobs=0
+2026-12-19T10:59:11.300Z WARN  [metrics] memory pressure: rss=474MB of 512MB limit
+2026-12-19T10:59:13.407Z INFO  [reports] export started reportId=9273 user=dev.patel@example.net rows=34531
+2026-12-19T10:59:14.162Z DEBUG [cache] ReportCache.set key=report:9273 size=112 ttl=none
+2026-12-19T10:59:24.268Z INFO  [reports] export started reportId=9274 user=bob@example.org rows=11926
+2026-12-19T10:59:24.871Z DEBUG [cache] ReportCache.set key=report:9274 size=113 ttl=none
+2026-12-19T10:59:41.200Z INFO  [metrics] rss=481MB heapUsed=298MB reportCacheEntries=113 activeJobs=2
+2026-12-19T10:59:41.300Z WARN  [metrics] memory pressure: rss=481MB of 512MB limit
+2026-12-19T10:59:46.121Z INFO  [reports] export started reportId=9276 user=alice@example.com rows=17089
+2026-12-19T10:59:46.951Z DEBUG [cache] ReportCache.set key=report:9276 size=115 ttl=none
+2026-12-19T10:59:56.780Z INFO  [reports] export started reportId=9275 user=carol.d@example.com rows=18959
+2026-12-19T10:59:57.416Z DEBUG [cache] ReportCache.set key=report:9275 size=114 ttl=none
+2026-12-19T10:59:59.355Z INFO  [reports] export started reportId=9277 user=dev.patel@example.net rows=20294
+2026-12-19T11:00:00.141Z DEBUG [cache] ReportCache.set key=report:9277 size=116 ttl=none
+2026-12-19T11:00:11.200Z INFO  [metrics] rss=489MB heapUsed=303MB reportCacheEntries=116 activeJobs=3
+2026-12-19T11:00:11.300Z WARN  [metrics] memory pressure: rss=489MB of 512MB limit
+2026-12-19T11:00:17.537Z INFO  [reports] export started reportId=9278 user=carol.d@example.com rows=9551
+2026-12-19T11:00:17.820Z DEBUG [cache] ReportCache.set key=report:9278 size=117 ttl=none
+2026-12-19T11:00:31.673Z INFO  [reports] export started reportId=9279 user=bob@example.org rows=19415
+2026-12-19T11:00:32.516Z DEBUG [cache] ReportCache.set key=report:9279 size=118 ttl=none
+2026-12-19T11:00:41.200Z INFO  [metrics] rss=498MB heapUsed=309MB reportCacheEntries=118 activeJobs=0
+2026-12-19T11:00:41.300Z WARN  [metrics] memory pressure: rss=498MB of 512MB limit
+2026-12-19T11:00:42.956Z INFO  [reports] export started reportId=9280 user=bob@example.org rows=37814
+2026-12-19T11:00:43.168Z DEBUG [cache] ReportCache.set key=report:9280 size=119 ttl=none
+2026-12-19T11:00:46.576Z INFO  [reports] export started reportId=9281 user=carol.d@example.com rows=37628
+2026-12-19T11:00:47.283Z DEBUG [cache] ReportCache.set key=report:9281 size=120 ttl=none
+2026-12-19T11:01:03.536Z INFO  [reports] export started reportId=9282 user=meera.k@example.com rows=38571
+2026-12-19T11:01:04.004Z DEBUG [cache] ReportCache.set key=report:9282 size=121 ttl=none
+2026-12-19T11:01:11.200Z INFO  [metrics] rss=508MB heapUsed=315MB reportCacheEntries=121 activeJobs=2
+2026-12-19T11:01:11.600Z WARN  [gc] Mark-sweep 508.2 (512.0) -> 507.8 (512.0) MB, 412.3 / 0.0 ms (average mu = 0.121) allocation failure; scavenge might not succeed
+Dec 19 11:01:11 ip-10-0-2-15 kernel: [53611.552] Memory cgroup out of memory: Killed process 2304 (node) total-vm:1412312kB, anon-rss:536132kB, file-rss:0kB, shmem-rss:0kB
+Dec 19 11:01:12 ip-10-0-2-15 dockerd[812]: container shop-worker exited with code 137 (OOMKilled=true)
+2026-12-19T11:01:14.600Z INFO  [docker] restart policy: always, restarting shop-worker
+2026-12-19T11:01:15.100Z INFO  [boot] Starting shop-worker v2.13.4 pid=2305 memory_limit=512MB
+2026-12-19T11:01:15.140Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_05c31786e36af9d3 REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T11:01:15.160Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T11:01:15.190Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T11:01:23.029Z INFO  [reports] export started reportId=9285 user=carol.d@example.com rows=8832
+2026-12-19T11:01:23.803Z DEBUG [cache] ReportCache.set key=report:9285 size=3 ttl=none
+2026-12-19T11:01:24.025Z INFO  [reports] export started reportId=9284 user=dev.patel@example.net rows=11975
+2026-12-19T11:01:24.302Z DEBUG [cache] ReportCache.set key=report:9284 size=2 ttl=none
+2026-12-19T11:01:37.047Z INFO  [reports] export started reportId=9283 user=carol.d@example.com rows=5034
+2026-12-19T11:01:37.469Z DEBUG [cache] ReportCache.set key=report:9283 size=1 ttl=none
+2026-12-19T11:01:45.100Z INFO  [metrics] rss=129MB heapUsed=80MB reportCacheEntries=3 activeJobs=2
+2026-12-19T11:01:48.674Z INFO  [reports] export started reportId=9286 user=carol.d@example.com rows=30352
+2026-12-19T11:01:49.390Z DEBUG [cache] ReportCache.set key=report:9286 size=4 ttl=none
+2026-12-19T11:01:50.157Z INFO  [reports] export started reportId=9287 user=dev.patel@example.net rows=22203
+2026-12-19T11:01:50.486Z DEBUG [cache] ReportCache.set key=report:9287 size=5 ttl=none
+2026-12-19T11:02:15.100Z INFO  [metrics] rss=137MB heapUsed=85MB reportCacheEntries=5 activeJobs=3
+2026-12-19T11:02:24.385Z INFO  [reports] export started reportId=9288 user=meera.k@example.com rows=12223
+2026-12-19T11:02:25.201Z DEBUG [cache] ReportCache.set key=report:9288 size=6 ttl=none
+2026-12-19T11:02:37.317Z INFO  [reports] export started reportId=9289 user=dev.patel@example.net rows=16915
+2026-12-19T11:02:37.772Z DEBUG [cache] ReportCache.set key=report:9289 size=7 ttl=none
+2026-12-19T11:02:45.100Z INFO  [metrics] rss=138MB heapUsed=86MB reportCacheEntries=7 activeJobs=1
+2026-12-19T11:02:50.494Z INFO  [reports] export started reportId=9290 user=meera.k@example.com rows=37219
+2026-12-19T11:02:51.019Z DEBUG [cache] ReportCache.set key=report:9290 size=8 ttl=none
+2026-12-19T11:03:15.100Z INFO  [metrics] rss=146MB heapUsed=91MB reportCacheEntries=8 activeJobs=3
+2026-12-19T11:03:18.666Z INFO  [reports] export started reportId=9291 user=dev.patel@example.net rows=16472
+2026-12-19T11:03:19.064Z DEBUG [cache] ReportCache.set key=report:9291 size=9 ttl=none
+2026-12-19T11:03:45.100Z INFO  [metrics] rss=144MB heapUsed=89MB reportCacheEntries=9 activeJobs=0
+2026-12-19T11:03:47.268Z INFO  [reports] export started reportId=9293 user=alice@example.com rows=17234
+2026-12-19T11:03:47.608Z DEBUG [cache] ReportCache.set key=report:9293 size=11 ttl=none
+2026-12-19T11:04:08.394Z INFO  [reports] export started reportId=9292 user=bob@example.org rows=27037
+2026-12-19T11:04:09.240Z DEBUG [cache] ReportCache.set key=report:9292 size=10 ttl=none
+2026-12-19T11:04:15.100Z INFO  [metrics] rss=155MB heapUsed=96MB reportCacheEntries=11 activeJobs=2
+2026-12-19T11:04:30.124Z INFO  [reports] export started reportId=9294 user=carol.d@example.com rows=28448
+2026-12-19T11:04:30.351Z DEBUG [cache] ReportCache.set key=report:9294 size=12 ttl=none
+2026-12-19T11:04:36.181Z INFO  [reports] export started reportId=9295 user=alice@example.com rows=2263
+2026-12-19T11:04:36.905Z DEBUG [cache] ReportCache.set key=report:9295 size=13 ttl=none
+2026-12-19T11:04:45.100Z INFO  [metrics] rss=159MB heapUsed=99MB reportCacheEntries=13 activeJobs=0
+2026-12-19T11:05:00.696Z INFO  [reports] export started reportId=9296 user=dev.patel@example.net rows=25832
+2026-12-19T11:05:01.129Z DEBUG [cache] ReportCache.set key=report:9296 size=14 ttl=none
+2026-12-19T11:05:15.100Z INFO  [metrics] rss=161MB heapUsed=100MB reportCacheEntries=14 activeJobs=3
+2026-12-19T11:05:24.260Z INFO  [reports] export started reportId=9297 user=dev.patel@example.net rows=28827
+2026-12-19T11:05:24.898Z DEBUG [cache] ReportCache.set key=report:9297 size=15 ttl=none
+2026-12-19T11:05:45.100Z INFO  [metrics] rss=163MB heapUsed=101MB reportCacheEntries=15 activeJobs=1
+2026-12-19T11:06:09.950Z INFO  [reports] export started reportId=9298 user=dev.patel@example.net rows=4695
+2026-12-19T11:06:10.506Z DEBUG [cache] ReportCache.set key=report:9298 size=16 ttl=none
+2026-12-19T11:06:15.100Z INFO  [metrics] rss=172MB heapUsed=107MB reportCacheEntries=16 activeJobs=1
+2026-12-19T11:06:35.685Z INFO  [reports] export started reportId=9299 user=bob@example.org rows=14682
+2026-12-19T11:06:36.288Z DEBUG [cache] ReportCache.set key=report:9299 size=17 ttl=none
+2026-12-19T11:06:45.100Z INFO  [metrics] rss=173MB heapUsed=107MB reportCacheEntries=17 activeJobs=1
+2026-12-19T11:06:49.906Z INFO  [reports] export started reportId=9301 user=bob@example.org rows=33586
+2026-12-19T11:06:50.157Z DEBUG [cache] ReportCache.set key=report:9301 size=19 ttl=none
+2026-12-19T11:07:02.397Z INFO  [reports] export started reportId=9300 user=meera.k@example.com rows=23053
+2026-12-19T11:07:03.286Z DEBUG [cache] ReportCache.set key=report:9300 size=18 ttl=none
+2026-12-19T11:07:15.100Z INFO  [metrics] rss=178MB heapUsed=110MB reportCacheEntries=19 activeJobs=1
+2026-12-19T11:07:16.352Z INFO  [reports] export started reportId=9303 user=carol.d@example.com rows=3582
+2026-12-19T11:07:16.866Z DEBUG [cache] ReportCache.set key=report:9303 size=21 ttl=none
+2026-12-19T11:07:28.004Z INFO  [reports] export started reportId=9304 user=meera.k@example.com rows=37443
+2026-12-19T11:07:28.415Z DEBUG [cache] ReportCache.set key=report:9304 size=22 ttl=none
+2026-12-19T11:07:31.151Z INFO  [reports] export started reportId=9302 user=alice@example.com rows=30780
+2026-12-19T11:07:31.741Z DEBUG [cache] ReportCache.set key=report:9302 size=20 ttl=none
+2026-12-19T11:07:45.100Z INFO  [metrics] rss=186MB heapUsed=115MB reportCacheEntries=22 activeJobs=2
+2026-12-19T11:07:48.715Z INFO  [reports] export started reportId=9306 user=dev.patel@example.net rows=2907
+2026-12-19T11:07:49.392Z DEBUG [cache] ReportCache.set key=report:9306 size=24 ttl=none
+2026-12-19T11:07:53.000Z INFO  [reports] export started reportId=9307 user=dev.patel@example.net rows=18114
+2026-12-19T11:07:53.677Z DEBUG [cache] ReportCache.set key=report:9307 size=25 ttl=none
+2026-12-19T11:08:04.269Z INFO  [reports] export started reportId=9305 user=dev.patel@example.net rows=32676
+2026-12-19T11:08:04.968Z DEBUG [cache] ReportCache.set key=report:9305 size=23 ttl=none
+2026-12-19T11:08:15.100Z INFO  [metrics] rss=197MB heapUsed=122MB reportCacheEntries=25 activeJobs=1
+2026-12-19T11:08:39.326Z INFO  [reports] export started reportId=9308 user=dev.patel@example.net rows=14806
+2026-12-19T11:08:40.127Z DEBUG [cache] ReportCache.set key=report:9308 size=26 ttl=none
+2026-12-19T11:08:45.100Z INFO  [metrics] rss=199MB heapUsed=123MB reportCacheEntries=26 activeJobs=2
+2026-12-19T11:08:48.627Z INFO  [reports] export started reportId=9310 user=dev.patel@example.net rows=28184
+2026-12-19T11:08:48.873Z DEBUG [cache] ReportCache.set key=report:9310 size=28 ttl=none
+2026-12-19T11:09:08.620Z INFO  [reports] export started reportId=9309 user=dev.patel@example.net rows=12770
+2026-12-19T11:09:09.242Z DEBUG [cache] ReportCache.set key=report:9309 size=27 ttl=none
+2026-12-19T11:09:15.100Z INFO  [metrics] rss=211MB heapUsed=131MB reportCacheEntries=28 activeJobs=0
+2026-12-19T11:09:33.515Z INFO  [reports] export started reportId=9311 user=meera.k@example.com rows=15232
+2026-12-19T11:09:33.576Z INFO  [reports] export started reportId=9312 user=dev.patel@example.net rows=3164
+2026-12-19T11:09:34.364Z DEBUG [cache] ReportCache.set key=report:9311 size=29 ttl=none
+2026-12-19T11:09:34.380Z DEBUG [cache] ReportCache.set key=report:9312 size=30 ttl=none
+2026-12-19T11:09:45.100Z INFO  [metrics] rss=211MB heapUsed=131MB reportCacheEntries=30 activeJobs=0
+2026-12-19T11:10:01.965Z INFO  [reports] export started reportId=9313 user=alice@example.com rows=7416
+2026-12-19T11:10:02.477Z DEBUG [cache] ReportCache.set key=report:9313 size=31 ttl=none
+2026-12-19T11:10:15.100Z INFO  [metrics] rss=220MB heapUsed=136MB reportCacheEntries=31 activeJobs=1
+2026-12-19T11:10:37.793Z INFO  [reports] export started reportId=9314 user=carol.d@example.com rows=11586
+2026-12-19T11:10:38.684Z DEBUG [cache] ReportCache.set key=report:9314 size=32 ttl=none
+2026-12-19T11:10:45.100Z INFO  [metrics] rss=219MB heapUsed=136MB reportCacheEntries=32 activeJobs=1
+2026-12-19T11:10:59.454Z INFO  [reports] export started reportId=9315 user=carol.d@example.com rows=33246
+2026-12-19T11:11:00.006Z DEBUG [cache] ReportCache.set key=report:9315 size=33 ttl=none
+2026-12-19T11:11:15.100Z INFO  [metrics] rss=222MB heapUsed=138MB reportCacheEntries=33 activeJobs=3
+2026-12-19T11:11:32.348Z INFO  [reports] export started reportId=9318 user=alice@example.com rows=37309
+2026-12-19T11:11:32.765Z DEBUG [cache] ReportCache.set key=report:9318 size=36 ttl=none
+2026-12-19T11:11:33.951Z INFO  [reports] export started reportId=9316 user=alice@example.com rows=2304
+2026-12-19T11:11:34.581Z DEBUG [cache] ReportCache.set key=report:9316 size=34 ttl=none
+2026-12-19T11:11:41.993Z INFO  [reports] export started reportId=9317 user=carol.d@example.com rows=13528
+2026-12-19T11:11:42.852Z DEBUG [cache] ReportCache.set key=report:9317 size=35 ttl=none
+2026-12-19T11:11:45.100Z INFO  [metrics] rss=234MB heapUsed=145MB reportCacheEntries=36 activeJobs=3
+2026-12-19T11:11:54.157Z INFO  [reports] export started reportId=9320 user=dev.patel@example.net rows=15171
+2026-12-19T11:11:54.582Z DEBUG [cache] ReportCache.set key=report:9320 size=38 ttl=none
+2026-12-19T11:12:01.102Z INFO  [reports] export started reportId=9319 user=dev.patel@example.net rows=20079
+2026-12-19T11:12:01.343Z DEBUG [cache] ReportCache.set key=report:9319 size=37 ttl=none
+2026-12-19T11:12:06.986Z INFO  [reports] export started reportId=9321 user=carol.d@example.com rows=28253
+2026-12-19T11:12:07.571Z DEBUG [cache] ReportCache.set key=report:9321 size=39 ttl=none
+2026-12-19T11:12:15.100Z INFO  [metrics] rss=241MB heapUsed=149MB reportCacheEntries=39 activeJobs=1
+2026-12-19T11:12:40.109Z INFO  [reports] export started reportId=9322 user=dev.patel@example.net rows=19916
+2026-12-19T11:12:40.873Z DEBUG [cache] ReportCache.set key=report:9322 size=40 ttl=none
+2026-12-19T11:12:45.100Z INFO  [metrics] rss=247MB heapUsed=153MB reportCacheEntries=40 activeJobs=1
+2026-12-19T11:13:02.024Z INFO  [reports] export started reportId=9324 user=alice@example.com rows=27959
+2026-12-19T11:13:02.352Z DEBUG [cache] ReportCache.set key=report:9324 size=42 ttl=none
+2026-12-19T11:13:09.884Z INFO  [reports] export started reportId=9323 user=dev.patel@example.net rows=36592
+2026-12-19T11:13:10.246Z DEBUG [cache] ReportCache.set key=report:9323 size=41 ttl=none
+2026-12-19T11:13:15.100Z INFO  [metrics] rss=254MB heapUsed=157MB reportCacheEntries=42 activeJobs=1
+2026-12-19T11:13:18.294Z INFO  [reports] export started reportId=9326 user=meera.k@example.com rows=24220
+2026-12-19T11:13:18.842Z DEBUG [cache] ReportCache.set key=report:9326 size=44 ttl=none
+2026-12-19T11:13:23.603Z INFO  [reports] export started reportId=9327 user=alice@example.com rows=11948
+2026-12-19T11:13:23.872Z DEBUG [cache] ReportCache.set key=report:9327 size=45 ttl=none
+2026-12-19T11:13:25.938Z INFO  [reports] export started reportId=9325 user=bob@example.org rows=22581
+2026-12-19T11:13:26.551Z DEBUG [cache] ReportCache.set key=report:9325 size=43 ttl=none
+2026-12-19T11:13:45.100Z INFO  [metrics] rss=260MB heapUsed=161MB reportCacheEntries=45 activeJobs=1
+2026-12-19T11:13:53.968Z INFO  [reports] export started reportId=9329 user=carol.d@example.com rows=23198
+2026-12-19T11:13:54.831Z DEBUG [cache] ReportCache.set key=report:9329 size=47 ttl=none
+2026-12-19T11:13:57.856Z INFO  [reports] export started reportId=9330 user=alice@example.com rows=34329
+2026-12-19T11:13:58.421Z DEBUG [cache] ReportCache.set key=report:9330 size=48 ttl=none
+2026-12-19T11:13:58.452Z INFO  [reports] export started reportId=9328 user=carol.d@example.com rows=3470
+2026-12-19T11:13:59.237Z DEBUG [cache] ReportCache.set key=report:9328 size=46 ttl=none
+2026-12-19T11:14:15.100Z INFO  [metrics] rss=272MB heapUsed=169MB reportCacheEntries=48 activeJobs=3
+2026-12-19T11:14:17.941Z INFO  [reports] export started reportId=9332 user=alice@example.com rows=6633
+2026-12-19T11:14:18.523Z DEBUG [cache] ReportCache.set key=report:9332 size=50 ttl=none
+2026-12-19T11:14:21.379Z INFO  [reports] export started reportId=9331 user=dev.patel@example.net rows=3210
+2026-12-19T11:14:21.907Z DEBUG [cache] ReportCache.set key=report:9331 size=49 ttl=none
+2026-12-19T11:14:45.100Z INFO  [metrics] rss=277MB heapUsed=172MB reportCacheEntries=50 activeJobs=3
+2026-12-19T11:14:59.739Z INFO  [reports] export started reportId=9333 user=alice@example.com rows=10211
+2026-12-19T11:15:00.037Z DEBUG [cache] ReportCache.set key=report:9333 size=51 ttl=none
+2026-12-19T11:15:15.100Z INFO  [metrics] rss=279MB heapUsed=173MB reportCacheEntries=51 activeJobs=0
+2026-12-19T11:15:24.490Z INFO  [reports] export started reportId=9334 user=dev.patel@example.net rows=35362
+2026-12-19T11:15:24.827Z DEBUG [cache] ReportCache.set key=report:9334 size=52 ttl=none
+2026-12-19T11:15:37.396Z INFO  [reports] export started reportId=9335 user=carol.d@example.com rows=32299
+2026-12-19T11:15:38.278Z DEBUG [cache] ReportCache.set key=report:9335 size=53 ttl=none
+2026-12-19T11:15:45.100Z INFO  [metrics] rss=289MB heapUsed=179MB reportCacheEntries=53 activeJobs=2
+2026-12-19T11:16:11.180Z INFO  [reports] export started reportId=9336 user=alice@example.com rows=9536
+2026-12-19T11:16:11.468Z DEBUG [cache] ReportCache.set key=report:9336 size=54 ttl=none
+2026-12-19T11:16:15.100Z INFO  [metrics] rss=292MB heapUsed=181MB reportCacheEntries=54 activeJobs=3
+2026-12-19T11:16:18.488Z INFO  [reports] export started reportId=9338 user=bob@example.org rows=30005
+2026-12-19T11:16:18.994Z DEBUG [cache] ReportCache.set key=report:9338 size=56 ttl=none
+2026-12-19T11:16:24.982Z INFO  [reports] export started reportId=9337 user=alice@example.com rows=17321
+2026-12-19T11:16:25.860Z DEBUG [cache] ReportCache.set key=report:9337 size=55 ttl=none
+2026-12-19T11:16:45.100Z INFO  [metrics] rss=297MB heapUsed=184MB reportCacheEntries=56 activeJobs=3
+2026-12-19T11:17:06.474Z INFO  [reports] export started reportId=9339 user=meera.k@example.com rows=38932
+2026-12-19T11:17:06.752Z DEBUG [cache] ReportCache.set key=report:9339 size=57 ttl=none
+2026-12-19T11:17:15.100Z INFO  [metrics] rss=300MB heapUsed=186MB reportCacheEntries=57 activeJobs=0
+2026-12-19T11:17:17.544Z INFO  [reports] export started reportId=9341 user=carol.d@example.com rows=7793
+2026-12-19T11:17:18.353Z DEBUG [cache] ReportCache.set key=report:9341 size=59 ttl=none
+2026-12-19T11:17:32.476Z INFO  [reports] export started reportId=9340 user=meera.k@example.com rows=9396
+2026-12-19T11:17:32.905Z DEBUG [cache] ReportCache.set key=report:9340 size=58 ttl=none
+2026-12-19T11:17:42.291Z INFO  [reports] export started reportId=9342 user=alice@example.com rows=26356
+2026-12-19T11:17:42.540Z DEBUG [cache] ReportCache.set key=report:9342 size=60 ttl=none
+2026-12-19T11:17:45.100Z INFO  [metrics] rss=309MB heapUsed=192MB reportCacheEntries=60 activeJobs=2
+2026-12-19T11:17:55.844Z INFO  [reports] export started reportId=9343 user=alice@example.com rows=18058
+2026-12-19T11:17:56.714Z DEBUG [cache] ReportCache.set key=report:9343 size=61 ttl=none
+2026-12-19T11:18:15.100Z INFO  [metrics] rss=315MB heapUsed=195MB reportCacheEntries=61 activeJobs=2
+2026-12-19T11:18:24.025Z INFO  [reports] export started reportId=9344 user=dev.patel@example.net rows=13623
+2026-12-19T11:18:24.378Z DEBUG [cache] ReportCache.set key=report:9344 size=62 ttl=none
+2026-12-19T11:18:40.161Z INFO  [reports] export started reportId=9345 user=carol.d@example.com rows=28098
+2026-12-19T11:18:40.512Z DEBUG [cache] ReportCache.set key=report:9345 size=63 ttl=none
+2026-12-19T11:18:45.100Z INFO  [metrics] rss=318MB heapUsed=197MB reportCacheEntries=63 activeJobs=1
+2026-12-19T11:18:54.504Z INFO  [reports] export started reportId=9347 user=carol.d@example.com rows=33211
+2026-12-19T11:18:54.886Z DEBUG [cache] ReportCache.set key=report:9347 size=65 ttl=none
+2026-12-19T11:19:10.712Z INFO  [reports] export started reportId=9346 user=bob@example.org rows=15476
+2026-12-19T11:19:11.279Z DEBUG [cache] ReportCache.set key=report:9346 size=64 ttl=none
+2026-12-19T11:19:15.100Z INFO  [metrics] rss=325MB heapUsed=202MB reportCacheEntries=65 activeJobs=3
+2026-12-19T11:19:20.858Z INFO  [reports] export started reportId=9348 user=meera.k@example.com rows=30049
+2026-12-19T11:19:21.408Z DEBUG [cache] ReportCache.set key=report:9348 size=66 ttl=none
+2026-12-19T11:19:22.249Z INFO  [reports] export started reportId=9349 user=carol.d@example.com rows=30010
+2026-12-19T11:19:22.946Z DEBUG [cache] ReportCache.set key=report:9349 size=67 ttl=none
+2026-12-19T11:19:45.100Z INFO  [metrics] rss=332MB heapUsed=206MB reportCacheEntries=67 activeJobs=1
+2026-12-19T11:20:08.370Z INFO  [reports] export started reportId=9350 user=carol.d@example.com rows=26452
+2026-12-19T11:20:08.738Z DEBUG [cache] ReportCache.set key=report:9350 size=68 ttl=none
+2026-12-19T11:20:15.100Z INFO  [metrics] rss=333MB heapUsed=206MB reportCacheEntries=68 activeJobs=1
+2026-12-19T11:20:27.207Z INFO  [reports] export started reportId=9351 user=alice@example.com rows=22786
+2026-12-19T11:20:27.671Z DEBUG [cache] ReportCache.set key=report:9351 size=69 ttl=none
+2026-12-19T11:20:45.100Z INFO  [metrics] rss=339MB heapUsed=210MB reportCacheEntries=69 activeJobs=3
+2026-12-19T11:21:04.961Z INFO  [reports] export started reportId=9353 user=carol.d@example.com rows=21080
+2026-12-19T11:21:05.803Z DEBUG [cache] ReportCache.set key=report:9353 size=71 ttl=none
+2026-12-19T11:21:09.592Z INFO  [reports] export started reportId=9352 user=bob@example.org rows=5063
+2026-12-19T11:21:10.154Z DEBUG [cache] ReportCache.set key=report:9352 size=70 ttl=none
+2026-12-19T11:21:15.100Z INFO  [metrics] rss=344MB heapUsed=213MB reportCacheEntries=71 activeJobs=3
+2026-12-19T11:21:17.623Z INFO  [reports] export started reportId=9355 user=bob@example.org rows=13275
+2026-12-19T11:21:17.989Z DEBUG [cache] ReportCache.set key=report:9355 size=73 ttl=none
+2026-12-19T11:21:33.725Z INFO  [reports] export started reportId=9354 user=meera.k@example.com rows=2349
+2026-12-19T11:21:34.527Z DEBUG [cache] ReportCache.set key=report:9354 size=72 ttl=none
+2026-12-19T11:21:45.100Z INFO  [metrics] rss=350MB heapUsed=217MB reportCacheEntries=73 activeJobs=0
+2026-12-19T11:21:46.156Z INFO  [reports] export started reportId=9356 user=dev.patel@example.net rows=35653
+2026-12-19T11:21:46.717Z DEBUG [cache] ReportCache.set key=report:9356 size=74 ttl=none
+2026-12-19T11:21:58.306Z INFO  [reports] export started reportId=9357 user=carol.d@example.com rows=13595
+2026-12-19T11:21:58.868Z DEBUG [cache] ReportCache.set key=report:9357 size=75 ttl=none
+2026-12-19T11:22:11.803Z INFO  [reports] export started reportId=9358 user=alice@example.com rows=17154
+2026-12-19T11:22:12.205Z DEBUG [cache] ReportCache.set key=report:9358 size=76 ttl=none
+2026-12-19T11:22:15.100Z INFO  [metrics] rss=361MB heapUsed=224MB reportCacheEntries=76 activeJobs=3
+2026-12-19T11:22:23.816Z INFO  [reports] export started reportId=9359 user=carol.d@example.com rows=38696
+2026-12-19T11:22:24.153Z DEBUG [cache] ReportCache.set key=report:9359 size=77 ttl=none
+2026-12-19T11:22:28.398Z INFO  [reports] export started reportId=9361 user=alice@example.com rows=5324
+2026-12-19T11:22:28.684Z DEBUG [cache] ReportCache.set key=report:9361 size=79 ttl=none
+2026-12-19T11:22:31.081Z INFO  [reports] export started reportId=9360 user=meera.k@example.com rows=16918
+2026-12-19T11:22:31.419Z DEBUG [cache] ReportCache.set key=report:9360 size=78 ttl=none
+2026-12-19T11:22:45.100Z INFO  [metrics] rss=369MB heapUsed=229MB reportCacheEntries=79 activeJobs=0
+2026-12-19T11:23:07.217Z INFO  [reports] export started reportId=9362 user=meera.k@example.com rows=29086
+2026-12-19T11:23:07.579Z DEBUG [cache] ReportCache.set key=report:9362 size=80 ttl=none
+2026-12-19T11:23:15.100Z INFO  [metrics] rss=372MB heapUsed=231MB reportCacheEntries=80 activeJobs=0
+2026-12-19T11:23:22.727Z INFO  [reports] export started reportId=9364 user=alice@example.com rows=7569
+2026-12-19T11:23:23.234Z DEBUG [cache] ReportCache.set key=report:9364 size=82 ttl=none
+2026-12-19T11:23:33.627Z INFO  [reports] export started reportId=9363 user=carol.d@example.com rows=34773
+2026-12-19T11:23:34.087Z DEBUG [cache] ReportCache.set key=report:9363 size=81 ttl=none
+2026-12-19T11:23:45.100Z INFO  [metrics] rss=380MB heapUsed=236MB reportCacheEntries=82 activeJobs=0
+2026-12-19T11:23:55.909Z INFO  [reports] export started reportId=9365 user=meera.k@example.com rows=22690
+2026-12-19T11:23:56.785Z DEBUG [cache] ReportCache.set key=report:9365 size=83 ttl=none
+2026-12-19T11:24:15.100Z INFO  [metrics] rss=381MB heapUsed=236MB reportCacheEntries=83 activeJobs=3
+2026-12-19T11:24:16.736Z INFO  [reports] export started reportId=9366 user=dev.patel@example.net rows=33592
+2026-12-19T11:24:17.514Z DEBUG [cache] ReportCache.set key=report:9366 size=84 ttl=none
+2026-12-19T11:24:32.881Z INFO  [reports] export started reportId=9367 user=dev.patel@example.net rows=17448
+2026-12-19T11:24:33.440Z DEBUG [cache] ReportCache.set key=report:9367 size=85 ttl=none
+2026-12-19T11:24:45.100Z INFO  [metrics] rss=389MB heapUsed=241MB reportCacheEntries=85 activeJobs=2
+2026-12-19T11:24:51.366Z INFO  [reports] export started reportId=9368 user=bob@example.org rows=22524
+2026-12-19T11:24:52.187Z DEBUG [cache] ReportCache.set key=report:9368 size=86 ttl=none
+2026-12-19T11:25:10.843Z INFO  [reports] export started reportId=9369 user=carol.d@example.com rows=11408
+2026-12-19T11:25:11.048Z DEBUG [cache] ReportCache.set key=report:9369 size=87 ttl=none
+2026-12-19T11:25:15.100Z INFO  [metrics] rss=396MB heapUsed=246MB reportCacheEntries=87 activeJobs=3
+2026-12-19T11:25:38.904Z INFO  [reports] export started reportId=9370 user=bob@example.org rows=24620
+2026-12-19T11:25:39.732Z DEBUG [cache] ReportCache.set key=report:9370 size=88 ttl=none
+2026-12-19T11:25:45.100Z INFO  [metrics] rss=397MB heapUsed=246MB reportCacheEntries=88 activeJobs=3
+2026-12-19T11:26:06.008Z INFO  [reports] export started reportId=9371 user=meera.k@example.com rows=21615
+2026-12-19T11:26:06.261Z DEBUG [cache] ReportCache.set key=report:9371 size=89 ttl=none
+2026-12-19T11:26:15.100Z INFO  [metrics] rss=401MB heapUsed=249MB reportCacheEntries=89 activeJobs=2
+2026-12-19T11:26:34.776Z INFO  [reports] export started reportId=9372 user=dev.patel@example.net rows=27991
+2026-12-19T11:26:35.295Z DEBUG [cache] ReportCache.set key=report:9372 size=90 ttl=none
+2026-12-19T11:26:45.100Z INFO  [metrics] rss=404MB heapUsed=250MB reportCacheEntries=90 activeJobs=0
+2026-12-19T11:26:46.819Z INFO  [reports] export started reportId=9373 user=meera.k@example.com rows=23797
+2026-12-19T11:26:47.330Z DEBUG [cache] ReportCache.set key=report:9373 size=91 ttl=none
+2026-12-19T11:27:15.100Z INFO  [metrics] rss=412MB heapUsed=255MB reportCacheEntries=91 activeJobs=2
+2026-12-19T11:27:21.701Z INFO  [reports] export started reportId=9376 user=bob@example.org rows=11498
+2026-12-19T11:27:22.435Z DEBUG [cache] ReportCache.set key=report:9376 size=94 ttl=none
+2026-12-19T11:27:24.462Z INFO  [reports] export started reportId=9374 user=alice@example.com rows=5257
+2026-12-19T11:27:24.924Z DEBUG [cache] ReportCache.set key=report:9374 size=92 ttl=none
+2026-12-19T11:27:29.430Z INFO  [reports] export started reportId=9375 user=carol.d@example.com rows=6450
+2026-12-19T11:27:30.121Z DEBUG [cache] ReportCache.set key=report:9375 size=93 ttl=none
+2026-12-19T11:27:45.100Z INFO  [metrics] rss=417MB heapUsed=259MB reportCacheEntries=94 activeJobs=2
+2026-12-19T11:27:47.808Z INFO  [reports] export started reportId=9379 user=dev.patel@example.net rows=2063
+2026-12-19T11:27:48.609Z DEBUG [cache] ReportCache.set key=report:9379 size=97 ttl=none
+2026-12-19T11:28:05.326Z INFO  [reports] export started reportId=9378 user=carol.d@example.com rows=37054
+2026-12-19T11:28:06.118Z DEBUG [cache] ReportCache.set key=report:9378 size=96 ttl=none
+2026-12-19T11:28:12.316Z INFO  [reports] export started reportId=9377 user=meera.k@example.com rows=25328
+2026-12-19T11:28:12.593Z DEBUG [cache] ReportCache.set key=report:9377 size=95 ttl=none
+2026-12-19T11:28:15.100Z INFO  [metrics] rss=426MB heapUsed=264MB reportCacheEntries=97 activeJobs=3
+2026-12-19T11:28:16.650Z INFO  [reports] export started reportId=9381 user=alice@example.com rows=15381
+2026-12-19T11:28:17.146Z DEBUG [cache] ReportCache.set key=report:9381 size=99 ttl=none
+2026-12-19T11:28:30.148Z INFO  [reports] export started reportId=9380 user=dev.patel@example.net rows=38981
+2026-12-19T11:28:30.979Z DEBUG [cache] ReportCache.set key=report:9380 size=98 ttl=none
+2026-12-19T11:28:45.100Z INFO  [metrics] rss=435MB heapUsed=270MB reportCacheEntries=99 activeJobs=0
+2026-12-19T11:28:52.423Z INFO  [reports] export started reportId=9382 user=alice@example.com rows=39292
+2026-12-19T11:28:53.093Z DEBUG [cache] ReportCache.set key=report:9382 size=100 ttl=none
+2026-12-19T11:29:15.100Z INFO  [metrics] rss=439MB heapUsed=272MB reportCacheEntries=100 activeJobs=0
+2026-12-19T11:29:20.753Z INFO  [reports] export started reportId=9383 user=meera.k@example.com rows=5949
+2026-12-19T11:29:21.327Z DEBUG [cache] ReportCache.set key=report:9383 size=101 ttl=none
+2026-12-19T11:29:45.100Z INFO  [metrics] rss=444MB heapUsed=275MB reportCacheEntries=101 activeJobs=1
+2026-12-19T11:29:45.200Z WARN  [metrics] memory pressure: rss=444MB of 512MB limit
+2026-12-19T11:30:02.946Z INFO  [reports] export started reportId=9385 user=bob@example.org rows=9142
+2026-12-19T11:30:03.358Z DEBUG [cache] ReportCache.set key=report:9385 size=103 ttl=none
+2026-12-19T11:30:07.362Z INFO  [reports] export started reportId=9384 user=alice@example.com rows=33144
+2026-12-19T11:30:08.120Z DEBUG [cache] ReportCache.set key=report:9384 size=102 ttl=none
+2026-12-19T11:30:15.100Z INFO  [metrics] rss=446MB heapUsed=277MB reportCacheEntries=103 activeJobs=1
+2026-12-19T11:30:15.200Z WARN  [metrics] memory pressure: rss=446MB of 512MB limit
+2026-12-19T11:30:19.121Z INFO  [reports] export started reportId=9386 user=alice@example.com rows=16100
+2026-12-19T11:30:20.014Z DEBUG [cache] ReportCache.set key=report:9386 size=104 ttl=none
+2026-12-19T11:30:21.101Z INFO  [reports] export started reportId=9387 user=carol.d@example.com rows=37063
+2026-12-19T11:30:21.586Z DEBUG [cache] ReportCache.set key=report:9387 size=105 ttl=none
+2026-12-19T11:30:45.100Z INFO  [metrics] rss=452MB heapUsed=280MB reportCacheEntries=105 activeJobs=1
+2026-12-19T11:30:45.200Z WARN  [metrics] memory pressure: rss=452MB of 512MB limit
+2026-12-19T11:31:01.013Z INFO  [reports] export started reportId=9389 user=meera.k@example.com rows=6216
+2026-12-19T11:31:01.838Z DEBUG [cache] ReportCache.set key=report:9389 size=107 ttl=none
+2026-12-19T11:31:01.944Z INFO  [reports] export started reportId=9388 user=carol.d@example.com rows=24543
+2026-12-19T11:31:02.428Z DEBUG [cache] ReportCache.set key=report:9388 size=106 ttl=none
+2026-12-19T11:31:15.100Z INFO  [metrics] rss=460MB heapUsed=285MB reportCacheEntries=107 activeJobs=0
+2026-12-19T11:31:15.200Z WARN  [metrics] memory pressure: rss=460MB of 512MB limit
+2026-12-19T11:31:24.038Z INFO  [reports] export started reportId=9390 user=alice@example.com rows=31760
+2026-12-19T11:31:24.563Z DEBUG [cache] ReportCache.set key=report:9390 size=108 ttl=none
+2026-12-19T11:31:36.524Z INFO  [reports] export started reportId=9391 user=meera.k@example.com rows=8522
+2026-12-19T11:31:37.247Z DEBUG [cache] ReportCache.set key=report:9391 size=109 ttl=none
+2026-12-19T11:31:45.100Z INFO  [metrics] rss=465MB heapUsed=288MB reportCacheEntries=109 activeJobs=0
+2026-12-19T11:31:45.200Z WARN  [metrics] memory pressure: rss=465MB of 512MB limit
+2026-12-19T11:31:54.155Z INFO  [reports] export started reportId=9393 user=carol.d@example.com rows=17051
+2026-12-19T11:31:54.784Z DEBUG [cache] ReportCache.set key=report:9393 size=111 ttl=none
+2026-12-19T11:32:12.385Z INFO  [reports] export started reportId=9392 user=meera.k@example.com rows=7419
+2026-12-19T11:32:12.707Z DEBUG [cache] ReportCache.set key=report:9392 size=110 ttl=none
+2026-12-19T11:32:15.100Z INFO  [metrics] rss=476MB heapUsed=295MB reportCacheEntries=111 activeJobs=2
+2026-12-19T11:32:15.200Z WARN  [metrics] memory pressure: rss=476MB of 512MB limit
+2026-12-19T11:32:33.579Z INFO  [reports] export started reportId=9396 user=meera.k@example.com rows=35742
+2026-12-19T11:32:34.233Z DEBUG [cache] ReportCache.set key=report:9396 size=114 ttl=none
+2026-12-19T11:32:36.658Z INFO  [reports] export started reportId=9395 user=alice@example.com rows=21776
+2026-12-19T11:32:36.735Z INFO  [reports] export started reportId=9394 user=dev.patel@example.net rows=14803
+2026-12-19T11:32:37.184Z DEBUG [cache] ReportCache.set key=report:9395 size=113 ttl=none
+2026-12-19T11:32:37.235Z DEBUG [cache] ReportCache.set key=report:9394 size=112 ttl=none
+2026-12-19T11:32:45.100Z INFO  [metrics] rss=480MB heapUsed=298MB reportCacheEntries=114 activeJobs=0
+2026-12-19T11:32:45.200Z WARN  [metrics] memory pressure: rss=480MB of 512MB limit
+2026-12-19T11:32:46.505Z INFO  [reports] export started reportId=9397 user=alice@example.com rows=15748
+2026-12-19T11:32:47.080Z DEBUG [cache] ReportCache.set key=report:9397 size=115 ttl=none
+2026-12-19T11:33:15.100Z INFO  [metrics] rss=484MB heapUsed=300MB reportCacheEntries=115 activeJobs=0
+2026-12-19T11:33:15.200Z WARN  [metrics] memory pressure: rss=484MB of 512MB limit
+2026-12-19T11:33:21.854Z INFO  [reports] export started reportId=9399 user=dev.patel@example.net rows=6194
+2026-12-19T11:33:22.109Z DEBUG [cache] ReportCache.set key=report:9399 size=117 ttl=none
+2026-12-19T11:33:42.235Z INFO  [reports] export started reportId=9398 user=alice@example.com rows=30963
+2026-12-19T11:33:42.531Z DEBUG [cache] ReportCache.set key=report:9398 size=116 ttl=none
+2026-12-19T11:33:45.100Z INFO  [metrics] rss=493MB heapUsed=306MB reportCacheEntries=117 activeJobs=3
+2026-12-19T11:33:45.200Z WARN  [metrics] memory pressure: rss=493MB of 512MB limit
+2026-12-19T11:33:52.795Z INFO  [reports] export started reportId=9402 user=bob@example.org rows=25801
+2026-12-19T11:33:53.637Z DEBUG [cache] ReportCache.set key=report:9402 size=120 ttl=none
+2026-12-19T11:33:57.370Z INFO  [reports] export started reportId=9401 user=meera.k@example.com rows=38266
+2026-12-19T11:33:57.707Z DEBUG [cache] ReportCache.set key=report:9401 size=119 ttl=none
+2026-12-19T11:34:08.204Z INFO  [reports] export started reportId=9400 user=dev.patel@example.net rows=34474
+2026-12-19T11:34:09.001Z DEBUG [cache] ReportCache.set key=report:9400 size=118 ttl=none
+2026-12-19T11:34:15.100Z INFO  [metrics] rss=499MB heapUsed=309MB reportCacheEntries=120 activeJobs=2
+2026-12-19T11:34:15.200Z WARN  [metrics] memory pressure: rss=499MB of 512MB limit
+2026-12-19T11:34:25.086Z INFO  [reports] export started reportId=9403 user=alice@example.com rows=9926
+2026-12-19T11:34:25.765Z DEBUG [cache] ReportCache.set key=report:9403 size=121 ttl=none
+2026-12-19T11:34:45.100Z INFO  [metrics] rss=507MB heapUsed=314MB reportCacheEntries=121 activeJobs=0
+2026-12-19T11:34:45.500Z WARN  [gc] Mark-sweep 507.2 (512.0) -> 506.8 (512.0) MB, 412.3 / 0.0 ms (average mu = 0.121) allocation failure; scavenge might not succeed
+Dec 19 11:34:45 ip-10-0-2-15 kernel: [55411.552] Memory cgroup out of memory: Killed process 2305 (node) total-vm:1412312kB, anon-rss:536132kB, file-rss:0kB, shmem-rss:0kB
+Dec 19 11:34:45 ip-10-0-2-15 dockerd[812]: container shop-worker exited with code 137 (OOMKilled=true)
+2026-12-19T11:34:48.500Z INFO  [docker] restart policy: always, restarting shop-worker
+2026-12-19T11:34:49.000Z INFO  [boot] Starting shop-worker v2.13.4 pid=2306 memory_limit=512MB
+2026-12-19T11:34:49.040Z INFO  [config] REPORT_SERVICE_APIKEY=FAKE_demo_key_586ed507c7d75527 REDIS_URL=redis://:fakeRedisPass@redis.internal:6379/0
+2026-12-19T11:34:49.060Z INFO  [cache] ReportCache initialised maxEntries=unbounded ttl=none
+2026-12-19T11:34:49.090Z INFO  [boot] shop-worker ready, consuming queue report-exports
+2026-12-19T11:34:53.087Z INFO  [reports] export started reportId=9405 user=meera.k@example.com rows=27879
+2026-12-19T11:34:53.844Z DEBUG [cache] ReportCache.set key=report:9405 size=2 ttl=none
+2026-12-19T11:35:03.604Z INFO  [reports] export started reportId=9404 user=carol.d@example.com rows=25853
+2026-12-19T11:35:03.852Z DEBUG [cache] ReportCache.set key=report:9404 size=1 ttl=none
+2026-12-19T11:35:19.000Z INFO  [metrics] rss=126MB heapUsed=78MB reportCacheEntries=2 activeJobs=1
+2026-12-19T11:35:37.155Z INFO  [reports] export started reportId=9406 user=carol.d@example.com rows=5864
+2026-12-19T11:35:38.047Z DEBUG [cache] ReportCache.set key=report:9406 size=3 ttl=none
+2026-12-19T11:35:49.000Z INFO  [metrics] rss=126MB heapUsed=78MB reportCacheEntries=3 activeJobs=2
+2026-12-19T11:36:07.733Z INFO  [reports] export started reportId=9407 user=alice@example.com rows=20716
+2026-12-19T11:36:08.356Z DEBUG [cache] ReportCache.set key=report:9407 size=4 ttl=none
+2026-12-19T11:36:19.000Z INFO  [metrics] rss=129MB heapUsed=80MB reportCacheEntries=4 activeJobs=1
+2026-12-19T11:36:41.515Z INFO  [reports] export started reportId=9408 user=carol.d@example.com rows=26157
+2026-12-19T11:36:42.192Z DEBUG [cache] ReportCache.set key=report:9408 size=5 ttl=none
+2026-12-19T11:36:49.000Z INFO  [metrics] rss=134MB heapUsed=83MB reportCacheEntries=5 activeJobs=3
+2026-12-19T11:36:50.217Z INFO  [reports] export started reportId=9409 user=meera.k@example.com rows=20772
+2026-12-19T11:36:50.453Z DEBUG [cache] ReportCache.set key=report:9409 size=6 ttl=none
+2026-12-19T11:37:02.686Z INFO  [reports] export started reportId=9410 user=carol.d@example.com rows=4384
+2026-12-19T11:37:03.013Z DEBUG [cache] ReportCache.set key=report:9410 size=7 ttl=none
+2026-12-19T11:37:19.000Z INFO  [metrics] rss=142MB heapUsed=88MB reportCacheEntries=7 activeJobs=0
+2026-12-19T11:37:24.988Z INFO  [reports] export started reportId=9412 user=dev.patel@example.net rows=17254
+2026-12-19T11:37:25.290Z DEBUG [cache] ReportCache.set key=report:9412 size=9 ttl=none
+2026-12-19T11:37:25.572Z INFO  [reports] export started reportId=9413 user=meera.k@example.com rows=10505
+2026-12-19T11:37:26.371Z DEBUG [cache] ReportCache.set key=report:9413 size=10 ttl=none
+2026-12-19T11:37:36.234Z INFO  [reports] export started reportId=9411 user=carol.d@example.com rows=28621
+2026-12-19T11:37:36.537Z DEBUG [cache] ReportCache.set key=report:9411 size=8 ttl=none
+2026-12-19T11:37:49.000Z INFO  [metrics] rss=151MB heapUsed=94MB reportCacheEntries=10 activeJobs=0
+2026-12-19T11:37:56.678Z INFO  [reports] export started reportId=9415 user=meera.k@example.com rows=31088
+2026-12-19T11:37:57.244Z DEBUG [cache] ReportCache.set key=report:9415 size=12 ttl=none
+2026-12-19T11:38:10.185Z INFO  [reports] export started reportId=9416 user=meera.k@example.com rows=27671
+2026-12-19T11:38:10.760Z DEBUG [cache] ReportCache.set key=report:9416 size=13 ttl=none
+2026-12-19T11:38:13.495Z INFO  [reports] export started reportId=9414 user=carol.d@example.com rows=16887
+2026-12-19T11:38:14.020Z DEBUG [cache] ReportCache.set key=report:9414 size=11 ttl=none
+2026-12-19T11:38:19.000Z INFO  [metrics] rss=161MB heapUsed=100MB reportCacheEntries=13 activeJobs=1
+2026-12-19T11:38:28.273Z INFO  [reports] export started reportId=9417 user=bob@example.org rows=5455
+2026-12-19T11:38:28.601Z DEBUG [cache] ReportCache.set key=report:9417 size=14 ttl=none
+2026-12-19T11:38:49.000Z INFO  [metrics] rss=163MB heapUsed=101MB reportCacheEntries=14 activeJobs=3
+2026-12-19T11:39:06.014Z INFO  [reports] export started reportId=9418 user=alice@example.com rows=38418
+2026-12-19T11:39:06.913Z DEBUG [cache] ReportCache.set key=report:9418 size=15 ttl=none
+2026-12-19T11:39:08.291Z INFO  [reports] export started reportId=9419 user=alice@example.com rows=2800
+2026-12-19T11:39:09.090Z DEBUG [cache] ReportCache.set key=report:9419 size=16 ttl=none
+2026-12-19T11:39:19.000Z INFO  [metrics] rss=169MB heapUsed=105MB reportCacheEntries=16 activeJobs=2
+2026-12-19T11:39:24.692Z INFO  [reports] export started reportId=9420 user=meera.k@example.com rows=9593
+2026-12-19T11:39:25.219Z DEBUG [cache] ReportCache.set key=report:9420 size=17 ttl=none
+2026-12-19T11:39:33.248Z INFO  [reports] export started reportId=9422 user=meera.k@example.com rows=34423
+2026-12-19T11:39:33.750Z DEBUG [cache] ReportCache.set key=report:9422 size=19 ttl=none
+2026-12-19T11:39:40.082Z INFO  [reports] export started reportId=9421 user=carol.d@example.com rows=35245
+2026-12-19T11:39:40.518Z DEBUG [cache] ReportCache.set key=report:9421 size=18 ttl=none
+2026-12-19T11:39:49.000Z INFO  [metrics] rss=180MB heapUsed=112MB reportCacheEntries=19 activeJobs=2
+2026-12-19T11:39:50.424Z INFO  [reports] export started reportId=9424 user=dev.patel@example.net rows=14129
+2026-12-19T11:39:50.801Z DEBUG [cache] ReportCache.set key=report:9424 size=21 ttl=none
+2026-12-19T11:40:15.034Z INFO  [reports] export started reportId=9423 user=alice@example.com rows=26431
+2026-12-19T11:40:15.526Z DEBUG [cache] ReportCache.set key=report:9423 size=20 ttl=none
+2026-12-19T11:40:19.000Z INFO  [metrics] rss=183MB heapUsed=113MB reportCacheEntries=21 activeJobs=1
+2026-12-19T11:40:25.637Z INFO  [reports] export started reportId=9427 user=alice@example.com rows=31065
+2026-12-19T11:40:26.128Z DEBUG [cache] ReportCache.set key=report:9427 size=24 ttl=none
+2026-12-19T11:40:37.177Z INFO  [reports] export started reportId=9426 user=dev.patel@example.net rows=19782
+2026-12-19T11:40:37.876Z DEBUG [cache] ReportCache.set key=report:9426 size=23 ttl=none
+2026-12-19T11:40:45.704Z INFO  [reports] export started reportId=9425 user=bob@example.org rows=32826
+2026-12-19T11:40:46.068Z DEBUG [cache] ReportCache.set key=report:9425 size=22 ttl=none
+2026-12-19T11:40:49.000Z INFO  [metrics] rss=195MB heapUsed=121MB reportCacheEntries=24 activeJobs=3
+2026-12-19T11:40:52.521Z INFO  [reports] export started reportId=9428 user=bob@example.org rows=12655
+2026-12-19T11:40:53.037Z DEBUG [cache] ReportCache.set key=report:9428 size=25 ttl=none
+2026-12-19T11:41:19.000Z INFO  [metrics] rss=200MB heapUsed=124MB reportCacheEntries=25 activeJobs=0
+2026-12-19T11:41:25.013Z INFO  [reports] export started reportId=9429 user=carol.d@example.com rows=39570
+2026-12-19T11:41:25.275Z DEBUG [cache] ReportCache.set key=report:9429 size=26 ttl=none
+2026-12-19T11:41:30.455Z INFO  [reports] export started reportId=9431 user=alice@example.com rows=9542
+2026-12-19T11:41:31.161Z DEBUG [cache] ReportCache.set key=report:9431 size=28 ttl=none
+2026-12-19T11:41:33.862Z INFO  [reports] export started reportId=9430 user=meera.k@example.com rows=9151
+2026-12-19T11:41:34.462Z DEBUG [cache] ReportCache.set key=report:9430 size=27 ttl=none
+2026-12-19T11:41:49.000Z INFO  [metrics] rss=210MB heapUsed=130MB reportCacheEntries=28 activeJobs=2
+2026-12-19T11:41:53.083Z INFO  [reports] export started reportId=9432 user=alice@example.com rows=22843
+2026-12-19T11:41:53.585Z DEBUG [cache] ReportCache.set key=report:9432 size=29 ttl=none
+2026-12-19T11:42:00.144Z INFO  [reports] export started reportId=9433 user=meera.k@example.com rows=14661
+2026-12-19T11:42:01.020Z DEBUG [cache] ReportCache.set key=report:9433 size=30 ttl=none
+2026-12-19T11:42:19.000Z INFO  [metrics] rss=217MB heapUsed=135MB reportCacheEntries=30 activeJobs=2
+2026-12-19T11:42:31.418Z INFO  [reports] export started reportId=9434 user=carol.d@example.com rows=23924
+2026-12-19T11:42:32.104Z DEBUG [cache] ReportCache.set key=report:9434 size=31 ttl=none
+2026-12-19T11:42:35.919Z INFO  [reports] export started reportId=9436 user=dev.patel@example.net rows=28499
+2026-12-19T11:42:36.447Z DEBUG [cache] ReportCache.set key=report:9436 size=33 ttl=none
+2026-12-19T11:42:41.488Z INFO  [reports] export started reportId=9435 user=dev.patel@example.net rows=32819
+2026-12-19T11:42:41.706Z DEBUG [cache] ReportCache.set key=report:9435 size=32 ttl=none
+2026-12-19T11:42:49.000Z INFO  [metrics] rss=224MB heapUsed=139MB reportCacheEntries=33 activeJobs=1
+2026-12-19T11:42:51.967Z INFO  [reports] export started reportId=9438 user=bob@example.org rows=12224
+2026-12-19T11:42:52.443Z DEBUG [cache] ReportCache.set key=report:9438 size=35 ttl=none
+2026-12-19T11:43:06.561Z INFO  [reports] export started reportId=9439 user=bob@example.org rows=15422
+2026-12-19T11:43:06.978Z DEBUG [cache] ReportCache.set key=report:9439 size=36 ttl=none
+2026-12-19T11:43:15.384Z INFO  [reports] export started reportId=9437 user=bob@example.org rows=25159
+2026-12-19T11:43:16.054Z DEBUG [cache] ReportCache.set key=report:9437 size=34 ttl=none
+2026-12-19T11:43:19.000Z INFO  [metrics] rss=232MB heapUsed=144MB reportCacheEntries=36 activeJobs=3
+2026-12-19T11:43:25.079Z INFO  [reports] export started reportId=9442 user=meera.k@example.com rows=8164
+2026-12-19T11:43:25.647Z DEBUG [cache] ReportCache.set key=report:9442 size=39 ttl=none
+2026-12-19T11:43:27.471Z INFO  [reports] export started reportId=9440 user=dev.patel@example.net rows=29905
+2026-12-19T11:43:28.104Z DEBUG [cache] ReportCache.set key=report:9440 size=37 ttl=none
+2026-12-19T11:43:45.292Z INFO  [reports] export started reportId=9441 user=carol.d@example.com rows=37283
+2026-12-19T11:43:45.586Z DEBUG [cache] ReportCache.set key=report:9441 size=38 ttl=none
+2026-12-19T11:43:49.000Z INFO  [metrics] rss=244MB heapUsed=151MB reportCacheEntries=39 activeJobs=0
+2026-12-19T11:43:58.281Z INFO  [reports] export started reportId=9444 user=alice@example.com rows=24349
+2026-12-19T11:43:59.128Z DEBUG [cache] ReportCache.set key=report:9444 size=41 ttl=none
+2026-12-19T11:44:09.627Z INFO  [reports] export started reportId=9443 user=carol.d@example.com rows=8802
+2026-12-19T11:44:09.974Z DEBUG [cache] ReportCache.set key=report:9443 size=40 ttl=none
+2026-12-19T11:44:13.185Z INFO  [reports] export started reportId=9445 user=alice@example.com rows=2272
+2026-12-19T11:44:13.652Z DEBUG [cache] ReportCache.set key=report:9445 size=42 ttl=none
+2026-12-19T11:44:19.000Z INFO  [metrics] rss=252MB heapUsed=156MB reportCacheEntries=42 activeJobs=3
+2026-12-19T11:44:29.878Z INFO  [reports] export started reportId=9446 user=carol.d@example.com rows=4922
+2026-12-19T11:44:30.503Z DEBUG [cache] ReportCache.set key=report:9446 size=43 ttl=none
+2026-12-19T11:44:41.216Z INFO  [reports] export started reportId=9448 user=carol.d@example.com rows=22438
+2026-12-19T11:44:41.958Z DEBUG [cache] ReportCache.set key=report:9448 size=45 ttl=none
+2026-12-19T11:44:46.099Z INFO  [reports] export started reportId=9447 user=meera.k@example.com rows=34144
+2026-12-19T11:44:46.357Z DEBUG [cache] ReportCache.set key=report:9447 size=44 ttl=none
+2026-12-19T11:44:49.000Z INFO  [metrics] rss=260MB heapUsed=161MB reportCacheEntries=45 activeJobs=1
+2026-12-19T11:45:05.382Z INFO  [reports] export started reportId=9450 user=alice@example.com rows=34339
+2026-12-19T11:45:05.798Z INFO  [reports] export started reportId=9449 user=bob@example.org rows=18344
+2026-12-19T11:45:06.070Z DEBUG [cache] ReportCache.set key=report:9449 size=46 ttl=none
+2026-12-19T11:45:06.237Z DEBUG [cache] ReportCache.set key=report:9450 size=47 ttl=none
+2026-12-19T11:45:19.000Z INFO  [metrics] rss=271MB heapUsed=168MB reportCacheEntries=47 activeJobs=0
+2026-12-19T11:45:26.720Z INFO  [reports] export started reportId=9451 user=carol.d@example.com rows=13731
+2026-12-19T11:45:27.301Z DEBUG [cache] ReportCache.set key=report:9451 size=48 ttl=none
+2026-12-19T11:45:49.000Z INFO  [metrics] rss=272MB heapUsed=169MB reportCacheEntries=48 activeJobs=1
+2026-12-19T11:46:10.013Z INFO  [reports] export started reportId=9452 user=dev.patel@example.net rows=23464
+2026-12-19T11:46:10.891Z DEBUG [cache] ReportCache.set key=report:9452 size=49 ttl=none
+2026-12-19T11:46:19.000Z INFO  [metrics] rss=275MB heapUsed=171MB reportCacheEntries=49 activeJobs=1
+2026-12-19T11:46:27.697Z INFO  [reports] export started reportId=9453 user=dev.patel@example.net rows=7503
+2026-12-19T11:46:28.059Z DEBUG [cache] ReportCache.set key=report:9453 size=50 ttl=none
+2026-12-19T11:46:31.124Z INFO  [reports] export started reportId=9454 user=bob@example.org rows=34902
+2026-12-19T11:46:31.394Z DEBUG [cache] ReportCache.set key=report:9454 size=51 ttl=none
+2026-12-19T11:46:49.000Z INFO  [metrics] rss=279MB heapUsed=173MB reportCacheEntries=51 activeJobs=1
+2026-12-19T11:47:10.238Z INFO  [reports] export started reportId=9455 user=alice@example.com rows=8412
+2026-12-19T11:47:11.109Z DEBUG [cache] ReportCache.set key=report:9455 size=52 ttl=none
+2026-12-19T11:47:19.000Z INFO  [metrics] rss=283MB heapUsed=175MB reportCacheEntries=52 activeJobs=2
+2026-12-19T11:47:32.935Z INFO  [reports] export started reportId=9456 user=bob@example.org rows=12519
+2026-12-19T11:47:33.227Z DEBUG [cache] ReportCache.set key=report:9456 size=53 ttl=none
+2026-12-19T11:47:49.000Z INFO  [metrics] rss=285MB heapUsed=177MB reportCacheEntries=53 activeJobs=2
+2026-12-19T11:47:52.571Z INFO  [reports] export started reportId=9459 user=dev.patel@example.net rows=16495
+2026-12-19T11:47:53.291Z DEBUG [cache] ReportCache.set key=report:9459 size=56 ttl=none
+2026-12-19T11:47:58.685Z INFO  [reports] export started reportId=9457 user=carol.d@example.com rows=34570
+2026-12-19T11:47:59.389Z DEBUG [cache] ReportCache.set key=report:9457 size=54 ttl=none
+2026-12-19T11:48:04.252Z INFO  [reports] export started reportId=9458 user=meera.k@example.com rows=3877
+2026-12-19T11:48:04.813Z DEBUG [cache] ReportCache.set key=report:9458 size=55 ttl=none
+2026-12-19T11:48:19.000Z INFO  [metrics] rss=297MB heapUsed=184MB reportCacheEntries=56 activeJobs=0
+2026-12-19T11:48:24.856Z INFO  [reports] export started reportId=9460 user=alice@example.com rows=20280
+2026-12-19T11:48:25.206Z DEBUG [cache] ReportCache.set key=report:9460 size=57 ttl=none
+2026-12-19T11:48:49.000Z INFO  [metrics] rss=299MB heapUsed=185MB reportCacheEntries=57 activeJobs=1
+2026-12-19T11:48:53.264Z INFO  [reports] export started reportId=9461 user=dev.patel@example.net rows=18525
+2026-12-19T11:48:54.143Z DEBUG [cache] ReportCache.set key=report:9461 size=58 ttl=none
+2026-12-19T11:49:19.000Z INFO  [metrics] rss=306MB heapUsed=190MB reportCacheEntries=58 activeJobs=3
+2026-12-19T11:49:22.555Z INFO  [reports] export started reportId=9462 user=dev.patel@example.net rows=6074
+2026-12-19T11:49:22.966Z DEBUG [cache] ReportCache.set key=report:9462 size=59 ttl=none
+2026-12-19T11:49:23.427Z INFO  [reports] export started reportId=9463 user=meera.k@example.com rows=20893
+2026-12-19T11:49:23.699Z INFO  [reports] export started reportId=9464 user=dev.patel@example.net rows=33208
+2026-12-19T11:49:24.019Z DEBUG [cache] ReportCache.set key=report:9463 size=60 ttl=none
+2026-12-19T11:49:24.557Z DEBUG [cache] ReportCache.set key=report:9464 size=61 ttl=none
+2026-12-19T11:49:49.000Z INFO  [metrics] rss=312MB heapUsed=193MB reportCacheEntries=61 activeJobs=1
+2026-12-19T11:49:56.429Z INFO  [reports] export started reportId=9466 user=bob@example.org rows=3115
+2026-12-19T11:49:57.314Z DEBUG [cache] ReportCache.set key=report:9466 size=63 ttl=none
+2026-12-19T11:50:12.314Z INFO  [reports] export started reportId=9465 user=bob@example.org rows=24018
+2026-12-19T11:50:12.597Z DEBUG [cache] ReportCache.set key=report:9465 size=62 ttl=none
+2026-12-19T11:50:19.000Z INFO  [metrics] rss=320MB heapUsed=198MB reportCacheEntries=63 activeJobs=0
+2026-12-19T11:50:23.501Z INFO  [reports] export started reportId=9467 user=alice@example.com rows=27995
+2026-12-19T11:50:24.039Z DEBUG [cache] ReportCache.set key=report:9467 size=64 ttl=none
+2026-12-19T11:50:49.000Z INFO  [metrics] rss=325MB heapUsed=202MB reportCacheEntries=64 activeJobs=3
+2026-12-19T11:51:07.315Z INFO  [reports] export started reportId=9468 user=alice@example.com rows=23869
+2026-12-19T11:51:07.620Z DEBUG [cache] ReportCache.set key=report:9468 size=65 ttl=none
+2026-12-19T11:51:19.000Z INFO  [metrics] rss=324MB heapUsed=201MB reportCacheEntries=65 activeJobs=0
+2026-12-19T11:51:31.395Z INFO  [reports] export started reportId=9470 user=bob@example.org rows=11767
+2026-12-19T11:51:31.686Z DEBUG [cache] ReportCache.set key=report:9470 size=67 ttl=none
+2026-12-19T11:51:38.552Z INFO  [reports] export started reportId=9469 user=meera.k@example.com rows=14230
+2026-12-19T11:51:39.143Z DEBUG [cache] ReportCache.set key=report:9469 size=66 ttl=none
+2026-12-19T11:51:49.000Z INFO  [metrics] rss=334MB heapUsed=207MB reportCacheEntries=67 activeJobs=2
+2026-12-19T11:51:50.679Z INFO  [reports] export started reportId=9471 user=dev.patel@example.net rows=21068
+2026-12-19T11:51:51.275Z DEBUG [cache] ReportCache.set key=report:9471 size=68 ttl=none
+2026-12-19T11:52:04.026Z INFO  [reports] export started reportId=9472 user=bob@example.org rows=31100
+2026-12-19T11:52:04.818Z DEBUG [cache] ReportCache.set key=report:9472 size=69 ttl=none
+2026-12-19T11:52:04.913Z INFO  [reports] export started reportId=9473 user=bob@example.org rows=14909
+2026-12-19T11:52:05.393Z DEBUG [cache] ReportCache.set key=report:9473 size=70 ttl=none
+2026-12-19T11:52:19.000Z INFO  [metrics] rss=341MB heapUsed=211MB reportCacheEntries=70 activeJobs=3
+2026-12-19T11:52:33.787Z INFO  [reports] export started reportId=9475 user=carol.d@example.com rows=23677
+2026-12-19T11:52:34.464Z DEBUG [cache] ReportCache.set key=report:9475 size=72 ttl=none
+2026-12-19T11:52:38.474Z INFO  [reports] export started reportId=9474 user=dev.patel@example.net rows=22912
+2026-12-19T11:52:39.135Z DEBUG [cache] ReportCache.set key=report:9474 size=71 ttl=none
+2026-12-19T11:52:49.000Z INFO  [metrics] rss=346MB heapUsed=215MB reportCacheEntries=72 activeJobs=1
+2026-12-19T11:53:15.087Z INFO  [reports] export started reportId=9476 user=alice@example.com rows=17437
+2026-12-19T11:53:15.714Z DEBUG [cache] ReportCache.set key=report:9476 size=73 ttl=none
+2026-12-19T11:53:19.000Z INFO  [metrics] rss=354MB heapUsed=219MB reportCacheEntries=73 activeJobs=2
+2026-12-19T11:53:35.832Z INFO  [reports] export started reportId=9479 user=dev.patel@example.net rows=33595
+2026-12-19T11:53:36.546Z DEBUG [cache] ReportCache.set key=report:9479 size=76 ttl=none
+2026-12-19T11:53:38.163Z INFO  [reports] export started reportId=9477 user=alice@example.com rows=39581
+2026-12-19T11:53:38.926Z DEBUG [cache] ReportCache.set key=report:9477 size=74 ttl=none
+2026-12-19T11:53:44.921Z INFO  [reports] export started reportId=9478 user=carol.d@example.com rows=34794
+2026-12-19T11:53:45.612Z DEBUG [cache] ReportCache.set key=report:9478 size=75 ttl=none
+2026-12-19T11:53:49.000Z INFO  [metrics] rss=363MB heapUsed=225MB reportCacheEntries=76 activeJobs=3
+2026-12-19T11:54:06.735Z INFO  [reports] export started reportId=9481 user=bob@example.org rows=3657
+2026-12-19T11:54:07.510Z DEBUG [cache] ReportCache.set key=report:9481 size=78 ttl=none
+2026-12-19T11:54:09.504Z INFO  [reports] export started reportId=9480 user=meera.k@example.com rows=9087
+2026-12-19T11:54:10.072Z DEBUG [cache] ReportCache.set key=report:9480 size=77 ttl=none
+2026-12-19T11:54:19.000Z INFO  [metrics] rss=366MB heapUsed=227MB reportCacheEntries=78 activeJobs=1
+2026-12-19T11:54:26.381Z INFO  [reports] export started reportId=9482 user=bob@example.org rows=33761
+2026-12-19T11:54:26.672Z DEBUG [cache] ReportCache.set key=report:9482 size=79 ttl=none
+2026-12-19T11:54:45.550Z INFO  [reports] export started reportId=9483 user=carol.d@example.com rows=29123
+2026-12-19T11:54:46.164Z DEBUG [cache] ReportCache.set key=report:9483 size=80 ttl=none
+2026-12-19T11:54:49.000Z INFO  [metrics] rss=372MB heapUsed=231MB reportCacheEntries=80 activeJobs=0
+2026-12-19T11:54:52.610Z INFO  [reports] export started reportId=9484 user=alice@example.com rows=16452
+2026-12-19T11:54:52.856Z DEBUG [cache] ReportCache.set key=report:9484 size=81 ttl=none
+2026-12-19T11:54:54.362Z INFO  [reports] export started reportId=9486 user=alice@example.com rows=20213
+2026-12-19T11:54:54.779Z DEBUG [cache] ReportCache.set key=report:9486 size=83 ttl=none
+2026-12-19T11:55:11.203Z INFO  [reports] export started reportId=9485 user=alice@example.com rows=30771
+2026-12-19T11:55:11.852Z DEBUG [cache] ReportCache.set key=report:9485 size=82 ttl=none
+2026-12-19T11:55:19.000Z INFO  [metrics] rss=385MB heapUsed=239MB reportCacheEntries=83 activeJobs=3
+2026-12-19T11:55:31.315Z INFO  [reports] export started reportId=9487 user=bob@example.org rows=29470
+2026-12-19T11:55:31.535Z DEBUG [cache] ReportCache.set key=report:9487 size=84 ttl=none
+2026-12-19T11:55:33.770Z INFO  [reports] export started reportId=9488 user=bob@example.org rows=14808
+2026-12-19T11:55:34.396Z DEBUG [cache] ReportCache.set key=report:9488 size=85 ttl=none
+2026-12-19T11:55:34.594Z INFO  [reports] export started reportId=9489 user=meera.k@example.com rows=37180
+2026-12-19T11:55:35.105Z DEBUG [cache] ReportCache.set key=report:9489 size=86 ttl=none
+2026-12-19T11:55:49.000Z INFO  [metrics] rss=393MB heapUsed=244MB reportCacheEntries=86 activeJobs=0
+2026-12-19T11:55:57.575Z INFO  [reports] export started reportId=9492 user=alice@example.com rows=18114
+2026-12-19T11:55:58.464Z DEBUG [cache] ReportCache.set key=report:9492 size=89 ttl=none
+2026-12-19T11:56:02.505Z INFO  [reports] export started reportId=9490 user=alice@example.com rows=10725
+2026-12-19T11:56:03.340Z DEBUG [cache] ReportCache.set key=report:9490 size=87 ttl=none
+2026-12-19T11:56:04.205Z INFO  [reports] export started reportId=9491 user=carol.d@example.com rows=34446
+2026-12-19T11:56:04.722Z DEBUG [cache] ReportCache.set key=report:9491 size=88 ttl=none
+2026-12-19T11:56:19.000Z INFO  [metrics] rss=404MB heapUsed=250MB reportCacheEntries=89 activeJobs=1
+2026-12-19T11:56:34.225Z INFO  [reports] export started reportId=9493 user=alice@example.com rows=8038
+2026-12-19T11:56:34.289Z INFO  [reports] export started reportId=9494 user=dev.patel@example.net rows=39649
+2026-12-19T11:56:34.845Z DEBUG [cache] ReportCache.set key=report:9493 size=90 ttl=none
+2026-12-19T11:56:35.040Z DEBUG [cache] ReportCache.set key=report:9494 size=91 ttl=none
+2026-12-19T11:56:49.000Z INFO  [metrics] rss=407MB heapUsed=252MB reportCacheEntries=91 activeJobs=0
+2026-12-19T11:57:14.368Z INFO  [reports] export started reportId=9495 user=alice@example.com rows=19959
+2026-12-19T11:57:15.168Z DEBUG [cache] ReportCache.set key=report:9495 size=92 ttl=none
+2026-12-19T11:57:19.000Z INFO  [metrics] rss=413MB heapUsed=256MB reportCacheEntries=92 activeJobs=1
+2026-12-19T11:57:25.322Z INFO  [reports] export started reportId=9496 user=meera.k@example.com rows=28361
+2026-12-19T11:57:26.045Z DEBUG [cache] ReportCache.set key=report:9496 size=93 ttl=none
+2026-12-19T11:57:34.155Z INFO  [reports] export started reportId=9497 user=carol.d@example.com rows=33888
+2026-12-19T11:57:34.603Z DEBUG [cache] ReportCache.set key=report:9497 size=94 ttl=none
+2026-12-19T11:57:45.954Z INFO  [reports] export started reportId=9498 user=carol.d@example.com rows=26023
+2026-12-19T11:57:46.456Z DEBUG [cache] ReportCache.set key=report:9498 size=95 ttl=none
+2026-12-19T11:57:49.000Z INFO  [metrics] rss=425MB heapUsed=264MB reportCacheEntries=95 activeJobs=3
+2026-12-19T11:58:14.556Z INFO  [reports] export started reportId=9499 user=alice@example.com rows=26072
+2026-12-19T11:58:15.008Z DEBUG [cache] ReportCache.set key=report:9499 size=96 ttl=none
+2026-12-19T11:58:19.000Z INFO  [metrics] rss=426MB heapUsed=264MB reportCacheEntries=96 activeJobs=2
+2026-12-19T11:58:21.764Z INFO  [reports] export started reportId=9501 user=carol.d@example.com rows=20625
+2026-12-19T11:58:21.993Z DEBUG [cache] ReportCache.set key=report:9501 size=98 ttl=none
+2026-12-19T11:58:45.003Z INFO  [reports] export started reportId=9500 user=bob@example.org rows=24502
+2026-12-19T11:58:45.270Z DEBUG [cache] ReportCache.set key=report:9500 size=97 ttl=none
+2026-12-19T11:58:49.000Z INFO  [metrics] rss=431MB heapUsed=267MB reportCacheEntries=98 activeJobs=2
+2026-12-19T11:59:12.703Z INFO  [reports] export started reportId=9502 user=alice@example.com rows=5331
+2026-12-19T11:59:13.112Z DEBUG [cache] ReportCache.set key=report:9502 size=99 ttl=none
+2026-12-19T11:59:19.000Z INFO  [metrics] rss=438MB heapUsed=272MB reportCacheEntries=99 activeJobs=3
+2026-12-19T11:59:36.015Z INFO  [reports] export started reportId=9504 user=alice@example.com rows=21500
+2026-12-19T11:59:36.375Z DEBUG [cache] ReportCache.set key=report:9504 size=101 ttl=none
+2026-12-19T11:59:37.066Z INFO  [reports] export started reportId=9503 user=meera.k@example.com rows=17715
+2026-12-19T11:59:37.656Z DEBUG [cache] ReportCache.set key=report:9503 size=100 ttl=none
+2026-12-19T11:59:39.049Z INFO  [reports] export started reportId=9505 user=alice@example.com rows=29152
+2026-12-19T11:59:39.496Z DEBUG [cache] ReportCache.set key=report:9505 size=102 ttl=none
+2026-12-19T11:59:49.000Z INFO  [metrics] rss=442MB heapUsed=274MB reportCacheEntries=102 activeJobs=3
+2026-12-19T11:59:49.100Z WARN  [metrics] memory pressure: rss=442MB of 512MB limit
+2026-12-19T11:59:57.837Z INFO  [reports] export started reportId=9506 user=alice@example.com rows=27942
+2026-12-19T11:59:58.047Z DEBUG [cache] ReportCache.set key=report:9506 size=103 ttl=none
+2026-12-19T11:59:58.786Z INFO  [reports] export started reportId=9507 user=dev.patel@example.net rows=12507
+2026-12-19T11:59:59.063Z DEBUG [cache] ReportCache.set key=report:9507 size=104 ttl=none
+2026-12-19T12:00:19.000Z INFO  [metrics] rss=451MB heapUsed=280MB reportCacheEntries=104 activeJobs=1
+2026-12-19T12:00:19.100Z WARN  [metrics] memory pressure: rss=451MB of 512MB limit

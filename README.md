@@ -4,7 +4,21 @@ Investigate an application log, inspect the tool calls behind a diagnosis, and j
 
 ![LogSleuth report with the upstream connection failure highlighted](docs/report.png)
 
-[Watch the checkout investigation](docs/walkthrough.webm) · [Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
+[Watch the checkout investigation](public/walkthrough.webm) · [Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
+
+### First visit
+
+Select **Take the tour** to explore the upload area, provider choices, sample library, diagnosis, replay and saved resolutions. The tour opens a short synthetic checkout incident in local mode. Use **Back**, **Skip tour** or Escape to navigate or leave.
+
+**Try sample logs** opens three longer practice cases. Run them directly or download the synthetic files. After investigating, expand **Practice answer key** for the expected cause, suggested fix and clickable evidence. Unrelated events are marked separately. The answer keys are independent of the diagnostic engine.
+
+| Practice case | Lines | What to investigate |
+| --- | ---: | --- |
+| Deployment failure | 1,082 | Why a release led to gateway errors |
+| Worker restarts | 1,874 | Why the report worker repeatedly exits |
+| Database timeouts | 1,437 | Why requests start queuing after 09:15 |
+
+Run `node tests/guide.mjs` with the app running and Chrome installed to check both desktop and mobile tours, downloads and evidence navigation.
 
 ### Investigate without an AI key
 

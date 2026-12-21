@@ -1,0 +1,132 @@
+[
+  {
+    "file": "01-deploy-502-missing-env.log",
+    "lineCount": 1082,
+    "rootCause": "Release v2.14.0 shipped without the REDIS_URL environment variable (13 vars rendered instead of 14). The app crashed on startup in config/redis.js, nothing listened on :3000, and nginx returned 502s until the rollback to v2.13.4.",
+    "suggestedFix": "Restore REDIS_URL in the production env template, add a startup/CI check that all required env vars exist, and gate the deploy on a health check.",
+    "evidenceLines": [
+      {
+        "line": 307,
+        "note": "The deploy renders the env file with 13 variables vs 14 in the previous release: a variable went missing"
+      },
+      {
+        "line": 310,
+        "note": "nginx starts reporting \"Connection refused\" to the upstream: the app is not listening"
+      },
+      {
+        "line": 316,
+        "note": "First startup of v2.14.0 loads only 13 environment variables"
+      },
+      {
+        "line": 317,
+        "note": "First crash on startup: TypeError while parsing a URL setting"
+      },
+      {
+        "line": 318,
+        "note": "Stack trace points at parseRedisUrl in config/redis.js"
+      },
+      {
+        "line": 321,
+        "note": "Root cause stated explicitly: REDIS_URL is not set"
+      },
+      {
+        "line": 821,
+        "note": "Service recovers after rollback to the release that had all 14 env vars"
+      }
+    ],
+    "decoyLines": [
+      {
+        "line": 148,
+        "note": "isolated slow-query warning before the incident, unrelated"
+      },
+      {
+        "line": 633,
+        "note": "certificate-expiry warning, unrelated to the outage"
+      }
+    ]
+  },
+  {
+    "file": "02-oom-kill-unbounded-cache.log",
+    "lineCount": 1874,
+    "rootCause": "The report worker stores every generated report in an in-memory ReportCache with no size limit and no TTL (~3.2MB per entry). Memory grows steadily with each export until the 512MB container limit is hit and the kernel OOM-kills the process (exit 137). It then restarts empty and the cycle repeats roughly every 30 minutes.",
+    "suggestedFix": "Bound the cache (LRU with maxEntries and a TTL) or move it to Redis, and set --max-old-space-size below the container limit.",
+    "evidenceLines": [
+      {
+        "line": 3,
+        "note": "The in-memory ReportCache is created with no size limit and no TTL"
+      },
+      {
+        "line": 309,
+        "note": "Memory grows with reportCacheEntries and reaches the 512MB limit (~120 entries)"
+      },
+      {
+        "line": 311,
+        "note": "Kernel OOM-kills the node process (first of several kills)"
+      },
+      {
+        "line": 312,
+        "note": "Docker confirms OOMKilled=true, exit code 137"
+      }
+    ],
+    "decoyLines": [
+      {
+        "line": 498,
+        "note": "transient SMTP error, unrelated to memory"
+      },
+      {
+        "line": 679,
+        "note": "one-off Redis timeout, unrelated to memory"
+      }
+    ]
+  },
+  {
+    "file": "03-mongo-pool-exhaustion.log",
+    "lineCount": 1437,
+    "rootCause": "The scheduled inventory-sync job (every 15 minutes) opens 10 long-lived cursors with no maxTimeMS while the Mongo pool is capped at maxPoolSize=10. They hold every connection for about 6 minutes while waiting on a slow supplier API, so API requests queue and fail with MongoWaitQueueTimeoutError and the health check returns 503.",
+    "suggestedFix": "Reduce the job to 1-2 cursors or give it a dedicated connection pool, set maxTimeMS, run it off-peak, and raise maxPoolSize if needed.",
+    "evidenceLines": [
+      {
+        "line": 3,
+        "note": "The connection pool is capped at 10 connections"
+      },
+      {
+        "line": 4,
+        "note": "inventory-sync runs every 15 minutes and uses 10 parallel cursors, as many as the whole pool"
+      },
+      {
+        "line": 605,
+        "note": "inventory-sync starts at 09:15:00, seconds before the pool saturates"
+      },
+      {
+        "line": 606,
+        "note": "The job opens 10 long-lived cursors, each holding a pooled connection, with no maxTimeMS"
+      },
+      {
+        "line": 619,
+        "note": "Pool exhausted (10/10 in use) right after the sync job started; requests begin queueing"
+      },
+      {
+        "line": 645,
+        "note": "Health check starts failing because the DB ping cannot get a connection"
+      },
+      {
+        "line": 648,
+        "note": "First request fails after waiting 30s for a free connection: MongoWaitQueueTimeoutError"
+      },
+      {
+        "line": 1005,
+        "note": "The job finishes and closes its 10 cursors: the pool frees up and the errors stop"
+      }
+    ],
+    "decoyLines": [
+      {
+        "line": 318,
+        "note": "rate-limit warning for one IP, unrelated"
+      },
+      {
+        "line": 819,
+        "note": "payment webhook retry, unrelated"
+      }
+    ]
+  }
+]

@@ -45,6 +45,13 @@ export const demo: Provider = async (steps, size) => {
       start: Math.max(1, first.line - 2),
       end: Math.min(size, first.line + 4),
     };
+  // Search for upstream signals beyond the immediate failure window.
+  if (index === 5 && size > 100 && first)
+    return {
+      name: "search_logs",
+      pattern:
+        "environment variable .*not set|unbounded|ttl=none|holding a pooled connection|parallelCursors",
+    };
   const rows = [
     ...new Map(
       steps.flatMap((s) => s.result.rows).map((r) => [r.line, r]),
@@ -59,13 +66,45 @@ export const demo: Provider = async (steps, size) => {
   );
   const rule = rules.find(([re]) => hit && re.test(hit.quote));
   const item = (text: string, r: Row) => ({ text, evidence: [r] });
+  const clues = steps[5]?.result.rows || [];
+  const config = clues.find((r) =>
+    /environment variable .*not set/i.test(r.quote),
+  );
+  const cache = clues.find((r) => /unbounded|ttl=none/i.test(r.quote));
+  const cursor = clues.find((r) =>
+    /holding a pooled connection/i.test(r.quote),
+  );
+  let cause = rule && hit ? item(rule[1], hit) : null,
+    fix = rule?.[2];
+  if (hit && rule === rules[2] && config) {
+    cause = {
+      text: "An unset environment variable may explain the upstream startup failure.",
+      evidence: [config, hit],
+    };
+    fix =
+      "Compare the deployment environment with the last healthy release. Restore the missing setting and verify startup before routing traffic.";
+  } else if (hit && rule === rules[0] && cache && cache.line < hit.line) {
+    cause = {
+      text: "The process was OOM-killed. An unbounded cache is a possible contributor.",
+      evidence: [cache, hit],
+    };
+    fix =
+      "Compare cache growth with RSS, then test a size limit and expiry policy under the same workload.";
+  } else if (hit && rule === rules[1] && cursor && cursor.line < hit.line) {
+    cause = {
+      text: "The database pool was exhausted after cursors began holding connections.",
+      evidence: [cursor, hit],
+    };
+    fix =
+      "Compare job concurrency with pool capacity. Limit parallel cursors and close them before waiting on external calls.";
+  }
   return {
     name: "finish",
     report: {
-      cause: rule && hit ? item(rule[1], hit) : null,
+      cause,
       confidence: rule ? "medium" : "low",
       fix:
-        rule?.[2] ||
+        fix ||
         "Collect service metrics, deployment changes and logs from the dependency around the first failure.",
       timeline: rows
         .filter((r) =>

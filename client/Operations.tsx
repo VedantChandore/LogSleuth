@@ -324,7 +324,7 @@ export function Operations({
           </div>
         </div>
       </details>
-      <details className="insights">
+      <details className="insights resolution">
         <summary>
           Incident resolution · {form.state} · {matches.length} similar fixes
         </summary>

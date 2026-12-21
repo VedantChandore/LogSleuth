@@ -1,0 +1,191 @@
+.home {
+  margin-top: clamp(24px, 4vh, 50px);
+}
+.welcome,
+.scenario,
+.actions,
+.shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.welcome,
+.scenario,
+.tour .actions {
+  justify-content: space-between;
+}
+.welcome button,
+.scenario button,
+.guide a {
+  color: #066e5a;
+  font-weight: 600;
+}
+.home .sub {
+  margin-bottom: 12px;
+  max-width: 680px;
+}
+.shortcuts {
+  margin-bottom: 20px;
+  gap: 22px;
+}
+.shortcuts button {
+  background: none;
+  padding: 5px 0;
+  border: 0;
+  color: #087763;
+  font-weight: 600;
+}
+.practice,
+.guide {
+  scroll-margin-top: 20px;
+  margin: 34px 0;
+  padding: 28px;
+}
+.practice > p,
+.guide > p,
+.tour p {
+  margin: 10px 0 22px;
+  line-height: 1.6;
+}
+.scenario {
+  border-top: 1px solid #e0e9e9;
+  padding: 18px 0;
+}
+.scenario:last-child {
+  padding-bottom: 0;
+}
+.scenario small {
+  font:
+    12px ui-monospace,
+    monospace;
+  color: #087763;
+}
+.scenario strong {
+  margin-top: 6px;
+  font-size: 17px;
+}
+.scenario p,
+.capabilities p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.actions {
+  gap: 18px;
+}
+.actions a {
+  font-size: 14px;
+}
+.capabilities {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 26px;
+}
+.capabilities svg {
+  color: #087763;
+}
+.tour {
+  position: fixed;
+  margin: 0;
+  inset: auto;
+  max-width: calc(100vw - 24px);
+  width: 394px;
+  padding: 22px;
+  color: #162932;
+  border: 0;
+  border-radius: 15px;
+  overflow: visible;
+  box-shadow: 0 16px 42px #001d2940;
+}
+.tour::backdrop {
+  background: transparent;
+}
+.tour aside {
+  position: fixed;
+  pointer-events: none;
+  box-shadow: 0 0 0 200vmax #0d2739a6;
+  border: 2px solid #54d6b7;
+  border-radius: 10px;
+  z-index: -1;
+}
+.tour .eyebrow button {
+  margin-left: auto;
+  padding: 5px;
+  border: 0;
+}
+.tour h2 {
+  font-size: 22px;
+}
+.tour p {
+  font-size: 14px;
+}
+.tour .actions button:first-child {
+  border: none;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.answer {
+  border-color: #88cdbb;
+}
+@media (max-width: 600px) {
+  .welcome .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.2px;
+  }
+  .welcome button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .practice,
+  .guide {
+    padding: 18px;
+  }
+  .scenario {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .capabilities {
+    grid-template-columns: 1fr;
+  }
+  .tour {
+    padding: 16px;
+  }
+  .shortcuts button {
+    font-size: 13px;
+  }
+  .shortcuts {
+    gap: 12px;
+  }
+}
+@media (max-height: 480px) {
+  .tour {
+    max-height: 90vh;
+    overflow: auto;
+  }
+  .tour aside {
+    display: none;
+  }
+  .tour::backdrop {
+    background: #0d273999;
+  }
+}
+.tour aside {
+  z-index: -2;
+}
+.tour::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: white;
+  z-index: -1;
+}
+.tour button:focus-visible,
+.shortcuts button:focus-visible {
+  outline: 3px solid #7ed5c1;
+  outline-offset: 3px;
+}

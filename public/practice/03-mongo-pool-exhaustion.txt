@@ -1,0 +1,1437 @@
+2026-12-20T09:05:00.000Z INFO  [boot] Starting shop-api v3.2.0 NODE_ENV=production
+2026-12-20T09:05:00.040Z INFO  [db] connecting to mongodb://app_user:fakePassw0rd@mongo.internal:27017/shop?maxPoolSize=10&waitQueueTimeoutMS=30000
+2026-12-20T09:05:00.400Z INFO  [db] connected, maxPoolSize=10 waitQueueTimeoutMS=30000
+2026-12-20T09:05:00.420Z INFO  [cron] registered job inventory-sync schedule="*/15 * * * *" parallelCursors=10
+2026-12-20T09:05:00.500Z INFO  [boot] shop-api v3.2.0 listening on :3000
+2026-12-20T09:05:02.058Z INFO  [http] POST /api/orders 200 58ms reqId=req-b907d4
+2026-12-20T09:05:03.388Z INFO  [http] GET /api/me 200 56ms reqId=req-5c3dda
+2026-12-20T09:05:04.193Z INFO  [http] GET /api/orders 200 60ms reqId=req-4d3b98
+2026-12-20T09:05:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:05.574Z INFO  [http] GET /api/cart 200 75ms reqId=req-6aeb5e
+2026-12-20T09:05:06.717Z INFO  [http] POST /api/orders 200 80ms reqId=req-2638d2
+2026-12-20T09:05:08.069Z INFO  [http] GET /api/me 200 22ms reqId=req-9e6415
+2026-12-20T09:05:09.325Z INFO  [http] POST /api/orders 200 70ms reqId=req-46cbdc
+2026-12-20T09:05:10.641Z INFO  [http] GET /api/me 200 21ms reqId=req-08bfe1
+2026-12-20T09:05:11.421Z INFO  [http] GET /api/cart 200 85ms reqId=req-dbb5fd
+2026-12-20T09:05:12.281Z INFO  [http] POST /api/orders 200 76ms reqId=req-087d68
+2026-12-20T09:05:12.953Z INFO  [http] POST /api/orders 200 35ms reqId=req-709cff
+2026-12-20T09:05:13.842Z INFO  [http] GET /api/me 200 22ms reqId=req-d3faad
+2026-12-20T09:05:14.701Z INFO  [http] GET /api/cart 200 40ms reqId=req-03ff22
+2026-12-20T09:05:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:16.053Z INFO  [http] GET /api/products 200 39ms reqId=req-27bd5f
+2026-12-20T09:05:17.328Z INFO  [http] GET /api/cart 200 66ms reqId=req-67643f
+2026-12-20T09:05:18.194Z INFO  [http] GET /api/orders 200 35ms reqId=req-66e519
+2026-12-20T09:05:19.367Z INFO  [http] GET /api/me 200 23ms reqId=req-60f8f3
+2026-12-20T09:05:20.788Z INFO  [http] GET /api/orders 200 56ms reqId=req-f09e16
+2026-12-20T09:05:21.609Z INFO  [http] POST /api/orders 200 29ms reqId=req-5bc4f2
+2026-12-20T09:05:22.847Z INFO  [http] GET /api/products 200 72ms reqId=req-af01e4
+2026-12-20T09:05:23.546Z INFO  [http] POST /api/orders 200 63ms reqId=req-577c72
+2026-12-20T09:05:24.350Z INFO  [http] POST /api/orders 200 48ms reqId=req-8b89c3
+2026-12-20T09:05:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:25.180Z INFO  [http] GET /api/cart 200 24ms reqId=req-d6d75b
+2026-12-20T09:05:26.323Z INFO  [http] GET /api/products 200 67ms reqId=req-9e2356
+2026-12-20T09:05:27.435Z INFO  [http] GET /api/cart 200 59ms reqId=req-e59753
+2026-12-20T09:05:28.324Z INFO  [http] GET /api/products 200 52ms reqId=req-b418d3
+2026-12-20T09:05:29.237Z INFO  [http] GET /api/orders 200 79ms reqId=req-9a1ac6
+2026-12-20T09:05:30.398Z INFO  [http] GET /api/cart 200 65ms reqId=req-28aadf
+2026-12-20T09:05:31.694Z INFO  [http] GET /api/orders 200 64ms reqId=req-0e280a
+2026-12-20T09:05:32.931Z INFO  [http] GET /api/cart 200 79ms reqId=req-8977e2
+2026-12-20T09:05:34.237Z INFO  [http] GET /api/cart 200 75ms reqId=req-f9190e
+2026-12-20T09:05:34.955Z INFO  [http] GET /api/me 200 49ms reqId=req-fc65fa
+2026-12-20T09:05:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:36.407Z INFO  [http] GET /api/me 200 34ms reqId=req-4f5464
+2026-12-20T09:05:37.350Z INFO  [http] GET /api/orders 200 57ms reqId=req-69499f
+2026-12-20T09:05:38.739Z INFO  [http] GET /api/me 200 83ms reqId=req-9804f0
+2026-12-20T09:05:39.841Z INFO  [http] GET /api/orders 200 72ms reqId=req-42225c
+2026-12-20T09:05:40.681Z INFO  [http] GET /api/cart 200 33ms reqId=req-e6441c
+2026-12-20T09:05:41.850Z INFO  [http] GET /api/cart 200 35ms reqId=req-109f76
+2026-12-20T09:05:42.982Z INFO  [http] GET /api/cart 200 77ms reqId=req-896095
+2026-12-20T09:05:44.337Z INFO  [http] GET /api/products 200 43ms reqId=req-6f6bb1
+2026-12-20T09:05:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:45.079Z INFO  [http] GET /api/orders 200 73ms reqId=req-79c1e9
+2026-12-20T09:05:46.130Z INFO  [http] GET /api/products 200 85ms reqId=req-f713fb
+2026-12-20T09:05:47.490Z INFO  [http] GET /api/me 200 32ms reqId=req-b6bb87
+2026-12-20T09:05:48.998Z INFO  [http] GET /api/cart 200 48ms reqId=req-c7bb54
+2026-12-20T09:05:49.910Z INFO  [http] GET /api/cart 200 41ms reqId=req-b35db8
+2026-12-20T09:05:51.265Z INFO  [http] GET /api/cart 200 51ms reqId=req-ef7a37
+2026-12-20T09:05:52.722Z INFO  [http] GET /api/products 200 75ms reqId=req-dc0ba7
+2026-12-20T09:05:53.608Z INFO  [http] GET /api/orders 200 53ms reqId=req-fdfaeb
+2026-12-20T09:05:54.391Z INFO  [http] POST /api/orders 200 20ms reqId=req-936f28
+2026-12-20T09:05:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:05:55.363Z INFO  [http] GET /api/products 200 67ms reqId=req-45a9d3
+2026-12-20T09:05:56.214Z INFO  [http] GET /api/cart 200 31ms reqId=req-9e4ffd
+2026-12-20T09:05:57.675Z INFO  [http] POST /api/orders 200 75ms reqId=req-01f415
+2026-12-20T09:05:58.713Z INFO  [http] GET /api/me 200 59ms reqId=req-0e58d3
+2026-12-20T09:05:59.575Z INFO  [http] POST /api/orders 200 27ms reqId=req-9e1aaa
+2026-12-20T09:06:00.372Z INFO  [http] GET /api/products 200 76ms reqId=req-78c66f
+2026-12-20T09:06:01.775Z INFO  [http] GET /api/cart 200 43ms reqId=req-fa0445
+2026-12-20T09:06:03.181Z INFO  [http] GET /api/products 200 79ms reqId=req-3dd8fe
+2026-12-20T09:06:04.535Z INFO  [http] POST /api/orders 200 38ms reqId=req-352b8e
+2026-12-20T09:06:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:05.884Z INFO  [http] GET /api/orders 200 70ms reqId=req-570268
+2026-12-20T09:06:07.348Z INFO  [http] GET /api/me 200 44ms reqId=req-6bf715
+2026-12-20T09:06:08.530Z INFO  [http] GET /api/me 200 41ms reqId=req-838efb
+2026-12-20T09:06:09.765Z INFO  [http] GET /api/orders 200 67ms reqId=req-337404
+2026-12-20T09:06:11.151Z INFO  [http] GET /api/cart 200 69ms reqId=req-13251b
+2026-12-20T09:06:12.120Z INFO  [http] GET /api/cart 200 66ms reqId=req-43d62c
+2026-12-20T09:06:13.010Z INFO  [http] GET /api/cart 200 71ms reqId=req-3ff1c2
+2026-12-20T09:06:13.799Z INFO  [http] POST /api/orders 200 34ms reqId=req-8ee231
+2026-12-20T09:06:14.558Z INFO  [http] GET /api/products 200 64ms reqId=req-e0641d
+2026-12-20T09:06:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:15.684Z INFO  [http] GET /api/orders 200 31ms reqId=req-39b9f2
+2026-12-20T09:06:16.732Z INFO  [http] GET /api/orders 200 44ms reqId=req-14c81c
+2026-12-20T09:06:18.177Z INFO  [http] GET /api/cart 200 41ms reqId=req-051516
+2026-12-20T09:06:19.258Z INFO  [http] POST /api/orders 200 69ms reqId=req-7b7fa1
+2026-12-20T09:06:20.625Z INFO  [http] GET /api/me 200 79ms reqId=req-40b587
+2026-12-20T09:06:21.912Z INFO  [http] GET /api/me 200 31ms reqId=req-81f83e
+2026-12-20T09:06:23.439Z INFO  [http] GET /api/products 200 76ms reqId=req-fe6e1d
+2026-12-20T09:06:24.117Z INFO  [http] GET /api/cart 200 33ms reqId=req-8d076d
+2026-12-20T09:06:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:25.067Z INFO  [http] GET /api/products 200 48ms reqId=req-01d383
+2026-12-20T09:06:25.849Z INFO  [http] GET /api/cart 200 32ms reqId=req-e82a7d
+2026-12-20T09:06:27.254Z INFO  [http] GET /api/cart 200 52ms reqId=req-70444c
+2026-12-20T09:06:28.037Z INFO  [http] GET /api/cart 200 68ms reqId=req-3e41d9
+2026-12-20T09:06:29.142Z INFO  [http] GET /api/products 200 64ms reqId=req-3a4f58
+2026-12-20T09:06:30.253Z INFO  [http] POST /api/orders 200 66ms reqId=req-496313
+2026-12-20T09:06:31.497Z INFO  [http] POST /api/orders 200 61ms reqId=req-be2dbd
+2026-12-20T09:06:32.320Z INFO  [http] GET /api/cart 200 36ms reqId=req-777dca
+2026-12-20T09:06:33.760Z INFO  [http] POST /api/orders 200 62ms reqId=req-34bbf0
+2026-12-20T09:06:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:35.123Z INFO  [http] GET /api/cart 200 62ms reqId=req-98f0cb
+2026-12-20T09:06:36.459Z INFO  [http] GET /api/orders 200 73ms reqId=req-f817e1
+2026-12-20T09:06:37.554Z INFO  [http] GET /api/products 200 81ms reqId=req-e55330
+2026-12-20T09:06:38.708Z INFO  [http] GET /api/orders 200 49ms reqId=req-817ce2
+2026-12-20T09:06:40.094Z INFO  [http] POST /api/orders 200 25ms reqId=req-7e7f10
+2026-12-20T09:06:41.074Z INFO  [http] POST /api/orders 200 47ms reqId=req-81d83a
+2026-12-20T09:06:41.818Z INFO  [http] POST /api/orders 200 73ms reqId=req-4018a8
+2026-12-20T09:06:42.891Z INFO  [http] GET /api/cart 200 82ms reqId=req-34b8b2
+2026-12-20T09:06:44.316Z INFO  [http] GET /api/products 200 77ms reqId=req-44a5e7
+2026-12-20T09:06:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:45.359Z INFO  [http] POST /api/orders 200 77ms reqId=req-00e306
+2026-12-20T09:06:46.787Z INFO  [http] GET /api/orders 200 33ms reqId=req-55e0f7
+2026-12-20T09:06:48.182Z INFO  [http] POST /api/orders 200 71ms reqId=req-489fd7
+2026-12-20T09:06:49.020Z INFO  [http] GET /api/me 200 77ms reqId=req-c0c81b
+2026-12-20T09:06:49.733Z INFO  [http] GET /api/orders 200 52ms reqId=req-c5fdc0
+2026-12-20T09:06:50.570Z INFO  [http] POST /api/orders 200 46ms reqId=req-ab447e
+2026-12-20T09:06:51.425Z INFO  [http] GET /api/orders 200 80ms reqId=req-089c51
+2026-12-20T09:06:52.091Z INFO  [http] GET /api/cart 200 39ms reqId=req-009436
+2026-12-20T09:06:53.571Z INFO  [http] GET /api/cart 200 85ms reqId=req-38cf13
+2026-12-20T09:06:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:06:55.024Z INFO  [http] GET /api/cart 200 46ms reqId=req-b2bbf3
+2026-12-20T09:06:56.185Z INFO  [http] GET /api/cart 200 26ms reqId=req-0bf220
+2026-12-20T09:06:57.263Z INFO  [http] GET /api/products 200 59ms reqId=req-d21f13
+2026-12-20T09:06:58.323Z INFO  [http] GET /api/orders 200 32ms reqId=req-6f0aaa
+2026-12-20T09:06:59.358Z INFO  [http] GET /api/products 200 48ms reqId=req-d3dbbd
+2026-12-20T09:07:00.109Z INFO  [http] GET /api/products 200 72ms reqId=req-fde837
+2026-12-20T09:07:00.872Z INFO  [http] GET /api/products 200 77ms reqId=req-02ff5b
+2026-12-20T09:07:01.886Z INFO  [http] GET /api/me 200 58ms reqId=req-9091ae
+2026-12-20T09:07:03.059Z INFO  [http] GET /api/products 200 85ms reqId=req-6b6f40
+2026-12-20T09:07:04.320Z INFO  [http] GET /api/orders 200 59ms reqId=req-b5c2b1
+2026-12-20T09:07:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:05.296Z INFO  [http] GET /api/orders 200 70ms reqId=req-2f60c6
+2026-12-20T09:07:06.513Z INFO  [http] GET /api/products 200 78ms reqId=req-92cae1
+2026-12-20T09:07:07.671Z INFO  [http] GET /api/me 200 22ms reqId=req-fb1747
+2026-12-20T09:07:08.866Z INFO  [http] GET /api/orders 200 80ms reqId=req-e94e63
+2026-12-20T09:07:09.924Z INFO  [http] GET /api/products 200 85ms reqId=req-a0a90b
+2026-12-20T09:07:11.055Z INFO  [http] GET /api/orders 200 40ms reqId=req-95e675
+2026-12-20T09:07:12.262Z INFO  [http] POST /api/orders 200 30ms reqId=req-e6742b
+2026-12-20T09:07:13.643Z INFO  [http] GET /api/products 200 33ms reqId=req-2a2efc
+2026-12-20T09:07:14.683Z INFO  [http] GET /api/me 200 84ms reqId=req-b9b7d4
+2026-12-20T09:07:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:15.446Z INFO  [http] GET /api/me 200 54ms reqId=req-cc0b06
+2026-12-20T09:07:16.633Z INFO  [http] GET /api/products 200 58ms reqId=req-df140e
+2026-12-20T09:07:17.770Z INFO  [http] GET /api/products 200 59ms reqId=req-2d4c7b
+2026-12-20T09:07:18.668Z INFO  [http] POST /api/orders 200 47ms reqId=req-7055c0
+2026-12-20T09:07:19.687Z INFO  [http] GET /api/me 200 78ms reqId=req-d10b5a
+2026-12-20T09:07:20.946Z INFO  [http] GET /api/products 200 27ms reqId=req-f61f6a
+2026-12-20T09:07:22.288Z INFO  [http] GET /api/me 200 70ms reqId=req-2f4874
+2026-12-20T09:07:23.309Z INFO  [http] GET /api/me 200 39ms reqId=req-391018
+2026-12-20T09:07:24.506Z INFO  [http] GET /api/me 200 50ms reqId=req-e338f8
+2026-12-20T09:07:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:25.482Z INFO  [http] GET /api/cart 200 80ms reqId=req-a168c1
+2026-12-20T09:07:26.971Z INFO  [http] POST /api/orders 200 85ms reqId=req-f43123
+2026-12-20T09:07:27.994Z INFO  [http] GET /api/me 200 20ms reqId=req-92f434
+2026-12-20T09:07:29.418Z INFO  [http] POST /api/orders 200 64ms reqId=req-eb9601
+2026-12-20T09:07:30.506Z INFO  [http] GET /api/cart 200 41ms reqId=req-c9ea82
+2026-12-20T09:07:31.683Z INFO  [http] GET /api/cart 200 76ms reqId=req-503654
+2026-12-20T09:07:32.565Z INFO  [http] GET /api/products 200 75ms reqId=req-30c871
+2026-12-20T09:07:33.792Z INFO  [http] GET /api/cart 200 29ms reqId=req-ae0744
+2026-12-20T09:07:34.797Z INFO  [http] GET /api/orders 200 33ms reqId=req-9e2b65
+2026-12-20T09:07:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:36.306Z INFO  [http] GET /api/me 200 50ms reqId=req-9ab715
+2026-12-20T09:07:37.054Z INFO  [http] GET /api/me 200 38ms reqId=req-884382
+2026-12-20T09:07:37.967Z INFO  [http] GET /api/cart 200 55ms reqId=req-d2066a
+2026-12-20T09:07:39.078Z INFO  [http] POST /api/orders 200 52ms reqId=req-a0b977
+2026-12-20T09:07:40.251Z INFO  [http] POST /api/orders 200 56ms reqId=req-0d315f
+2026-12-20T09:07:41.070Z INFO  [http] GET /api/products 200 84ms reqId=req-18986c
+2026-12-20T09:07:42.458Z INFO  [http] GET /api/me 200 49ms reqId=req-07c28f
+2026-12-20T09:07:43.831Z INFO  [http] GET /api/cart 200 29ms reqId=req-85b058
+2026-12-20T09:07:44.610Z INFO  [http] GET /api/me 200 65ms reqId=req-b0bef1
+2026-12-20T09:07:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:45.551Z INFO  [http] GET /api/cart 200 39ms reqId=req-cd3683
+2026-12-20T09:07:46.654Z INFO  [http] GET /api/products 200 33ms reqId=req-1ac379
+2026-12-20T09:07:47.894Z INFO  [http] GET /api/cart 200 67ms reqId=req-530e7c
+2026-12-20T09:07:48.559Z INFO  [http] POST /api/orders 200 25ms reqId=req-be8a60
+2026-12-20T09:07:49.922Z INFO  [http] GET /api/products 200 84ms reqId=req-01d1e2
+2026-12-20T09:07:51.195Z INFO  [http] GET /api/cart 200 79ms reqId=req-3bf5e1
+2026-12-20T09:07:52.415Z INFO  [http] GET /api/orders 200 42ms reqId=req-b804be
+2026-12-20T09:07:53.659Z INFO  [http] GET /api/orders 200 61ms reqId=req-79a7c5
+2026-12-20T09:07:54.957Z INFO  [http] POST /api/orders 200 28ms reqId=req-b107d8
+2026-12-20T09:07:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:07:56.070Z INFO  [http] GET /api/products 200 81ms reqId=req-18ed22
+2026-12-20T09:07:57.196Z INFO  [http] GET /api/orders 200 68ms reqId=req-75f368
+2026-12-20T09:07:58.203Z INFO  [http] GET /api/orders 200 27ms reqId=req-3036b7
+2026-12-20T09:07:59.052Z INFO  [http] POST /api/orders 200 77ms reqId=req-9eef19
+2026-12-20T09:08:00.261Z INFO  [http] GET /api/products 200 85ms reqId=req-fb0d61
+2026-12-20T09:08:01.508Z INFO  [http] GET /api/cart 200 71ms reqId=req-6dcd08
+2026-12-20T09:08:02.764Z INFO  [http] GET /api/orders 200 20ms reqId=req-a01323
+2026-12-20T09:08:03.551Z INFO  [http] GET /api/me 200 41ms reqId=req-60c996
+2026-12-20T09:08:04.701Z INFO  [http] GET /api/products 200 78ms reqId=req-84ec25
+2026-12-20T09:08:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:05.611Z INFO  [http] POST /api/orders 200 18ms reqId=req-c611ab
+2026-12-20T09:08:07.001Z INFO  [http] GET /api/products 200 81ms reqId=req-d5a996
+2026-12-20T09:08:08.085Z INFO  [http] GET /api/cart 200 27ms reqId=req-eccf78
+2026-12-20T09:08:09.319Z INFO  [http] GET /api/cart 200 45ms reqId=req-342b6c
+2026-12-20T09:08:10.109Z INFO  [http] GET /api/products 200 22ms reqId=req-8440d2
+2026-12-20T09:08:11.161Z INFO  [http] GET /api/orders 200 29ms reqId=req-094014
+2026-12-20T09:08:12.405Z INFO  [http] GET /api/me 200 81ms reqId=req-0bc55f
+2026-12-20T09:08:13.613Z INFO  [http] GET /api/cart 200 57ms reqId=req-bc4f7c
+2026-12-20T09:08:14.965Z INFO  [http] GET /api/me 200 62ms reqId=req-a3b55b
+2026-12-20T09:08:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:15.767Z INFO  [http] GET /api/orders 200 60ms reqId=req-b1a7f8
+2026-12-20T09:08:16.567Z INFO  [http] GET /api/cart 200 63ms reqId=req-ff243c
+2026-12-20T09:08:17.356Z INFO  [http] GET /api/orders 200 34ms reqId=req-f35440
+2026-12-20T09:08:18.571Z INFO  [http] POST /api/orders 200 22ms reqId=req-157f2e
+2026-12-20T09:08:19.888Z INFO  [http] GET /api/me 200 35ms reqId=req-e5411b
+2026-12-20T09:08:20.618Z INFO  [http] GET /api/cart 200 39ms reqId=req-92e367
+2026-12-20T09:08:22.132Z INFO  [http] GET /api/cart 200 76ms reqId=req-2b8391
+2026-12-20T09:08:23.116Z INFO  [http] GET /api/cart 200 48ms reqId=req-53e9b4
+2026-12-20T09:08:24.248Z INFO  [http] POST /api/orders 200 81ms reqId=req-d88a33
+2026-12-20T09:08:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:25.196Z INFO  [http] GET /api/me 200 53ms reqId=req-7c5c1c
+2026-12-20T09:08:26.020Z INFO  [http] GET /api/me 200 79ms reqId=req-af4131
+2026-12-20T09:08:26.943Z INFO  [http] GET /api/me 200 35ms reqId=req-0c2c05
+2026-12-20T09:08:28.250Z INFO  [http] POST /api/orders 200 70ms reqId=req-b29f5e
+2026-12-20T09:08:29.401Z INFO  [http] GET /api/cart 200 79ms reqId=req-d9f524
+2026-12-20T09:08:30.822Z INFO  [http] GET /api/products 200 60ms reqId=req-c4b85e
+2026-12-20T09:08:31.797Z INFO  [http] GET /api/products 200 46ms reqId=req-d1fd0a
+2026-12-20T09:08:32.713Z INFO  [http] GET /api/orders 200 54ms reqId=req-519fc2
+2026-12-20T09:08:33.941Z INFO  [http] GET /api/orders 200 84ms reqId=req-781525
+2026-12-20T09:08:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:35.045Z INFO  [http] GET /api/cart 200 23ms reqId=req-e357b2
+2026-12-20T09:08:35.800Z INFO  [http] GET /api/orders 200 21ms reqId=req-347de5
+2026-12-20T09:08:36.597Z INFO  [http] GET /api/products 200 80ms reqId=req-155c3e
+2026-12-20T09:08:37.856Z INFO  [http] GET /api/orders 200 81ms reqId=req-483b45
+2026-12-20T09:08:39.270Z INFO  [http] POST /api/orders 200 18ms reqId=req-33c70a
+2026-12-20T09:08:40.785Z INFO  [http] GET /api/products 200 45ms reqId=req-11c731
+2026-12-20T09:08:41.826Z INFO  [http] GET /api/me 200 23ms reqId=req-f10830
+2026-12-20T09:08:42.837Z INFO  [http] GET /api/products 200 64ms reqId=req-4682ff
+2026-12-20T09:08:43.747Z INFO  [http] GET /api/cart 200 54ms reqId=req-48d48b
+2026-12-20T09:08:44.755Z INFO  [http] GET /api/orders 200 77ms reqId=req-0d8a6a
+2026-12-20T09:08:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:45.870Z INFO  [http] POST /api/orders 200 24ms reqId=req-f22e17
+2026-12-20T09:08:47.130Z INFO  [http] POST /api/orders 200 79ms reqId=req-017f07
+2026-12-20T09:08:47.853Z INFO  [http] GET /api/cart 200 79ms reqId=req-f49c79
+2026-12-20T09:08:49.223Z INFO  [http] GET /api/cart 200 33ms reqId=req-fbf848
+2026-12-20T09:08:50.642Z INFO  [http] GET /api/orders 200 48ms reqId=req-f0f29e
+2026-12-20T09:08:51.427Z INFO  [http] GET /api/products 200 79ms reqId=req-c5b9ca
+2026-12-20T09:08:52.835Z INFO  [http] POST /api/orders 200 67ms reqId=req-7560d2
+2026-12-20T09:08:53.824Z INFO  [http] GET /api/orders 200 39ms reqId=req-a62c46
+2026-12-20T09:08:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:08:55.206Z INFO  [http] GET /api/me 200 63ms reqId=req-8c50f0
+2026-12-20T09:08:56.189Z INFO  [http] POST /api/orders 200 59ms reqId=req-9d9cb7
+2026-12-20T09:08:57.323Z INFO  [http] GET /api/orders 200 53ms reqId=req-688e7a
+2026-12-20T09:08:58.216Z INFO  [http] GET /api/products 200 63ms reqId=req-f35e39
+2026-12-20T09:08:59.218Z INFO  [http] GET /api/cart 200 26ms reqId=req-fad9e1
+2026-12-20T09:09:00.441Z INFO  [http] GET /api/me 200 56ms reqId=req-b7c3a9
+2026-12-20T09:09:01.659Z INFO  [http] GET /api/me 200 38ms reqId=req-a3c046
+2026-12-20T09:09:03.010Z INFO  [http] GET /api/cart 200 48ms reqId=req-ffe2a3
+2026-12-20T09:09:03.919Z INFO  [http] GET /api/orders 200 51ms reqId=req-e0ed3c
+2026-12-20T09:09:04.610Z INFO  [http] GET /api/me 200 20ms reqId=req-0d2faa
+2026-12-20T09:09:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:05.749Z INFO  [http] POST /api/orders 200 50ms reqId=req-72723a
+2026-12-20T09:09:07.043Z INFO  [http] POST /api/orders 200 64ms reqId=req-c7810d
+2026-12-20T09:09:08.069Z INFO  [http] GET /api/products 200 69ms reqId=req-b7ce47
+2026-12-20T09:09:09.365Z INFO  [http] GET /api/orders 200 72ms reqId=req-1e2c3b
+2026-12-20T09:09:10.322Z INFO  [http] GET /api/orders 200 45ms reqId=req-03e252
+2026-12-20T09:09:11.348Z INFO  [http] GET /api/products 200 25ms reqId=req-0af2f9
+2026-12-20T09:09:12.284Z INFO  [http] GET /api/cart 200 53ms reqId=req-886018
+2026-12-20T09:09:13.333Z INFO  [http] GET /api/products 200 85ms reqId=req-84c288
+2026-12-20T09:09:14.429Z INFO  [http] POST /api/orders 200 85ms reqId=req-6c7338
+2026-12-20T09:09:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:15.312Z INFO  [http] GET /api/me 200 24ms reqId=req-1f4244
+2026-12-20T09:09:16.416Z INFO  [http] GET /api/products 200 36ms reqId=req-04df09
+2026-12-20T09:09:17.564Z INFO  [http] GET /api/cart 200 24ms reqId=req-7f706c
+2026-12-20T09:09:18.829Z INFO  [http] GET /api/products 200 62ms reqId=req-32b13d
+2026-12-20T09:09:20.056Z INFO  [http] GET /api/products 200 55ms reqId=req-866f77
+2026-12-20T09:09:21.326Z INFO  [http] POST /api/orders 200 58ms reqId=req-bd3a13
+2026-12-20T09:09:22.678Z INFO  [http] POST /api/orders 200 59ms reqId=req-7eab2c
+2026-12-20T09:09:23.833Z INFO  [http] GET /api/orders 200 70ms reqId=req-e829f9
+2026-12-20T09:09:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:25.047Z INFO  [http] GET /api/me 200 46ms reqId=req-57b0dd
+2026-12-20T09:09:26.450Z INFO  [http] GET /api/cart 200 25ms reqId=req-1f449e
+2026-12-20T09:09:27.979Z INFO  [http] POST /api/orders 200 55ms reqId=req-aaf7b5
+2026-12-20T09:09:29.415Z INFO  [http] GET /api/orders 200 18ms reqId=req-ba3d92
+2026-12-20T09:09:30.568Z INFO  [http] GET /api/orders 200 22ms reqId=req-e249be
+2026-12-20T09:09:31.369Z INFO  [http] POST /api/orders 200 30ms reqId=req-fc697f
+2026-12-20T09:09:32.560Z INFO  [http] POST /api/orders 200 81ms reqId=req-aff47c
+2026-12-20T09:09:33.742Z INFO  [http] GET /api/cart 200 68ms reqId=req-a1a122
+2026-12-20T09:09:34.854Z INFO  [http] POST /api/orders 200 82ms reqId=req-92a165
+2026-12-20T09:09:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:36.299Z INFO  [http] GET /api/products 200 46ms reqId=req-d18cc0
+2026-12-20T09:09:37.635Z INFO  [http] POST /api/orders 200 69ms reqId=req-a14c35
+2026-12-20T09:09:38.650Z INFO  [http] GET /api/orders 200 30ms reqId=req-d7c00d
+2026-12-20T09:09:39.734Z INFO  [http] GET /api/cart 200 42ms reqId=req-093690
+2026-12-20T09:09:40.777Z INFO  [http] GET /api/cart 200 48ms reqId=req-1bbfcd
+2026-12-20T09:09:42.158Z INFO  [http] GET /api/orders 200 46ms reqId=req-cc322c
+2026-12-20T09:09:43.316Z INFO  [http] GET /api/me 200 22ms reqId=req-784c95
+2026-12-20T09:09:44.343Z INFO  [http] GET /api/products 200 67ms reqId=req-81d3c3
+2026-12-20T09:09:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:45.097Z INFO  [http] POST /api/orders 200 67ms reqId=req-bcb30e
+2026-12-20T09:09:45.766Z INFO  [http] GET /api/cart 200 26ms reqId=req-52868c
+2026-12-20T09:09:47.261Z INFO  [http] GET /api/me 200 62ms reqId=req-38ec2d
+2026-12-20T09:09:48.322Z INFO  [http] GET /api/products 200 85ms reqId=req-9b37ad
+2026-12-20T09:09:49.627Z INFO  [http] GET /api/cart 200 36ms reqId=req-96ff13
+2026-12-20T09:09:50.563Z INFO  [http] GET /api/me 200 39ms reqId=req-d5c5e0
+2026-12-20T09:09:51.970Z INFO  [http] GET /api/products 200 57ms reqId=req-f598ef
+2026-12-20T09:09:52.744Z INFO  [http] GET /api/cart 200 22ms reqId=req-d5a696
+2026-12-20T09:09:53.886Z INFO  [http] GET /api/me 200 59ms reqId=req-a7d34f
+2026-12-20T09:09:54.704Z INFO  [http] GET /api/products 200 39ms reqId=req-f7a937
+2026-12-20T09:09:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:09:55.435Z INFO  [http] GET /api/cart 200 36ms reqId=req-851132
+2026-12-20T09:09:56.524Z INFO  [http] GET /api/cart 200 38ms reqId=req-fd46e1
+2026-12-20T09:09:57.470Z INFO  [http] GET /api/orders 200 75ms reqId=req-f607ac
+2026-12-20T09:09:58.475Z INFO  [http] GET /api/orders 200 39ms reqId=req-9c4a4a
+2026-12-20T09:09:59.629Z INFO  [http] GET /api/me 200 31ms reqId=req-e800fe
+2026-12-20T09:10:00.810Z INFO  [http] GET /api/me 200 54ms reqId=req-c1ecca
+2026-12-20T09:10:01.524Z INFO  [http] POST /api/orders 200 29ms reqId=req-d4e91e
+2026-12-20T09:10:02.733Z INFO  [http] GET /api/me 200 69ms reqId=req-26cd66
+2026-12-20T09:10:03.885Z INFO  [http] GET /api/orders 200 71ms reqId=req-acf135
+2026-12-20T09:10:04.753Z INFO  [http] GET /api/orders 200 47ms reqId=req-31caea
+2026-12-20T09:10:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:05.912Z INFO  [http] GET /api/products 200 79ms reqId=req-7aa407
+2026-12-20T09:10:06.779Z INFO  [http] GET /api/products 200 48ms reqId=req-f74605
+2026-12-20T09:10:07.785Z INFO  [http] GET /api/orders 200 22ms reqId=req-2297e0
+2026-12-20T09:10:08.597Z INFO  [http] GET /api/me 200 56ms reqId=req-21721e
+2026-12-20T09:10:09.809Z INFO  [http] GET /api/orders 200 76ms reqId=req-182d65
+2026-12-20T09:10:11.193Z INFO  [http] POST /api/orders 200 72ms reqId=req-2d0820
+2026-12-20T09:10:12.000Z WARN  [http] rate limit near threshold for ip=203.0.113.50 (88/100)
+2026-12-20T09:10:12.069Z INFO  [http] GET /api/me 200 75ms reqId=req-262958
+2026-12-20T09:10:13.373Z INFO  [http] GET /api/orders 200 36ms reqId=req-37ba62
+2026-12-20T09:10:14.174Z INFO  [http] GET /api/cart 200 38ms reqId=req-c788c8
+2026-12-20T09:10:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:15.357Z INFO  [http] POST /api/orders 200 44ms reqId=req-59fc2b
+2026-12-20T09:10:16.339Z INFO  [http] GET /api/products 200 19ms reqId=req-26ced9
+2026-12-20T09:10:17.716Z INFO  [http] GET /api/orders 200 41ms reqId=req-a55e37
+2026-12-20T09:10:18.845Z INFO  [http] POST /api/orders 200 78ms reqId=req-410883
+2026-12-20T09:10:19.788Z INFO  [http] GET /api/products 200 38ms reqId=req-8827b8
+2026-12-20T09:10:20.619Z INFO  [http] POST /api/orders 200 68ms reqId=req-5de693
+2026-12-20T09:10:21.706Z INFO  [http] GET /api/products 200 58ms reqId=req-ef3609
+2026-12-20T09:10:22.817Z INFO  [http] GET /api/cart 200 35ms reqId=req-7f6543
+2026-12-20T09:10:23.919Z INFO  [http] GET /api/orders 200 59ms reqId=req-461484
+2026-12-20T09:10:24.727Z INFO  [http] GET /api/cart 200 18ms reqId=req-330124
+2026-12-20T09:10:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:26.180Z INFO  [http] GET /api/orders 200 67ms reqId=req-83930b
+2026-12-20T09:10:26.970Z INFO  [http] GET /api/me 200 19ms reqId=req-c058df
+2026-12-20T09:10:28.113Z INFO  [http] GET /api/me 200 75ms reqId=req-f176a7
+2026-12-20T09:10:28.891Z INFO  [http] GET /api/me 200 83ms reqId=req-663523
+2026-12-20T09:10:29.973Z INFO  [http] GET /api/cart 200 36ms reqId=req-6c353e
+2026-12-20T09:10:31.393Z INFO  [http] GET /api/products 200 78ms reqId=req-47b553
+2026-12-20T09:10:32.708Z INFO  [http] GET /api/me 200 49ms reqId=req-cef971
+2026-12-20T09:10:34.078Z INFO  [http] POST /api/orders 200 22ms reqId=req-b94648
+2026-12-20T09:10:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:35.592Z INFO  [http] GET /api/me 200 84ms reqId=req-39e68b
+2026-12-20T09:10:36.722Z INFO  [http] GET /api/products 200 45ms reqId=req-6c04eb
+2026-12-20T09:10:37.480Z INFO  [http] GET /api/me 200 28ms reqId=req-e3bdee
+2026-12-20T09:10:38.474Z INFO  [http] POST /api/orders 200 75ms reqId=req-64e5af
+2026-12-20T09:10:39.937Z INFO  [http] GET /api/products 200 58ms reqId=req-1532cc
+2026-12-20T09:10:40.898Z INFO  [http] GET /api/products 200 59ms reqId=req-44fd17
+2026-12-20T09:10:42.210Z INFO  [http] GET /api/me 200 69ms reqId=req-c14314
+2026-12-20T09:10:43.437Z INFO  [http] GET /api/products 200 84ms reqId=req-6d9f76
+2026-12-20T09:10:44.463Z INFO  [http] POST /api/orders 200 52ms reqId=req-77554b
+2026-12-20T09:10:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:45.359Z INFO  [http] GET /api/orders 200 29ms reqId=req-ffab34
+2026-12-20T09:10:46.758Z INFO  [http] GET /api/cart 200 38ms reqId=req-075617
+2026-12-20T09:10:47.983Z INFO  [http] POST /api/orders 200 21ms reqId=req-b639ce
+2026-12-20T09:10:49.187Z INFO  [http] GET /api/orders 200 75ms reqId=req-79bc1c
+2026-12-20T09:10:50.561Z INFO  [http] GET /api/products 200 40ms reqId=req-3864f5
+2026-12-20T09:10:51.776Z INFO  [http] GET /api/cart 200 76ms reqId=req-2efbdb
+2026-12-20T09:10:52.550Z INFO  [http] GET /api/products 200 41ms reqId=req-3bbad1
+2026-12-20T09:10:54.056Z INFO  [http] GET /api/me 200 52ms reqId=req-ae1212
+2026-12-20T09:10:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:10:55.169Z INFO  [http] POST /api/orders 200 45ms reqId=req-755a6c
+2026-12-20T09:10:56.702Z INFO  [http] GET /api/orders 200 83ms reqId=req-6e7d27
+2026-12-20T09:10:57.954Z INFO  [http] GET /api/me 200 77ms reqId=req-ed6775
+2026-12-20T09:10:58.793Z INFO  [http] GET /api/me 200 77ms reqId=req-64c7fa
+2026-12-20T09:10:59.614Z INFO  [http] GET /api/products 200 70ms reqId=req-75d241
+2026-12-20T09:11:01.055Z INFO  [http] GET /api/orders 200 24ms reqId=req-ea7185
+2026-12-20T09:11:02.118Z INFO  [http] GET /api/me 200 24ms reqId=req-989092
+2026-12-20T09:11:03.208Z INFO  [http] GET /api/orders 200 69ms reqId=req-a36e22
+2026-12-20T09:11:04.419Z INFO  [http] GET /api/products 200 78ms reqId=req-1fdcd3
+2026-12-20T09:11:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:05.752Z INFO  [http] POST /api/orders 200 45ms reqId=req-53cff9
+2026-12-20T09:11:07.128Z INFO  [http] GET /api/products 200 41ms reqId=req-de9552
+2026-12-20T09:11:08.598Z INFO  [http] GET /api/me 200 61ms reqId=req-8f8ab4
+2026-12-20T09:11:09.340Z INFO  [http] GET /api/products 200 67ms reqId=req-8c87a6
+2026-12-20T09:11:10.577Z INFO  [http] POST /api/orders 200 57ms reqId=req-7ab7f9
+2026-12-20T09:11:11.370Z INFO  [http] GET /api/orders 200 18ms reqId=req-5cf4e4
+2026-12-20T09:11:12.647Z INFO  [http] POST /api/orders 200 20ms reqId=req-71191d
+2026-12-20T09:11:14.036Z INFO  [http] POST /api/orders 200 85ms reqId=req-5f70b6
+2026-12-20T09:11:14.978Z INFO  [http] GET /api/orders 200 77ms reqId=req-12bfdc
+2026-12-20T09:11:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:15.720Z INFO  [http] GET /api/cart 200 45ms reqId=req-57bbcf
+2026-12-20T09:11:17.206Z INFO  [http] POST /api/orders 200 68ms reqId=req-cdf480
+2026-12-20T09:11:17.971Z INFO  [http] GET /api/me 200 50ms reqId=req-b1b00e
+2026-12-20T09:11:18.990Z INFO  [http] GET /api/cart 200 75ms reqId=req-1b572b
+2026-12-20T09:11:19.888Z INFO  [http] GET /api/products 200 29ms reqId=req-86a0ec
+2026-12-20T09:11:21.117Z INFO  [http] GET /api/me 200 52ms reqId=req-9ee18b
+2026-12-20T09:11:21.913Z INFO  [http] GET /api/me 200 30ms reqId=req-0d1b01
+2026-12-20T09:11:23.190Z INFO  [http] GET /api/cart 200 52ms reqId=req-fa6dd5
+2026-12-20T09:11:24.298Z INFO  [http] GET /api/orders 200 57ms reqId=req-c26333
+2026-12-20T09:11:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:25.212Z INFO  [http] GET /api/orders 200 36ms reqId=req-c1c89a
+2026-12-20T09:11:26.070Z INFO  [http] GET /api/me 200 22ms reqId=req-487b57
+2026-12-20T09:11:27.546Z INFO  [http] POST /api/orders 200 19ms reqId=req-344780
+2026-12-20T09:11:28.757Z INFO  [http] GET /api/products 200 74ms reqId=req-3caf7f
+2026-12-20T09:11:30.206Z INFO  [http] POST /api/orders 200 78ms reqId=req-be24aa
+2026-12-20T09:11:31.474Z INFO  [http] GET /api/me 200 20ms reqId=req-cd4403
+2026-12-20T09:11:32.612Z INFO  [http] POST /api/orders 200 45ms reqId=req-6dd80c
+2026-12-20T09:11:33.829Z INFO  [http] POST /api/orders 200 18ms reqId=req-a9b14a
+2026-12-20T09:11:34.586Z INFO  [http] GET /api/products 200 54ms reqId=req-b2db3d
+2026-12-20T09:11:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:35.915Z INFO  [http] GET /api/me 200 52ms reqId=req-e63710
+2026-12-20T09:11:36.940Z INFO  [http] GET /api/products 200 30ms reqId=req-4a5109
+2026-12-20T09:11:38.149Z INFO  [http] GET /api/orders 200 25ms reqId=req-0e40aa
+2026-12-20T09:11:39.297Z INFO  [http] POST /api/orders 200 68ms reqId=req-fb867d
+2026-12-20T09:11:40.169Z INFO  [http] GET /api/me 200 59ms reqId=req-a9f2bc
+2026-12-20T09:11:41.502Z INFO  [http] GET /api/me 200 37ms reqId=req-abf80f
+2026-12-20T09:11:42.569Z INFO  [http] GET /api/cart 200 57ms reqId=req-0a77be
+2026-12-20T09:11:43.987Z INFO  [http] GET /api/products 200 71ms reqId=req-1d66d1
+2026-12-20T09:11:44.923Z INFO  [http] GET /api/cart 200 68ms reqId=req-ea8f1e
+2026-12-20T09:11:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:45.851Z INFO  [http] GET /api/products 200 29ms reqId=req-b1d1a9
+2026-12-20T09:11:47.040Z INFO  [http] GET /api/cart 200 33ms reqId=req-9272e6
+2026-12-20T09:11:48.498Z INFO  [http] POST /api/orders 200 81ms reqId=req-a42fb5
+2026-12-20T09:11:49.887Z INFO  [http] GET /api/cart 200 43ms reqId=req-c6ea31
+2026-12-20T09:11:50.680Z INFO  [http] GET /api/cart 200 28ms reqId=req-fed804
+2026-12-20T09:11:51.888Z INFO  [http] GET /api/orders 200 61ms reqId=req-400d0a
+2026-12-20T09:11:53.290Z INFO  [http] GET /api/orders 200 80ms reqId=req-262a66
+2026-12-20T09:11:54.437Z INFO  [http] GET /api/me 200 58ms reqId=req-20f3f1
+2026-12-20T09:11:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:11:55.707Z INFO  [http] POST /api/orders 200 35ms reqId=req-2e061a
+2026-12-20T09:11:56.492Z INFO  [http] GET /api/products 200 72ms reqId=req-ae2818
+2026-12-20T09:11:57.834Z INFO  [http] GET /api/me 200 52ms reqId=req-59b7f1
+2026-12-20T09:11:58.803Z INFO  [http] GET /api/orders 200 64ms reqId=req-694222
+2026-12-20T09:12:00.091Z INFO  [http] GET /api/me 200 45ms reqId=req-92a8e6
+2026-12-20T09:12:01.532Z INFO  [http] GET /api/products 200 68ms reqId=req-043e5a
+2026-12-20T09:12:02.662Z INFO  [http] GET /api/me 200 38ms reqId=req-f1fb43
+2026-12-20T09:12:04.170Z INFO  [http] GET /api/orders 200 66ms reqId=req-d18925
+2026-12-20T09:12:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:05.184Z INFO  [http] GET /api/cart 200 67ms reqId=req-007213
+2026-12-20T09:12:06.187Z INFO  [http] GET /api/me 200 18ms reqId=req-eb4a9a
+2026-12-20T09:12:07.075Z INFO  [http] GET /api/products 200 51ms reqId=req-090330
+2026-12-20T09:12:07.793Z INFO  [http] GET /api/cart 200 41ms reqId=req-372c80
+2026-12-20T09:12:08.961Z INFO  [http] GET /api/cart 200 78ms reqId=req-8d36f5
+2026-12-20T09:12:10.318Z INFO  [http] GET /api/orders 200 39ms reqId=req-374c91
+2026-12-20T09:12:11.542Z INFO  [http] GET /api/cart 200 73ms reqId=req-8f1288
+2026-12-20T09:12:12.630Z INFO  [http] GET /api/cart 200 43ms reqId=req-759f9d
+2026-12-20T09:12:13.999Z INFO  [http] GET /api/me 200 32ms reqId=req-c08626
+2026-12-20T09:12:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:15.220Z INFO  [http] GET /api/me 200 31ms reqId=req-3098f7
+2026-12-20T09:12:16.726Z INFO  [http] POST /api/orders 200 78ms reqId=req-b0d83d
+2026-12-20T09:12:17.562Z INFO  [http] GET /api/products 200 51ms reqId=req-b10905
+2026-12-20T09:12:18.302Z INFO  [http] GET /api/cart 200 79ms reqId=req-5250cb
+2026-12-20T09:12:19.533Z INFO  [http] GET /api/cart 200 41ms reqId=req-abbd96
+2026-12-20T09:12:20.305Z INFO  [http] GET /api/orders 200 18ms reqId=req-51bfaf
+2026-12-20T09:12:21.326Z INFO  [http] GET /api/orders 200 77ms reqId=req-d64c85
+2026-12-20T09:12:22.649Z INFO  [http] GET /api/products 200 34ms reqId=req-f4abf0
+2026-12-20T09:12:23.641Z INFO  [http] GET /api/cart 200 59ms reqId=req-91d1d8
+2026-12-20T09:12:24.652Z INFO  [http] GET /api/me 200 20ms reqId=req-962833
+2026-12-20T09:12:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:25.924Z INFO  [http] GET /api/me 200 70ms reqId=req-5caf1a
+2026-12-20T09:12:26.901Z INFO  [http] GET /api/orders 200 56ms reqId=req-b2be1f
+2026-12-20T09:12:27.616Z INFO  [http] GET /api/cart 200 50ms reqId=req-acf7a3
+2026-12-20T09:12:28.995Z INFO  [http] GET /api/me 200 26ms reqId=req-dc2717
+2026-12-20T09:12:30.172Z INFO  [http] GET /api/cart 200 68ms reqId=req-c9bb9c
+2026-12-20T09:12:31.129Z INFO  [http] POST /api/orders 200 56ms reqId=req-269df9
+2026-12-20T09:12:31.886Z INFO  [http] GET /api/cart 200 82ms reqId=req-2a557e
+2026-12-20T09:12:33.291Z INFO  [http] GET /api/products 200 56ms reqId=req-2b453c
+2026-12-20T09:12:34.249Z INFO  [http] GET /api/orders 200 61ms reqId=req-fc8c31
+2026-12-20T09:12:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:35.214Z INFO  [http] GET /api/cart 200 40ms reqId=req-ced126
+2026-12-20T09:12:36.304Z INFO  [http] POST /api/orders 200 24ms reqId=req-a3dabe
+2026-12-20T09:12:37.260Z INFO  [http] GET /api/cart 200 51ms reqId=req-d1141a
+2026-12-20T09:12:38.548Z INFO  [http] GET /api/products 200 21ms reqId=req-104768
+2026-12-20T09:12:40.086Z INFO  [http] GET /api/cart 200 75ms reqId=req-e4ab5d
+2026-12-20T09:12:40.970Z INFO  [http] GET /api/cart 200 18ms reqId=req-610c09
+2026-12-20T09:12:41.672Z INFO  [http] POST /api/orders 200 19ms reqId=req-32cf9d
+2026-12-20T09:12:42.998Z INFO  [http] POST /api/orders 200 37ms reqId=req-84adb3
+2026-12-20T09:12:43.837Z INFO  [http] GET /api/orders 200 54ms reqId=req-7374c5
+2026-12-20T09:12:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:45.262Z INFO  [http] GET /api/products 200 18ms reqId=req-7ada91
+2026-12-20T09:12:46.470Z INFO  [http] GET /api/cart 200 28ms reqId=req-8f49dc
+2026-12-20T09:12:47.947Z INFO  [http] GET /api/orders 200 22ms reqId=req-079987
+2026-12-20T09:12:48.794Z INFO  [http] GET /api/orders 200 57ms reqId=req-6b5345
+2026-12-20T09:12:49.697Z INFO  [http] GET /api/me 200 70ms reqId=req-5a7622
+2026-12-20T09:12:50.637Z INFO  [http] GET /api/cart 200 52ms reqId=req-2cd7c6
+2026-12-20T09:12:51.393Z INFO  [http] GET /api/products 200 79ms reqId=req-545b4b
+2026-12-20T09:12:52.618Z INFO  [http] GET /api/products 200 21ms reqId=req-96b25f
+2026-12-20T09:12:53.640Z INFO  [http] GET /api/products 200 63ms reqId=req-9baf82
+2026-12-20T09:12:54.407Z INFO  [http] GET /api/me 200 43ms reqId=req-9b77b4
+2026-12-20T09:12:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:12:55.392Z INFO  [http] GET /api/products 200 75ms reqId=req-9d2ff9
+2026-12-20T09:12:56.206Z INFO  [http] GET /api/cart 200 81ms reqId=req-ad06ed
+2026-12-20T09:12:57.123Z INFO  [http] GET /api/products 200 36ms reqId=req-1b87cb
+2026-12-20T09:12:58.165Z INFO  [http] GET /api/cart 200 37ms reqId=req-76200f
+2026-12-20T09:12:59.379Z INFO  [http] GET /api/cart 200 65ms reqId=req-146322
+2026-12-20T09:13:00.836Z INFO  [http] POST /api/orders 200 64ms reqId=req-ab07d6
+2026-12-20T09:13:02.144Z INFO  [http] POST /api/orders 200 53ms reqId=req-cc8e48
+2026-12-20T09:13:02.873Z INFO  [http] GET /api/products 200 82ms reqId=req-3c1b80
+2026-12-20T09:13:04.341Z INFO  [http] GET /api/cart 200 77ms reqId=req-ab79ad
+2026-12-20T09:13:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:05.556Z INFO  [http] POST /api/orders 200 67ms reqId=req-3b4274
+2026-12-20T09:13:06.529Z INFO  [http] GET /api/products 200 60ms reqId=req-32ff42
+2026-12-20T09:13:07.266Z INFO  [http] GET /api/products 200 57ms reqId=req-371c2f
+2026-12-20T09:13:08.663Z INFO  [http] GET /api/orders 200 50ms reqId=req-433dc2
+2026-12-20T09:13:10.060Z INFO  [http] GET /api/orders 200 73ms reqId=req-fb3931
+2026-12-20T09:13:10.840Z INFO  [http] GET /api/orders 200 32ms reqId=req-90e09d
+2026-12-20T09:13:11.977Z INFO  [http] GET /api/cart 200 32ms reqId=req-f5f576
+2026-12-20T09:13:13.337Z INFO  [http] GET /api/orders 200 77ms reqId=req-4fe5fa
+2026-12-20T09:13:14.638Z INFO  [http] GET /api/orders 200 68ms reqId=req-4ab732
+2026-12-20T09:13:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:15.780Z INFO  [http] GET /api/cart 200 44ms reqId=req-887312
+2026-12-20T09:13:16.992Z INFO  [http] POST /api/orders 200 40ms reqId=req-20957f
+2026-12-20T09:13:17.744Z INFO  [http] GET /api/orders 200 38ms reqId=req-8e6aab
+2026-12-20T09:13:18.622Z INFO  [http] GET /api/cart 200 38ms reqId=req-c80dd6
+2026-12-20T09:13:19.364Z INFO  [http] POST /api/orders 200 51ms reqId=req-14d5c5
+2026-12-20T09:13:20.585Z INFO  [http] GET /api/me 200 26ms reqId=req-480c67
+2026-12-20T09:13:21.670Z INFO  [http] GET /api/products 200 77ms reqId=req-f9642a
+2026-12-20T09:13:23.068Z INFO  [http] GET /api/me 200 41ms reqId=req-6fa284
+2026-12-20T09:13:23.956Z INFO  [http] GET /api/me 200 52ms reqId=req-f3e9fa
+2026-12-20T09:13:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:25.123Z INFO  [http] GET /api/cart 200 83ms reqId=req-86d241
+2026-12-20T09:13:26.136Z INFO  [http] GET /api/products 200 62ms reqId=req-906495
+2026-12-20T09:13:27.281Z INFO  [http] GET /api/products 200 19ms reqId=req-fc235c
+2026-12-20T09:13:28.165Z INFO  [http] GET /api/cart 200 52ms reqId=req-4ecaf6
+2026-12-20T09:13:28.945Z INFO  [http] GET /api/orders 200 31ms reqId=req-a560e9
+2026-12-20T09:13:29.814Z INFO  [http] GET /api/cart 200 72ms reqId=req-266c07
+2026-12-20T09:13:31.268Z INFO  [http] GET /api/cart 200 61ms reqId=req-0a524b
+2026-12-20T09:13:32.136Z INFO  [http] GET /api/products 200 41ms reqId=req-a88d2a
+2026-12-20T09:13:33.181Z INFO  [http] GET /api/cart 200 32ms reqId=req-e6a2d2
+2026-12-20T09:13:34.348Z INFO  [http] POST /api/orders 200 72ms reqId=req-aa5709
+2026-12-20T09:13:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:35.817Z INFO  [http] GET /api/products 200 73ms reqId=req-242f46
+2026-12-20T09:13:37.163Z INFO  [http] GET /api/products 200 29ms reqId=req-255c54
+2026-12-20T09:13:38.132Z INFO  [http] GET /api/orders 200 26ms reqId=req-b9f0ee
+2026-12-20T09:13:39.087Z INFO  [http] POST /api/orders 200 78ms reqId=req-b7d084
+2026-12-20T09:13:39.884Z INFO  [http] GET /api/products 200 62ms reqId=req-132fe5
+2026-12-20T09:13:41.142Z INFO  [http] POST /api/orders 200 28ms reqId=req-94a89c
+2026-12-20T09:13:42.548Z INFO  [http] GET /api/cart 200 83ms reqId=req-594f0e
+2026-12-20T09:13:43.786Z INFO  [http] GET /api/me 200 18ms reqId=req-16aa15
+2026-12-20T09:13:44.734Z INFO  [http] GET /api/cart 200 20ms reqId=req-763abe
+2026-12-20T09:13:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:45.756Z INFO  [http] GET /api/products 200 62ms reqId=req-9f9897
+2026-12-20T09:13:46.568Z INFO  [http] GET /api/cart 200 72ms reqId=req-176409
+2026-12-20T09:13:47.955Z INFO  [http] GET /api/me 200 30ms reqId=req-6342f2
+2026-12-20T09:13:49.420Z INFO  [http] GET /api/me 200 53ms reqId=req-92b6b7
+2026-12-20T09:13:50.361Z INFO  [http] GET /api/me 200 41ms reqId=req-1aefb6
+2026-12-20T09:13:51.124Z INFO  [http] POST /api/orders 200 49ms reqId=req-5bf268
+2026-12-20T09:13:52.605Z INFO  [http] GET /api/me 200 80ms reqId=req-8797c2
+2026-12-20T09:13:53.800Z INFO  [http] GET /api/products 200 28ms reqId=req-5c3113
+2026-12-20T09:13:54.916Z INFO  [http] GET /api/cart 200 54ms reqId=req-1d3535
+2026-12-20T09:13:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:13:56.427Z INFO  [http] GET /api/cart 200 85ms reqId=req-3996d4
+2026-12-20T09:13:57.587Z INFO  [http] GET /api/me 200 61ms reqId=req-28be85
+2026-12-20T09:13:58.925Z INFO  [http] GET /api/orders 200 44ms reqId=req-86da64
+2026-12-20T09:14:00.315Z INFO  [http] GET /api/products 200 57ms reqId=req-7e8679
+2026-12-20T09:14:01.009Z INFO  [http] POST /api/orders 200 34ms reqId=req-f31be7
+2026-12-20T09:14:02.380Z INFO  [http] GET /api/orders 200 36ms reqId=req-10eda9
+2026-12-20T09:14:03.656Z INFO  [http] GET /api/cart 200 57ms reqId=req-20213c
+2026-12-20T09:14:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:05.143Z INFO  [http] GET /api/cart 200 65ms reqId=req-d81f83
+2026-12-20T09:14:05.896Z INFO  [http] GET /api/orders 200 80ms reqId=req-3913f7
+2026-12-20T09:14:06.600Z INFO  [http] GET /api/orders 200 59ms reqId=req-b47b83
+2026-12-20T09:14:07.499Z INFO  [http] GET /api/me 200 63ms reqId=req-24ef8e
+2026-12-20T09:14:08.917Z INFO  [http] GET /api/orders 200 44ms reqId=req-8198ec
+2026-12-20T09:14:10.401Z INFO  [http] GET /api/products 200 39ms reqId=req-def57e
+2026-12-20T09:14:11.443Z INFO  [http] GET /api/orders 200 73ms reqId=req-d504ea
+2026-12-20T09:14:12.296Z INFO  [http] GET /api/products 200 34ms reqId=req-9dafcd
+2026-12-20T09:14:13.559Z INFO  [http] GET /api/me 200 56ms reqId=req-eb0688
+2026-12-20T09:14:14.521Z INFO  [http] POST /api/orders 200 38ms reqId=req-29f0f2
+2026-12-20T09:14:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:15.972Z INFO  [http] GET /api/cart 200 45ms reqId=req-469089
+2026-12-20T09:14:17.288Z INFO  [http] GET /api/products 200 44ms reqId=req-063a29
+2026-12-20T09:14:18.538Z INFO  [http] GET /api/me 200 47ms reqId=req-6abe27
+2026-12-20T09:14:19.259Z INFO  [http] GET /api/cart 200 57ms reqId=req-c8f08f
+2026-12-20T09:14:20.715Z INFO  [http] GET /api/products 200 84ms reqId=req-3c9fb7
+2026-12-20T09:14:21.947Z INFO  [http] GET /api/me 200 79ms reqId=req-5ad72f
+2026-12-20T09:14:23.270Z INFO  [http] GET /api/products 200 19ms reqId=req-b3b597
+2026-12-20T09:14:24.133Z INFO  [http] POST /api/orders 200 78ms reqId=req-5f3c7a
+2026-12-20T09:14:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:25.238Z INFO  [http] GET /api/me 200 25ms reqId=req-af39c5
+2026-12-20T09:14:26.389Z INFO  [http] GET /api/me 200 40ms reqId=req-971652
+2026-12-20T09:14:27.792Z INFO  [http] GET /api/me 200 70ms reqId=req-8fb5ce
+2026-12-20T09:14:29.091Z INFO  [http] POST /api/orders 200 84ms reqId=req-e9f857
+2026-12-20T09:14:30.232Z INFO  [http] GET /api/orders 200 39ms reqId=req-9e49a3
+2026-12-20T09:14:31.452Z INFO  [http] GET /api/orders 200 65ms reqId=req-e07b31
+2026-12-20T09:14:32.144Z INFO  [http] GET /api/cart 200 56ms reqId=req-3f5988
+2026-12-20T09:14:33.058Z INFO  [http] GET /api/products 200 66ms reqId=req-f25078
+2026-12-20T09:14:34.241Z INFO  [http] POST /api/orders 200 66ms reqId=req-abc41c
+2026-12-20T09:14:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:35.308Z INFO  [http] POST /api/orders 200 41ms reqId=req-2d41d3
+2026-12-20T09:14:36.534Z INFO  [http] GET /api/cart 200 53ms reqId=req-43e1b0
+2026-12-20T09:14:37.427Z INFO  [http] GET /api/cart 200 27ms reqId=req-5b47d0
+2026-12-20T09:14:38.205Z INFO  [http] GET /api/cart 200 58ms reqId=req-a6e0a2
+2026-12-20T09:14:39.319Z INFO  [http] GET /api/me 200 64ms reqId=req-60103a
+2026-12-20T09:14:40.589Z INFO  [http] GET /api/products 200 75ms reqId=req-36ba2d
+2026-12-20T09:14:41.969Z INFO  [http] GET /api/cart 200 64ms reqId=req-3edc73
+2026-12-20T09:14:42.896Z INFO  [http] POST /api/orders 200 64ms reqId=req-4b3ae8
+2026-12-20T09:14:43.818Z INFO  [http] GET /api/me 200 46ms reqId=req-f8a2a8
+2026-12-20T09:14:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:45.323Z INFO  [http] POST /api/orders 200 71ms reqId=req-5ed89f
+2026-12-20T09:14:46.449Z INFO  [http] GET /api/cart 200 69ms reqId=req-458024
+2026-12-20T09:14:47.584Z INFO  [http] GET /api/orders 200 73ms reqId=req-f2591d
+2026-12-20T09:14:48.924Z INFO  [http] POST /api/orders 200 79ms reqId=req-ad4ea8
+2026-12-20T09:14:50.161Z INFO  [http] GET /api/products 200 67ms reqId=req-9077e6
+2026-12-20T09:14:50.993Z INFO  [http] GET /api/orders 200 85ms reqId=req-ccaf4b
+2026-12-20T09:14:52.019Z INFO  [http] GET /api/cart 200 65ms reqId=req-6ac087
+2026-12-20T09:14:53.213Z INFO  [http] GET /api/me 200 74ms reqId=req-a9863c
+2026-12-20T09:14:54.508Z INFO  [http] GET /api/orders 200 55ms reqId=req-cec67f
+2026-12-20T09:14:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:14:55.622Z INFO  [http] POST /api/orders 200 34ms reqId=req-c18054
+2026-12-20T09:14:57.096Z INFO  [http] POST /api/orders 200 75ms reqId=req-18b383
+2026-12-20T09:14:58.124Z INFO  [http] POST /api/orders 200 84ms reqId=req-a9af5e
+2026-12-20T09:14:59.282Z INFO  [http] GET /api/cart 200 61ms reqId=req-da286e
+2026-12-20T09:15:00.010Z INFO  [cron] job inventory-sync started
+2026-12-20T09:15:00.160Z INFO  [sync] cursor 1/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:00.234Z INFO  [http] GET /api/products 200 66ms reqId=req-d1de6a
+2026-12-20T09:15:00.310Z INFO  [sync] cursor 2/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:00.460Z INFO  [sync] cursor 3/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:00.610Z INFO  [sync] cursor 4/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:00.760Z INFO  [sync] cursor 5/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:00.910Z INFO  [sync] cursor 6/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:01.060Z INFO  [sync] cursor 7/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:01.210Z INFO  [sync] cursor 8/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:01.360Z INFO  [sync] cursor 9/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:01.467Z INFO  [http] GET /api/products 200 32ms reqId=req-b7766d
+2026-12-20T09:15:01.510Z INFO  [sync] cursor 10/10 opened on collection=products batchSize=5000 (no maxTimeMS, holding a pooled connection)
+2026-12-20T09:15:02.401Z INFO  [http] GET /api/me 200 22ms reqId=req-0ef752
+2026-12-20T09:15:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=1
+2026-12-20T09:15:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:15:08.332Z WARN  [http] GET /api/me 200 1621ms reqId=req-da62dc slow
+2026-12-20T09:15:09.122Z WARN  [http] GET /api/products 200 5393ms reqId=req-ec0de1 slow
+2026-12-20T09:15:10.881Z WARN  [http] POST /api/orders 200 6091ms reqId=req-492a0a slow
+2026-12-20T09:15:12.751Z WARN  [http] GET /api/me 200 5201ms reqId=req-0759f5 slow
+2026-12-20T09:15:14.172Z WARN  [http] GET /api/products 200 5231ms reqId=req-aae523 slow
+2026-12-20T09:15:14.197Z WARN  [http] GET /api/cart 200 3868ms reqId=req-8667f7 slow
+2026-12-20T09:15:14.655Z WARN  [http] POST /api/orders 200 8741ms reqId=req-33b453 slow
+2026-12-20T09:15:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:15:16.220Z WARN  [http] GET /api/cart 200 3516ms reqId=req-d97211 slow
+2026-12-20T09:15:16.359Z WARN  [http] GET /api/me 200 2502ms reqId=req-664dc1 slow
+2026-12-20T09:15:17.486Z WARN  [http] POST /api/orders 200 2908ms reqId=req-ea3ad8 slow
+2026-12-20T09:15:18.167Z WARN  [http] GET /api/orders 200 6862ms reqId=req-6df7db slow
+2026-12-20T09:15:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=13
+2026-12-20T09:15:18.642Z WARN  [http] GET /api/cart 200 3354ms reqId=req-e56d2e slow
+2026-12-20T09:15:21.201Z WARN  [http] GET /api/me 200 2821ms reqId=req-3243ef slow
+2026-12-20T09:15:22.498Z WARN  [http] GET /api/orders 200 5249ms reqId=req-63cb16 slow
+2026-12-20T09:15:24.668Z WARN  [http] GET /api/orders 200 8329ms reqId=req-27832f slow
+2026-12-20T09:15:24.913Z WARN  [http] POST /api/orders 200 5179ms reqId=req-40a2a0 slow
+2026-12-20T09:15:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:15:25.778Z WARN  [http] GET /api/cart 200 3302ms reqId=req-6aa33d slow
+2026-12-20T09:15:26.674Z WARN  [http] GET /api/products 200 4999ms reqId=req-72b12f slow
+2026-12-20T09:15:27.541Z WARN  [http] GET /api/cart 200 6818ms reqId=req-3e8e98 slow
+2026-12-20T09:15:31.399Z WARN  [http] GET /api/products 200 8212ms reqId=req-ad0cb8 slow
+2026-12-20T09:15:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=25
+2026-12-20T09:15:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:15:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:15:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=37
+2026-12-20T09:15:54.418Z ERROR [http] POST /api/orders 500 30006ms reqId=req-43cd50 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:15:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:15:55.442Z ERROR [http] POST /api/orders 500 30004ms reqId=req-86ca5a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:15:56.491Z ERROR [http] GET /api/cart 500 30002ms reqId=req-46b72b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:15:57.700Z ERROR [http] GET /api/orders 500 30007ms reqId=req-6f6503 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:15:58.699Z ERROR [http] POST /api/orders 500 30006ms reqId=req-bb1148 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:00.010Z INFO  [sync] progress cursor 2/10 fetched=4800 waiting on supplier-api (latency 23s)
+2026-12-20T09:16:00.149Z ERROR [http] GET /api/orders 500 30009ms reqId=req-99fa5b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:01.063Z ERROR [http] GET /api/orders 500 30009ms reqId=req-cc0d36 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:02.462Z ERROR [http] GET /api/orders 500 30007ms reqId=req-f7cba8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=49
+2026-12-20T09:16:03.636Z ERROR [http] GET /api/products 500 30008ms reqId=req-5a34a5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:04.931Z ERROR [http] GET /api/products 500 30006ms reqId=req-9c8738 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:06.429Z ERROR [http] GET /api/cart 500 30001ms reqId=req-1e0dce MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:07.836Z ERROR [http] GET /api/products 500 30006ms reqId=req-0f137a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:09.299Z ERROR [http] GET /api/orders 500 30005ms reqId=req-e44bdb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:10.293Z ERROR [http] POST /api/orders 500 30003ms reqId=req-292bed MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:11.612Z ERROR [http] GET /api/orders 500 30007ms reqId=req-c9ccf7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:12.822Z ERROR [http] GET /api/cart 500 30001ms reqId=req-5c0f2e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:13.793Z ERROR [http] GET /api/cart 500 30005ms reqId=req-9d9e92 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:14.618Z ERROR [http] GET /api/orders 500 30006ms reqId=req-0f4b4a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:15.482Z ERROR [http] GET /api/products 500 30008ms reqId=req-16d1d6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:16.931Z ERROR [http] GET /api/cart 500 30003ms reqId=req-b115a3 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:16:18.289Z ERROR [http] POST /api/orders 500 30005ms reqId=req-1fe1c0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:19.454Z ERROR [http] POST /api/orders 500 30001ms reqId=req-929d57 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:20.847Z ERROR [http] POST /api/orders 500 30007ms reqId=req-bfc9ab MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:21.936Z ERROR [http] GET /api/orders 500 30009ms reqId=req-5aa7aa MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:22.748Z ERROR [http] GET /api/products 500 30009ms reqId=req-55c79b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:23.860Z ERROR [http] POST /api/orders 500 30004ms reqId=req-3a8b9c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:24.882Z ERROR [http] GET /api/cart 500 30009ms reqId=req-f1c0b0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:25.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:26.230Z ERROR [http] POST /api/orders 500 30008ms reqId=req-e27e62 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:27.665Z ERROR [http] POST /api/orders 500 30001ms reqId=req-75f692 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:28.708Z ERROR [http] GET /api/cart 500 30008ms reqId=req-a3d5bd MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:29.972Z ERROR [http] POST /api/orders 500 30008ms reqId=req-71751d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:31.193Z ERROR [http] GET /api/cart 500 30001ms reqId=req-2b0540 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:32.468Z ERROR [http] POST /api/orders 500 30002ms reqId=req-c68ecb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:16:33.617Z ERROR [http] POST /api/orders 500 30009ms reqId=req-ad2731 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:34.530Z ERROR [http] GET /api/orders 500 30004ms reqId=req-c79239 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:35.403Z ERROR [http] GET /api/me 500 30007ms reqId=req-1f0126 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:36.517Z ERROR [http] GET /api/products 500 30009ms reqId=req-f65a45 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:37.600Z ERROR [http] GET /api/orders 500 30008ms reqId=req-15b680 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:38.824Z ERROR [http] GET /api/cart 500 30006ms reqId=req-5dcf72 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:39.730Z ERROR [http] GET /api/orders 500 30002ms reqId=req-b08856 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:40.616Z ERROR [http] GET /api/me 500 30002ms reqId=req-10ccbe MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:41.963Z ERROR [http] GET /api/cart 500 30009ms reqId=req-dd09dc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:43.115Z ERROR [http] POST /api/orders 500 30001ms reqId=req-b576be MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:44.174Z ERROR [http] GET /api/orders 500 30008ms reqId=req-c89e14 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:45.339Z ERROR [http] GET /api/products 500 30009ms reqId=req-cf2089 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:46.351Z ERROR [http] GET /api/me 500 30006ms reqId=req-9b411c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:47.655Z ERROR [http] POST /api/orders 500 30004ms reqId=req-7a7f97 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:16:48.502Z ERROR [http] GET /api/products 500 30001ms reqId=req-dcb87d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:49.719Z ERROR [http] POST /api/orders 500 30005ms reqId=req-8b1d99 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:50.865Z ERROR [http] GET /api/me 500 30003ms reqId=req-d436fb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:51.812Z ERROR [http] GET /api/orders 500 30005ms reqId=req-1ef0f0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:53.058Z ERROR [http] GET /api/orders 500 30004ms reqId=req-ce2fa3 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:54.350Z ERROR [http] GET /api/cart 500 30005ms reqId=req-c7c703 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:16:55.721Z ERROR [http] POST /api/orders 500 30007ms reqId=req-e28b3b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:56.675Z ERROR [http] GET /api/cart 500 30001ms reqId=req-ebfe86 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:57.702Z ERROR [http] GET /api/cart 500 30008ms reqId=req-9191c5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:16:58.920Z ERROR [http] GET /api/cart 500 30004ms reqId=req-28e937 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:00.010Z INFO  [sync] progress cursor 3/10 fetched=9600 waiting on supplier-api (latency 23s)
+2026-12-20T09:17:00.061Z ERROR [http] GET /api/products 500 30009ms reqId=req-02b564 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:00.882Z ERROR [http] POST /api/orders 500 30006ms reqId=req-47ca2f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:01.851Z ERROR [http] GET /api/me 500 30001ms reqId=req-697447 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:17:03.208Z ERROR [http] GET /api/orders 500 30009ms reqId=req-06b3f5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:04.664Z ERROR [http] GET /api/cart 500 30003ms reqId=req-6221b5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:05.405Z ERROR [http] GET /api/cart 500 30006ms reqId=req-349fc6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:06.689Z ERROR [http] GET /api/me 500 30001ms reqId=req-5ba9b5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:07.404Z ERROR [http] GET /api/products 500 30006ms reqId=req-1c08f8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:08.517Z ERROR [http] GET /api/cart 500 30004ms reqId=req-f2f7f8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:09.490Z ERROR [http] GET /api/products 500 30006ms reqId=req-581e71 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:10.215Z ERROR [http] GET /api/orders 500 30009ms reqId=req-fc8d5b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:11.706Z ERROR [http] GET /api/me 500 30002ms reqId=req-45ad41 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:13.056Z ERROR [http] GET /api/me 500 30004ms reqId=req-db7c0f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:14.532Z ERROR [http] POST /api/orders 500 30004ms reqId=req-025292 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:15.238Z ERROR [http] GET /api/products 500 30004ms reqId=req-cd81d6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:16.039Z ERROR [http] GET /api/me 500 30004ms reqId=req-49841d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:16.773Z ERROR [http] GET /api/products 500 30006ms reqId=req-e40eb8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:17.698Z ERROR [http] POST /api/orders 500 30009ms reqId=req-5be043 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:17:19.008Z ERROR [http] POST /api/orders 500 30005ms reqId=req-2baba7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:20.188Z ERROR [http] POST /api/orders 500 30001ms reqId=req-e458ca MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:21.495Z ERROR [http] POST /api/orders 500 30007ms reqId=req-721683 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:22.716Z ERROR [http] POST /api/orders 500 30008ms reqId=req-8cf669 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:23.554Z ERROR [http] GET /api/cart 500 30004ms reqId=req-5d4f03 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:24.327Z ERROR [http] GET /api/cart 500 30002ms reqId=req-459e4f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:25.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:25.095Z ERROR [http] GET /api/cart 500 30002ms reqId=req-0ec867 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:26.098Z ERROR [http] GET /api/me 500 30005ms reqId=req-d7f8da MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:27.526Z ERROR [http] GET /api/orders 500 30007ms reqId=req-71fef9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:28.298Z ERROR [http] GET /api/cart 500 30004ms reqId=req-05d7a1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:29.746Z ERROR [http] GET /api/products 500 30002ms reqId=req-dd8943 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:31.088Z ERROR [http] GET /api/orders 500 30009ms reqId=req-afc12c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:32.436Z ERROR [http] GET /api/cart 500 30003ms reqId=req-f88284 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:17:33.294Z ERROR [http] POST /api/orders 500 30006ms reqId=req-726b3a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:34.063Z ERROR [http] GET /api/orders 500 30005ms reqId=req-885937 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:35.427Z ERROR [http] GET /api/orders 500 30007ms reqId=req-c57ddf MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:36.496Z ERROR [http] GET /api/me 500 30001ms reqId=req-066a69 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:37.592Z ERROR [http] POST /api/orders 500 30004ms reqId=req-492e45 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:38.783Z ERROR [http] GET /api/me 500 30002ms reqId=req-571676 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:40.115Z ERROR [http] GET /api/me 500 30003ms reqId=req-73d7e1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:40.864Z ERROR [http] POST /api/orders 500 30001ms reqId=req-29bdd7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:42.008Z ERROR [http] GET /api/cart 500 30003ms reqId=req-31113b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:43.426Z ERROR [http] GET /api/me 500 30006ms reqId=req-f83ad3 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:44.162Z ERROR [http] GET /api/me 500 30003ms reqId=req-e48189 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:45.419Z ERROR [http] GET /api/cart 500 30004ms reqId=req-4f3898 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:46.646Z ERROR [http] GET /api/me 500 30004ms reqId=req-d6dbc4 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:47.407Z ERROR [http] POST /api/orders 500 30006ms reqId=req-3e6009 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:17:48.812Z ERROR [http] GET /api/orders 500 30008ms reqId=req-7f8bd8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:50.044Z ERROR [http] GET /api/me 500 30008ms reqId=req-f906c4 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:50.879Z ERROR [http] GET /api/me 500 30006ms reqId=req-9c5cbf MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:51.637Z ERROR [http] GET /api/products 500 30003ms reqId=req-232941 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:53.024Z ERROR [http] GET /api/me 500 30004ms reqId=req-2e2fa6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:53.899Z ERROR [http] GET /api/products 500 30001ms reqId=req-cf2911 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:54.773Z ERROR [http] POST /api/orders 500 30002ms reqId=req-b87b9d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:17:55.948Z ERROR [http] GET /api/me 500 30005ms reqId=req-ee0e84 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:57.063Z ERROR [http] GET /api/cart 500 30009ms reqId=req-dd0f79 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:58.159Z ERROR [http] GET /api/me 500 30006ms reqId=req-df920a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:58.930Z ERROR [http] GET /api/products 500 30007ms reqId=req-638ed5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:17:59.850Z ERROR [http] GET /api/cart 500 30003ms reqId=req-9ddc2f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:00.010Z INFO  [sync] progress cursor 4/10 fetched=14400 waiting on supplier-api (latency 27s)
+2026-12-20T09:18:00.885Z ERROR [http] POST /api/orders 500 30007ms reqId=req-3e190a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:01.684Z ERROR [http] POST /api/orders 500 30005ms reqId=req-c5e0f5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:02.867Z ERROR [http] GET /api/cart 500 30003ms reqId=req-572497 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:18:03.609Z ERROR [http] POST /api/orders 500 30006ms reqId=req-eb82b8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:04.619Z ERROR [http] GET /api/cart 500 30002ms reqId=req-53c0a9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:05.999Z ERROR [http] GET /api/cart 500 30005ms reqId=req-ba0444 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:06.892Z ERROR [http] GET /api/me 500 30007ms reqId=req-23733b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:07.684Z ERROR [http] GET /api/orders 500 30009ms reqId=req-5cbd9f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:08.722Z ERROR [http] GET /api/me 500 30008ms reqId=req-1c5762 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:10.140Z ERROR [http] POST /api/orders 500 30007ms reqId=req-2dfb01 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:11.083Z ERROR [http] GET /api/products 500 30007ms reqId=req-943307 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:12.385Z ERROR [http] GET /api/products 500 30005ms reqId=req-1eebdc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:13.296Z ERROR [http] POST /api/orders 500 30006ms reqId=req-737794 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:14.260Z ERROR [http] GET /api/products 500 30001ms reqId=req-b2e613 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:14.981Z ERROR [http] GET /api/orders 500 30003ms reqId=req-640b68 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:15.849Z ERROR [http] GET /api/products 500 30004ms reqId=req-f2cc06 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:17.087Z ERROR [http] GET /api/me 500 30002ms reqId=req-4369a5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:18:18.220Z ERROR [http] GET /api/products 500 30004ms reqId=req-d7bc36 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:19.350Z ERROR [http] GET /api/products 500 30006ms reqId=req-db7685 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:20.240Z ERROR [http] GET /api/me 500 30005ms reqId=req-277bf3 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:21.412Z ERROR [http] GET /api/me 500 30003ms reqId=req-4f8aad MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:22.792Z ERROR [http] GET /api/me 500 30003ms reqId=req-cdd2a1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:23.836Z ERROR [http] GET /api/me 500 30002ms reqId=req-0ac2e5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:25.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:25.153Z ERROR [http] GET /api/orders 500 30005ms reqId=req-78f22c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:26.543Z ERROR [http] POST /api/orders 500 30007ms reqId=req-78ba16 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:27.290Z ERROR [http] GET /api/me 500 30008ms reqId=req-4084a8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:28.161Z ERROR [http] GET /api/cart 500 30009ms reqId=req-633c68 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:29.398Z ERROR [http] GET /api/cart 500 30004ms reqId=req-472460 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:30.000Z WARN  [payments] webhook retry 2/5 for evt_demo_001
+2026-12-20T09:18:30.155Z ERROR [http] GET /api/cart 500 30005ms reqId=req-ddad1a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:31.008Z ERROR [http] GET /api/orders 500 30001ms reqId=req-b07e4a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:31.781Z ERROR [http] GET /api/products 500 30001ms reqId=req-1f63ce MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:32.893Z ERROR [http] GET /api/orders 500 30004ms reqId=req-c5fdab MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:18:33.894Z ERROR [http] GET /api/cart 500 30009ms reqId=req-e68a24 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:35.103Z ERROR [http] GET /api/cart 500 30009ms reqId=req-2b0212 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:36.592Z ERROR [http] GET /api/me 500 30008ms reqId=req-57be8d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:37.717Z ERROR [http] GET /api/cart 500 30009ms reqId=req-4ce3b5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:39.147Z ERROR [http] GET /api/products 500 30004ms reqId=req-759f69 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:40.517Z ERROR [http] GET /api/products 500 30004ms reqId=req-0f660b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:41.714Z ERROR [http] POST /api/orders 500 30002ms reqId=req-0d3597 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:42.420Z ERROR [http] GET /api/me 500 30003ms reqId=req-30852e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:43.428Z ERROR [http] GET /api/products 500 30008ms reqId=req-0f69cc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:44.817Z ERROR [http] POST /api/orders 500 30006ms reqId=req-75913e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:45.613Z ERROR [http] GET /api/orders 500 30004ms reqId=req-ae6ad7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:46.634Z ERROR [http] GET /api/orders 500 30006ms reqId=req-3858d5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:47.952Z ERROR [http] POST /api/orders 500 30002ms reqId=req-0f32b6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:18:49.198Z ERROR [http] GET /api/cart 500 30003ms reqId=req-54f582 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:50.153Z ERROR [http] POST /api/orders 500 30008ms reqId=req-d5ac1a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:51.596Z ERROR [http] POST /api/orders 500 30009ms reqId=req-19691c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:52.408Z ERROR [http] GET /api/orders 500 30006ms reqId=req-0a913f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:53.247Z ERROR [http] GET /api/cart 500 30005ms reqId=req-48819d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:54.285Z ERROR [http] GET /api/products 500 30007ms reqId=req-0a2963 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:18:55.578Z ERROR [http] GET /api/cart 500 30003ms reqId=req-f6fd0c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:56.688Z ERROR [http] GET /api/me 500 30002ms reqId=req-1d8fc4 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:57.413Z ERROR [http] GET /api/orders 500 30001ms reqId=req-d0f3e6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:58.282Z ERROR [http] POST /api/orders 500 30005ms reqId=req-587ccb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:18:59.462Z ERROR [http] POST /api/orders 500 30009ms reqId=req-7aa9fb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:00.010Z INFO  [sync] progress cursor 5/10 fetched=19200 waiting on supplier-api (latency 25s)
+2026-12-20T09:19:00.755Z ERROR [http] GET /api/cart 500 30007ms reqId=req-9eac11 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:01.994Z ERROR [http] GET /api/products 500 30006ms reqId=req-60ce57 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:02.876Z ERROR [http] GET /api/cart 500 30003ms reqId=req-045edc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:19:04.022Z ERROR [http] GET /api/products 500 30004ms reqId=req-6d5919 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:04.863Z ERROR [http] GET /api/orders 500 30009ms reqId=req-4da2b2 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:05.704Z ERROR [http] GET /api/orders 500 30004ms reqId=req-5cd810 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:07.047Z ERROR [http] GET /api/cart 500 30008ms reqId=req-a55280 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:07.987Z ERROR [http] GET /api/orders 500 30002ms reqId=req-005192 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:08.733Z ERROR [http] GET /api/orders 500 30008ms reqId=req-c509b7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:09.953Z ERROR [http] GET /api/products 500 30005ms reqId=req-2d6c6c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:11.421Z ERROR [http] GET /api/orders 500 30004ms reqId=req-26a3f8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:12.504Z ERROR [http] GET /api/products 500 30007ms reqId=req-270f1d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:13.823Z ERROR [http] GET /api/me 500 30006ms reqId=req-663ef8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:14.833Z ERROR [http] POST /api/orders 500 30009ms reqId=req-d36bd2 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:16.229Z ERROR [http] POST /api/orders 500 30009ms reqId=req-a78b46 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:17.280Z ERROR [http] GET /api/cart 500 30008ms reqId=req-df60f9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:19:18.701Z ERROR [http] POST /api/orders 500 30002ms reqId=req-0e0bb0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:19.628Z ERROR [http] GET /api/products 500 30008ms reqId=req-b352cc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:20.868Z ERROR [http] GET /api/me 500 30001ms reqId=req-53d935 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:22.284Z ERROR [http] GET /api/orders 500 30008ms reqId=req-116aa9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:23.440Z ERROR [http] GET /api/me 500 30001ms reqId=req-f4c387 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:24.527Z ERROR [http] POST /api/orders 500 30006ms reqId=req-47bbf5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:25.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:25.648Z ERROR [http] GET /api/products 500 30005ms reqId=req-17ba6a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:26.512Z ERROR [http] POST /api/orders 500 30007ms reqId=req-cb9aa5 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:27.296Z ERROR [http] GET /api/me 500 30004ms reqId=req-4953e0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:28.781Z ERROR [http] GET /api/me 500 30007ms reqId=req-6f8ab0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:30.200Z ERROR [http] POST /api/orders 500 30002ms reqId=req-46ac49 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:31.670Z ERROR [http] GET /api/me 500 30004ms reqId=req-631ae4 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:32.531Z ERROR [http] GET /api/orders 500 30006ms reqId=req-35785e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:19:33.802Z ERROR [http] GET /api/me 500 30009ms reqId=req-7b3cc6 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:34.664Z ERROR [http] GET /api/products 500 30003ms reqId=req-171b1d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:36.060Z ERROR [http] GET /api/me 500 30002ms reqId=req-f4277b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:36.841Z ERROR [http] GET /api/orders 500 30008ms reqId=req-79458a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:37.557Z ERROR [http] GET /api/cart 500 30003ms reqId=req-be3756 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:38.304Z ERROR [http] GET /api/cart 500 30007ms reqId=req-c773af MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:39.483Z ERROR [http] GET /api/cart 500 30008ms reqId=req-25bdce MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:40.575Z ERROR [http] POST /api/orders 500 30003ms reqId=req-337e76 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:41.667Z ERROR [http] GET /api/orders 500 30002ms reqId=req-3d539b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:42.816Z ERROR [http] GET /api/me 500 30002ms reqId=req-013191 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:43.844Z ERROR [http] GET /api/cart 500 30005ms reqId=req-d5f1bd MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:44.998Z ERROR [http] GET /api/me 500 30006ms reqId=req-40c418 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:46.471Z ERROR [http] GET /api/me 500 30006ms reqId=req-b3c01f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:47.507Z ERROR [http] GET /api/orders 500 30002ms reqId=req-5b27ae MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:19:48.704Z ERROR [http] GET /api/products 500 30002ms reqId=req-b6e913 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:49.904Z ERROR [http] GET /api/products 500 30001ms reqId=req-ac83a1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:50.918Z ERROR [http] GET /api/orders 500 30007ms reqId=req-c433c9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:52.326Z ERROR [http] GET /api/me 500 30007ms reqId=req-66e991 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:53.509Z ERROR [http] GET /api/orders 500 30007ms reqId=req-521ace MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:54.883Z ERROR [http] GET /api/orders 500 30004ms reqId=req-66a9ab MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:19:55.955Z ERROR [http] POST /api/orders 500 30001ms reqId=req-5cfc87 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:57.244Z ERROR [http] POST /api/orders 500 30008ms reqId=req-89700a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:58.070Z ERROR [http] GET /api/products 500 30005ms reqId=req-4d685c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:19:59.047Z ERROR [http] GET /api/cart 500 30003ms reqId=req-46a98c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:00.010Z INFO  [sync] progress cursor 6/10 fetched=24000 waiting on supplier-api (latency 22s)
+2026-12-20T09:20:00.186Z ERROR [http] POST /api/orders 500 30001ms reqId=req-ce9eee MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:01.351Z ERROR [http] POST /api/orders 500 30005ms reqId=req-e0b644 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:02.469Z ERROR [http] GET /api/orders 500 30001ms reqId=req-a70217 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:20:03.625Z ERROR [http] GET /api/products 500 30009ms reqId=req-48b011 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:04.600Z ERROR [http] GET /api/orders 500 30007ms reqId=req-fd4b5e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:05.928Z ERROR [http] GET /api/cart 500 30002ms reqId=req-ffc0c8 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:06.685Z ERROR [http] GET /api/orders 500 30005ms reqId=req-d2f2fe MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:07.428Z ERROR [http] GET /api/products 500 30004ms reqId=req-6f1cad MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:08.661Z ERROR [http] GET /api/cart 500 30003ms reqId=req-b3e7fe MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:09.521Z ERROR [http] POST /api/orders 500 30007ms reqId=req-bee85a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:10.500Z ERROR [http] GET /api/cart 500 30008ms reqId=req-11b827 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:11.804Z ERROR [http] GET /api/me 500 30004ms reqId=req-1426fb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:12.605Z ERROR [http] GET /api/me 500 30004ms reqId=req-83eec9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:13.895Z ERROR [http] GET /api/products 500 30003ms reqId=req-3caf76 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:15.146Z ERROR [http] GET /api/products 500 30002ms reqId=req-078c97 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:16.241Z ERROR [http] GET /api/products 500 30002ms reqId=req-ceff6f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:17.644Z ERROR [http] GET /api/orders 500 30006ms reqId=req-563989 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:20:19.075Z ERROR [http] GET /api/cart 500 30007ms reqId=req-61c4fe MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:20.443Z ERROR [http] GET /api/orders 500 30009ms reqId=req-6bc1e0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:21.578Z ERROR [http] GET /api/cart 500 30005ms reqId=req-dc1e8c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:22.875Z ERROR [http] GET /api/products 500 30004ms reqId=req-cf076f MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:23.724Z ERROR [http] POST /api/orders 500 30004ms reqId=req-7d4d95 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:24.689Z ERROR [http] GET /api/orders 500 30005ms reqId=req-e76fad MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:25.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:26.124Z ERROR [http] GET /api/orders 500 30001ms reqId=req-dfab33 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:26.839Z ERROR [http] POST /api/orders 500 30003ms reqId=req-bde06d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:28.261Z ERROR [http] GET /api/orders 500 30008ms reqId=req-88b2dc MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:29.711Z ERROR [http] POST /api/orders 500 30006ms reqId=req-09c02b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:30.422Z ERROR [http] GET /api/products 500 30004ms reqId=req-387d84 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:31.791Z ERROR [http] GET /api/cart 500 30004ms reqId=req-48c49e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:32.573Z ERROR [http] GET /api/cart 500 30006ms reqId=req-edd137 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:33.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:20:33.474Z ERROR [http] GET /api/cart 500 30008ms reqId=req-7f2b10 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:34.578Z ERROR [http] GET /api/orders 500 30001ms reqId=req-ba05e2 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:35.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:35.414Z ERROR [http] POST /api/orders 500 30006ms reqId=req-22cc57 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:36.697Z ERROR [http] GET /api/cart 500 30008ms reqId=req-e68554 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:37.739Z ERROR [http] GET /api/cart 500 30008ms reqId=req-a121d2 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:38.466Z ERROR [http] POST /api/orders 500 30008ms reqId=req-997e0c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:39.364Z ERROR [http] GET /api/products 500 30007ms reqId=req-7e2024 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:40.655Z ERROR [http] GET /api/products 500 30004ms reqId=req-82f0c7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:41.688Z ERROR [http] GET /api/cart 500 30006ms reqId=req-affe7c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:42.665Z ERROR [http] GET /api/me 500 30002ms reqId=req-b5a245 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:43.986Z ERROR [http] GET /api/products 500 30007ms reqId=req-de1a62 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:45.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:45.406Z ERROR [http] GET /api/orders 500 30002ms reqId=req-48a460 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:46.419Z ERROR [http] GET /api/products 500 30003ms reqId=req-adec76 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:47.130Z ERROR [http] GET /api/products 500 30008ms reqId=req-bcc18a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:48.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:20:48.542Z ERROR [http] GET /api/orders 500 30009ms reqId=req-d6e4a2 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:49.989Z ERROR [http] GET /api/orders 500 30007ms reqId=req-0ce714 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:51.465Z ERROR [http] GET /api/orders 500 30009ms reqId=req-f0892e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:52.676Z ERROR [http] GET /api/products 500 30009ms reqId=req-ef89eb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:53.511Z ERROR [http] GET /api/orders 500 30008ms reqId=req-8a650d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:54.740Z ERROR [http] GET /api/orders 500 30001ms reqId=req-c34235 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:55.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:20:55.866Z ERROR [http] GET /api/products 500 30008ms reqId=req-1a0b31 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:57.277Z ERROR [http] GET /api/me 500 30004ms reqId=req-3df883 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:58.202Z ERROR [http] GET /api/me 500 30002ms reqId=req-bd1157 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:20:59.496Z ERROR [http] GET /api/cart 500 30001ms reqId=req-ce75fb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:00.010Z INFO  [sync] progress cursor 7/10 fetched=28800 waiting on supplier-api (latency 24s)
+2026-12-20T09:21:00.633Z ERROR [http] GET /api/cart 500 30003ms reqId=req-f879c4 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:01.694Z ERROR [http] GET /api/orders 500 30005ms reqId=req-275c33 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:02.714Z ERROR [http] GET /api/cart 500 30004ms reqId=req-63ce77 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:03.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:21:04.046Z ERROR [http] GET /api/me 500 30009ms reqId=req-5eae35 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:04.826Z ERROR [http] GET /api/cart 500 30007ms reqId=req-17fdad MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:05.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:21:05.643Z ERROR [http] GET /api/me 500 30007ms reqId=req-1a2611 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:06.414Z ERROR [http] POST /api/orders 500 30003ms reqId=req-ecac9d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:07.123Z ERROR [http] GET /api/products 500 30008ms reqId=req-36ad6b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:08.321Z ERROR [http] POST /api/orders 500 30002ms reqId=req-38726e MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:09.327Z ERROR [http] GET /api/cart 500 30008ms reqId=req-c12585 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:10.434Z ERROR [http] GET /api/products 500 30003ms reqId=req-df913a MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:11.238Z ERROR [http] GET /api/products 500 30009ms reqId=req-437848 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:12.667Z ERROR [http] POST /api/orders 500 30007ms reqId=req-d5a5a9 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:13.528Z ERROR [http] GET /api/me 500 30007ms reqId=req-c26970 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:14.638Z ERROR [http] GET /api/cart 500 30001ms reqId=req-200b9d MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:15.000Z ERROR [health] GET /health 503 readiness check failed: db ping timed out after 5000ms
+2026-12-20T09:21:15.603Z ERROR [http] POST /api/orders 500 30007ms reqId=req-ac2e8c MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:16.802Z ERROR [http] GET /api/products 500 30002ms reqId=req-159768 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:18.020Z ERROR [http] GET /api/me 500 30008ms reqId=req-054edb MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:18.200Z WARN  [db] pool exhausted: inUse=10/10 available=0 waitQueue=60
+2026-12-20T09:21:18.300Z INFO  [sync] completed in 378s: 10 cursors closed, 52481 docs updated
+2026-12-20T09:21:18.400Z INFO  [db] pool recovered: inUse=2/10 available=8 waitQueue=0
+2026-12-20T09:21:18.408Z INFO  [http] GET /api/cart 200 61ms reqId=req-3e7529
+2026-12-20T09:21:19.363Z ERROR [http] GET /api/orders 500 30002ms reqId=req-06d103 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:19.846Z INFO  [http] GET /api/products 200 48ms reqId=req-157115
+2026-12-20T09:21:20.197Z ERROR [http] GET /api/me 500 30004ms reqId=req-bc0a55 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:21.213Z INFO  [http] GET /api/me 200 20ms reqId=req-9482af
+2026-12-20T09:21:21.336Z ERROR [http] GET /api/orders 500 30009ms reqId=req-c8da31 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:22.541Z ERROR [http] GET /api/orders 500 30002ms reqId=req-331808 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:22.646Z INFO  [http] GET /api/cart 200 23ms reqId=req-942d7e
+2026-12-20T09:21:23.603Z ERROR [http] GET /api/me 500 30007ms reqId=req-3e4bb1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:23.607Z INFO  [http] GET /api/products 200 43ms reqId=req-1f9f0b
+2026-12-20T09:21:24.309Z ERROR [http] GET /api/products 500 30003ms reqId=req-7b9eec MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:21:25.048Z INFO  [http] GET /api/me 200 45ms reqId=req-e83a6f
+2026-12-20T09:21:25.250Z ERROR [http] POST /api/orders 500 30003ms reqId=req-488614 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:25.752Z INFO  [http] GET /api/products 200 19ms reqId=req-15c265
+2026-12-20T09:21:26.616Z INFO  [http] GET /api/me 200 81ms reqId=req-eededc
+2026-12-20T09:21:26.737Z ERROR [http] GET /api/cart 500 30006ms reqId=req-f48b28 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:27.622Z ERROR [http] GET /api/cart 500 30008ms reqId=req-5fa607 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:27.712Z INFO  [http] GET /api/orders 200 33ms reqId=req-628bc2
+2026-12-20T09:21:28.594Z ERROR [http] GET /api/me 500 30005ms reqId=req-ab9083 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:28.616Z INFO  [http] GET /api/products 200 51ms reqId=req-2d5e4a
+2026-12-20T09:21:29.437Z INFO  [http] GET /api/cart 200 40ms reqId=req-83e13a
+2026-12-20T09:21:29.669Z ERROR [http] GET /api/products 500 30009ms reqId=req-00f105 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:30.673Z INFO  [http] GET /api/orders 200 20ms reqId=req-0ef3fa
+2026-12-20T09:21:31.011Z ERROR [http] GET /api/cart 500 30006ms reqId=req-29e0cd MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:31.903Z INFO  [http] GET /api/me 200 26ms reqId=req-7dcfd6
+2026-12-20T09:21:32.442Z ERROR [http] GET /api/products 500 30002ms reqId=req-a00de7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:32.862Z INFO  [http] GET /api/cart 200 29ms reqId=req-2fd7fb
+2026-12-20T09:21:33.750Z INFO  [http] POST /api/orders 200 38ms reqId=req-ec72d0
+2026-12-20T09:21:33.766Z ERROR [http] GET /api/products 500 30009ms reqId=req-d2b918 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:34.635Z ERROR [http] GET /api/cart 500 30009ms reqId=req-0a04fd MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:34.901Z INFO  [http] GET /api/products 200 42ms reqId=req-857b7e
+2026-12-20T09:21:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:21:35.382Z ERROR [http] GET /api/cart 500 30007ms reqId=req-39ac01 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:36.417Z INFO  [http] GET /api/cart 200 83ms reqId=req-104896
+2026-12-20T09:21:36.870Z ERROR [http] POST /api/orders 500 30003ms reqId=req-799f50 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:37.587Z INFO  [http] GET /api/orders 200 78ms reqId=req-1a7478
+2026-12-20T09:21:38.072Z ERROR [http] GET /api/orders 500 30004ms reqId=req-f93464 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:38.846Z INFO  [http] GET /api/cart 200 66ms reqId=req-fb1d42
+2026-12-20T09:21:39.145Z ERROR [http] GET /api/products 500 30009ms reqId=req-835463 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:39.918Z ERROR [http] GET /api/cart 500 30007ms reqId=req-8f57c1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:39.988Z INFO  [http] GET /api/orders 200 39ms reqId=req-8b942e
+2026-12-20T09:21:41.147Z ERROR [http] GET /api/orders 500 30004ms reqId=req-2fcd64 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:41.351Z INFO  [http] GET /api/products 200 21ms reqId=req-d406d1
+2026-12-20T09:21:41.966Z ERROR [http] POST /api/orders 500 30003ms reqId=req-6546b3 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:42.180Z INFO  [http] GET /api/products 200 35ms reqId=req-0b0868
+2026-12-20T09:21:42.689Z ERROR [http] GET /api/me 500 30004ms reqId=req-b44cc1 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:43.399Z INFO  [http] GET /api/me 200 71ms reqId=req-6f1405
+2026-12-20T09:21:43.986Z ERROR [http] GET /api/products 500 30006ms reqId=req-e2fee7 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:44.213Z INFO  [http] GET /api/cart 200 53ms reqId=req-1feff1
+2026-12-20T09:21:44.997Z ERROR [http] GET /api/orders 500 30008ms reqId=req-55b151 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:44.999Z INFO  [http] GET /api/me 200 45ms reqId=req-62257a
+2026-12-20T09:21:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:21:46.276Z INFO  [http] GET /api/orders 200 72ms reqId=req-f6e9d9
+2026-12-20T09:21:46.328Z ERROR [http] GET /api/products 500 30009ms reqId=req-72898b MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:46.957Z INFO  [http] GET /api/me 200 45ms reqId=req-1db4b9
+2026-12-20T09:21:47.182Z ERROR [http] POST /api/orders 500 30001ms reqId=req-fe59e0 MongoWaitQueueTimeoutError: Timed out while checking out a connection from connection pool: maxPoolSize: 10, waitQueueTimeoutMS: 30000
+2026-12-20T09:21:48.296Z INFO  [http] GET /api/orders 200 56ms reqId=req-1bbabf
+2026-12-20T09:21:49.651Z INFO  [http] GET /api/products 200 73ms reqId=req-227bbb
+2026-12-20T09:21:50.442Z INFO  [http] GET /api/me 200 30ms reqId=req-49f69b
+2026-12-20T09:21:51.199Z INFO  [http] GET /api/orders 200 46ms reqId=req-039644
+2026-12-20T09:21:51.927Z INFO  [http] GET /api/orders 200 32ms reqId=req-0d531c
+2026-12-20T09:21:53.347Z INFO  [http] GET /api/cart 200 60ms reqId=req-a6714c
+2026-12-20T09:21:54.376Z INFO  [http] GET /api/cart 200 19ms reqId=req-dbd485
+2026-12-20T09:21:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:21:55.253Z INFO  [http] POST /api/orders 200 21ms reqId=req-ceef1e
+2026-12-20T09:21:56.005Z INFO  [http] GET /api/products 200 18ms reqId=req-2228cd
+2026-12-20T09:21:57.038Z INFO  [http] GET /api/me 200 18ms reqId=req-0c0e18
+2026-12-20T09:21:58.093Z INFO  [http] GET /api/orders 200 63ms reqId=req-2f104d
+2026-12-20T09:21:58.928Z INFO  [http] GET /api/orders 200 44ms reqId=req-a61ae5
+2026-12-20T09:22:00.233Z INFO  [http] GET /api/products 200 67ms reqId=req-9d832c
+2026-12-20T09:22:01.674Z INFO  [http] GET /api/products 200 61ms reqId=req-819574
+2026-12-20T09:22:02.413Z INFO  [http] GET /api/me 200 74ms reqId=req-2637df
+2026-12-20T09:22:03.202Z INFO  [http] GET /api/orders 200 29ms reqId=req-ba777c
+2026-12-20T09:22:04.155Z INFO  [http] GET /api/orders 200 29ms reqId=req-297969
+2026-12-20T09:22:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:05.551Z INFO  [http] GET /api/cart 200 35ms reqId=req-6dd8f2
+2026-12-20T09:22:06.582Z INFO  [http] GET /api/products 200 69ms reqId=req-359c5a
+2026-12-20T09:22:07.276Z INFO  [http] GET /api/me 200 57ms reqId=req-aea22a
+2026-12-20T09:22:08.717Z INFO  [http] GET /api/me 200 47ms reqId=req-4d7ec8
+2026-12-20T09:22:09.670Z INFO  [http] GET /api/cart 200 33ms reqId=req-fb2502
+2026-12-20T09:22:10.753Z INFO  [http] POST /api/orders 200 54ms reqId=req-020e7e
+2026-12-20T09:22:11.628Z INFO  [http] GET /api/products 200 64ms reqId=req-fd786a
+2026-12-20T09:22:13.115Z INFO  [http] GET /api/orders 200 74ms reqId=req-d94ebc
+2026-12-20T09:22:14.312Z INFO  [http] GET /api/me 200 76ms reqId=req-4013e8
+2026-12-20T09:22:14.979Z INFO  [http] GET /api/cart 200 25ms reqId=req-359ac5
+2026-12-20T09:22:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:16.361Z INFO  [http] GET /api/orders 200 55ms reqId=req-2423b0
+2026-12-20T09:22:17.656Z INFO  [http] GET /api/me 200 73ms reqId=req-9de3f5
+2026-12-20T09:22:18.655Z INFO  [http] POST /api/orders 200 53ms reqId=req-41c3ab
+2026-12-20T09:22:19.506Z INFO  [http] GET /api/products 200 28ms reqId=req-828da5
+2026-12-20T09:22:20.593Z INFO  [http] GET /api/cart 200 63ms reqId=req-928c8d
+2026-12-20T09:22:21.570Z INFO  [http] GET /api/products 200 18ms reqId=req-f739f2
+2026-12-20T09:22:22.463Z INFO  [http] GET /api/me 200 48ms reqId=req-ce379d
+2026-12-20T09:22:23.559Z INFO  [http] POST /api/orders 200 73ms reqId=req-37e41b
+2026-12-20T09:22:24.574Z INFO  [http] GET /api/orders 200 57ms reqId=req-48527f
+2026-12-20T09:22:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:25.908Z INFO  [http] GET /api/orders 200 65ms reqId=req-fea27c
+2026-12-20T09:22:26.767Z INFO  [http] GET /api/me 200 24ms reqId=req-c63a16
+2026-12-20T09:22:27.836Z INFO  [http] GET /api/products 200 32ms reqId=req-cf5f69
+2026-12-20T09:22:29.013Z INFO  [http] GET /api/orders 200 62ms reqId=req-354b28
+2026-12-20T09:22:29.885Z INFO  [http] GET /api/cart 200 51ms reqId=req-c462c6
+2026-12-20T09:22:30.657Z INFO  [http] GET /api/products 200 79ms reqId=req-2bbb0c
+2026-12-20T09:22:31.782Z INFO  [http] GET /api/cart 200 50ms reqId=req-2c94f0
+2026-12-20T09:22:33.024Z INFO  [http] GET /api/cart 200 58ms reqId=req-a10fea
+2026-12-20T09:22:33.796Z INFO  [http] GET /api/products 200 40ms reqId=req-88f703
+2026-12-20T09:22:34.699Z INFO  [http] GET /api/me 200 20ms reqId=req-c97d40
+2026-12-20T09:22:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:35.769Z INFO  [http] GET /api/me 200 25ms reqId=req-bb36da
+2026-12-20T09:22:36.751Z INFO  [http] GET /api/products 200 27ms reqId=req-b3be13
+2026-12-20T09:22:38.231Z INFO  [http] POST /api/orders 200 82ms reqId=req-e0262b
+2026-12-20T09:22:39.063Z INFO  [http] GET /api/products 200 59ms reqId=req-5b2352
+2026-12-20T09:22:39.949Z INFO  [http] GET /api/orders 200 23ms reqId=req-b20776
+2026-12-20T09:22:41.237Z INFO  [http] POST /api/orders 200 31ms reqId=req-a6e9ed
+2026-12-20T09:22:42.009Z INFO  [http] POST /api/orders 200 32ms reqId=req-c24381
+2026-12-20T09:22:42.778Z INFO  [http] POST /api/orders 200 22ms reqId=req-879fe0
+2026-12-20T09:22:43.672Z INFO  [http] GET /api/cart 200 68ms reqId=req-e72a2f
+2026-12-20T09:22:44.863Z INFO  [http] GET /api/me 200 22ms reqId=req-d5b9ea
+2026-12-20T09:22:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:46.190Z INFO  [http] GET /api/orders 200 24ms reqId=req-a8689b
+2026-12-20T09:22:47.009Z INFO  [http] GET /api/orders 200 68ms reqId=req-73f7cc
+2026-12-20T09:22:47.971Z INFO  [http] GET /api/cart 200 64ms reqId=req-28b119
+2026-12-20T09:22:49.146Z INFO  [http] GET /api/me 200 28ms reqId=req-25b0dd
+2026-12-20T09:22:50.158Z INFO  [http] POST /api/orders 200 36ms reqId=req-c62788
+2026-12-20T09:22:51.356Z INFO  [http] POST /api/orders 200 34ms reqId=req-6ddcc2
+2026-12-20T09:22:52.440Z INFO  [http] GET /api/me 200 50ms reqId=req-a3c7dd
+2026-12-20T09:22:53.692Z INFO  [http] GET /api/products 200 51ms reqId=req-b8e462
+2026-12-20T09:22:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:22:55.126Z INFO  [http] POST /api/orders 200 58ms reqId=req-d2036a
+2026-12-20T09:22:55.871Z INFO  [http] GET /api/me 200 38ms reqId=req-ef137d
+2026-12-20T09:22:57.106Z INFO  [http] POST /api/orders 200 49ms reqId=req-638670
+2026-12-20T09:22:57.865Z INFO  [http] GET /api/cart 200 30ms reqId=req-b7eea7
+2026-12-20T09:22:59.215Z INFO  [http] GET /api/products 200 77ms reqId=req-d7fa72
+2026-12-20T09:23:00.009Z INFO  [http] GET /api/me 200 18ms reqId=req-b79be7
+2026-12-20T09:23:00.959Z INFO  [http] POST /api/orders 200 65ms reqId=req-203ff1
+2026-12-20T09:23:01.970Z INFO  [http] GET /api/cart 200 26ms reqId=req-dd2b64
+2026-12-20T09:23:03.467Z INFO  [http] POST /api/orders 200 48ms reqId=req-0684b5
+2026-12-20T09:23:04.739Z INFO  [http] GET /api/me 200 22ms reqId=req-7eb8e0
+2026-12-20T09:23:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:06.232Z INFO  [http] POST /api/orders 200 70ms reqId=req-c48660
+2026-12-20T09:23:07.193Z INFO  [http] GET /api/me 200 81ms reqId=req-6fa6c0
+2026-12-20T09:23:08.193Z INFO  [http] GET /api/orders 200 18ms reqId=req-daf9b7
+2026-12-20T09:23:09.045Z INFO  [http] GET /api/products 200 24ms reqId=req-bcfa7f
+2026-12-20T09:23:10.235Z INFO  [http] GET /api/cart 200 50ms reqId=req-6226fa
+2026-12-20T09:23:11.292Z INFO  [http] POST /api/orders 200 70ms reqId=req-5a25dd
+2026-12-20T09:23:12.080Z INFO  [http] POST /api/orders 200 51ms reqId=req-edde31
+2026-12-20T09:23:13.421Z INFO  [http] GET /api/orders 200 25ms reqId=req-7b6c82
+2026-12-20T09:23:14.438Z INFO  [http] GET /api/me 200 77ms reqId=req-01db3e
+2026-12-20T09:23:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:15.884Z INFO  [http] GET /api/products 200 47ms reqId=req-1ec9f5
+2026-12-20T09:23:17.083Z INFO  [http] GET /api/cart 200 24ms reqId=req-18cfe4
+2026-12-20T09:23:18.214Z INFO  [http] GET /api/orders 200 84ms reqId=req-3c2e6e
+2026-12-20T09:23:19.061Z INFO  [http] GET /api/orders 200 69ms reqId=req-58d6ff
+2026-12-20T09:23:20.368Z INFO  [http] GET /api/products 200 77ms reqId=req-788a31
+2026-12-20T09:23:21.440Z INFO  [http] GET /api/cart 200 45ms reqId=req-571673
+2026-12-20T09:23:22.268Z INFO  [http] POST /api/orders 200 35ms reqId=req-121866
+2026-12-20T09:23:23.312Z INFO  [http] POST /api/orders 200 18ms reqId=req-f8837c
+2026-12-20T09:23:24.865Z INFO  [http] GET /api/products 200 75ms reqId=req-16c2a2
+2026-12-20T09:23:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:25.883Z INFO  [http] GET /api/me 200 71ms reqId=req-18e0bb
+2026-12-20T09:23:26.942Z INFO  [http] GET /api/products 200 81ms reqId=req-fcd459
+2026-12-20T09:23:27.850Z INFO  [http] GET /api/orders 200 43ms reqId=req-a73e59
+2026-12-20T09:23:29.363Z INFO  [http] GET /api/cart 200 68ms reqId=req-1e892d
+2026-12-20T09:23:30.400Z INFO  [http] POST /api/orders 200 58ms reqId=req-217f09
+2026-12-20T09:23:31.476Z INFO  [http] GET /api/cart 200 55ms reqId=req-e00fcd
+2026-12-20T09:23:32.955Z INFO  [http] GET /api/cart 200 42ms reqId=req-1d9757
+2026-12-20T09:23:33.794Z INFO  [http] GET /api/orders 200 30ms reqId=req-3539bc
+2026-12-20T09:23:34.804Z INFO  [http] GET /api/orders 200 64ms reqId=req-2b534f
+2026-12-20T09:23:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:36.168Z INFO  [http] GET /api/orders 200 52ms reqId=req-d77cf7
+2026-12-20T09:23:37.590Z INFO  [http] GET /api/cart 200 81ms reqId=req-03a87d
+2026-12-20T09:23:38.425Z INFO  [http] GET /api/me 200 21ms reqId=req-ca53ac
+2026-12-20T09:23:39.185Z INFO  [http] GET /api/orders 200 64ms reqId=req-01b320
+2026-12-20T09:23:40.633Z INFO  [http] POST /api/orders 200 74ms reqId=req-929468
+2026-12-20T09:23:41.901Z INFO  [http] GET /api/me 200 60ms reqId=req-5b3b63
+2026-12-20T09:23:43.133Z INFO  [http] GET /api/cart 200 46ms reqId=req-4efeea
+2026-12-20T09:23:44.537Z INFO  [http] GET /api/me 200 20ms reqId=req-4477f6
+2026-12-20T09:23:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:45.373Z INFO  [http] GET /api/orders 200 36ms reqId=req-df3124
+2026-12-20T09:23:46.540Z INFO  [http] GET /api/products 200 18ms reqId=req-123eea
+2026-12-20T09:23:47.766Z INFO  [http] GET /api/orders 200 71ms reqId=req-6bcf57
+2026-12-20T09:23:48.773Z INFO  [http] GET /api/products 200 63ms reqId=req-1af50a
+2026-12-20T09:23:49.913Z INFO  [http] GET /api/orders 200 85ms reqId=req-4bbcdb
+2026-12-20T09:23:50.679Z INFO  [http] GET /api/cart 200 51ms reqId=req-53ebb8
+2026-12-20T09:23:52.168Z INFO  [http] GET /api/cart 200 44ms reqId=req-467645
+2026-12-20T09:23:53.462Z INFO  [http] GET /api/products 200 64ms reqId=req-3da521
+2026-12-20T09:23:54.356Z INFO  [http] GET /api/me 200 28ms reqId=req-3715e2
+2026-12-20T09:23:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:23:55.322Z INFO  [http] GET /api/me 200 69ms reqId=req-1e878f
+2026-12-20T09:23:56.071Z INFO  [http] GET /api/me 200 68ms reqId=req-796f9f
+2026-12-20T09:23:57.062Z INFO  [http] GET /api/me 200 31ms reqId=req-623860
+2026-12-20T09:23:57.852Z INFO  [http] GET /api/orders 200 35ms reqId=req-d51681
+2026-12-20T09:23:59.348Z INFO  [http] GET /api/orders 200 42ms reqId=req-236fe6
+2026-12-20T09:24:00.335Z INFO  [http] GET /api/products 200 57ms reqId=req-da66e2
+2026-12-20T09:24:01.435Z INFO  [http] GET /api/orders 200 24ms reqId=req-565a57
+2026-12-20T09:24:02.968Z INFO  [http] GET /api/cart 200 69ms reqId=req-d06857
+2026-12-20T09:24:04.378Z INFO  [http] GET /api/orders 200 41ms reqId=req-9c1da9
+2026-12-20T09:24:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:05.739Z INFO  [http] GET /api/orders 200 41ms reqId=req-f3d410
+2026-12-20T09:24:06.923Z INFO  [http] POST /api/orders 200 52ms reqId=req-a14e83
+2026-12-20T09:24:07.715Z INFO  [http] GET /api/products 200 54ms reqId=req-f498ce
+2026-12-20T09:24:08.800Z INFO  [http] GET /api/products 200 51ms reqId=req-c84303
+2026-12-20T09:24:09.556Z INFO  [http] GET /api/cart 200 32ms reqId=req-b2a594
+2026-12-20T09:24:10.568Z INFO  [http] GET /api/me 200 63ms reqId=req-e5aa0f
+2026-12-20T09:24:11.462Z INFO  [http] GET /api/products 200 32ms reqId=req-c79842
+2026-12-20T09:24:12.526Z INFO  [http] GET /api/me 200 29ms reqId=req-ab3a15
+2026-12-20T09:24:13.736Z INFO  [http] POST /api/orders 200 61ms reqId=req-2b403a
+2026-12-20T09:24:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:15.092Z INFO  [http] POST /api/orders 200 42ms reqId=req-4ae51f
+2026-12-20T09:24:16.318Z INFO  [http] GET /api/cart 200 46ms reqId=req-8f352f
+2026-12-20T09:24:17.032Z INFO  [http] GET /api/products 200 59ms reqId=req-2f868f
+2026-12-20T09:24:18.043Z INFO  [http] POST /api/orders 200 45ms reqId=req-f92cdb
+2026-12-20T09:24:19.127Z INFO  [http] GET /api/cart 200 45ms reqId=req-0084fc
+2026-12-20T09:24:20.365Z INFO  [http] GET /api/orders 200 69ms reqId=req-e72ab4
+2026-12-20T09:24:21.240Z INFO  [http] POST /api/orders 200 75ms reqId=req-efdf04
+2026-12-20T09:24:22.450Z INFO  [http] GET /api/me 200 70ms reqId=req-7fcdd1
+2026-12-20T09:24:23.590Z INFO  [http] GET /api/me 200 67ms reqId=req-d24450
+2026-12-20T09:24:24.768Z INFO  [http] POST /api/orders 200 77ms reqId=req-8ca827
+2026-12-20T09:24:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:26.070Z INFO  [http] GET /api/me 200 81ms reqId=req-d32b76
+2026-12-20T09:24:26.886Z INFO  [http] GET /api/me 200 49ms reqId=req-64d788
+2026-12-20T09:24:28.049Z INFO  [http] POST /api/orders 200 63ms reqId=req-f7d119
+2026-12-20T09:24:29.343Z INFO  [http] GET /api/products 200 20ms reqId=req-dd5cb4
+2026-12-20T09:24:30.282Z INFO  [http] GET /api/products 200 29ms reqId=req-8581d0
+2026-12-20T09:24:31.163Z INFO  [http] GET /api/me 200 77ms reqId=req-a641d6
+2026-12-20T09:24:32.543Z INFO  [http] POST /api/orders 200 28ms reqId=req-18b5d0
+2026-12-20T09:24:33.661Z INFO  [http] GET /api/me 200 19ms reqId=req-df9494
+2026-12-20T09:24:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:35.014Z INFO  [http] GET /api/products 200 54ms reqId=req-4162cf
+2026-12-20T09:24:36.054Z INFO  [http] GET /api/me 200 72ms reqId=req-5b7cf9
+2026-12-20T09:24:37.501Z INFO  [http] GET /api/orders 200 36ms reqId=req-8c9194
+2026-12-20T09:24:38.524Z INFO  [http] GET /api/cart 200 43ms reqId=req-bc6178
+2026-12-20T09:24:39.725Z INFO  [http] GET /api/orders 200 65ms reqId=req-2bbbe4
+2026-12-20T09:24:40.418Z INFO  [http] GET /api/me 200 37ms reqId=req-b68286
+2026-12-20T09:24:41.914Z INFO  [http] GET /api/me 200 62ms reqId=req-934957
+2026-12-20T09:24:43.023Z INFO  [http] GET /api/me 200 24ms reqId=req-38ac5d
+2026-12-20T09:24:44.479Z INFO  [http] GET /api/products 200 31ms reqId=req-678d5e
+2026-12-20T09:24:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:45.411Z INFO  [http] POST /api/orders 200 80ms reqId=req-30fe88
+2026-12-20T09:24:46.572Z INFO  [http] GET /api/me 200 72ms reqId=req-a5d40e
+2026-12-20T09:24:47.689Z INFO  [http] GET /api/products 200 56ms reqId=req-6145f7
+2026-12-20T09:24:48.808Z INFO  [http] POST /api/orders 200 83ms reqId=req-83c46c
+2026-12-20T09:24:49.614Z INFO  [http] GET /api/me 200 61ms reqId=req-faacf7
+2026-12-20T09:24:50.894Z INFO  [http] GET /api/products 200 41ms reqId=req-37c222
+2026-12-20T09:24:51.849Z INFO  [http] GET /api/cart 200 31ms reqId=req-c78d07
+2026-12-20T09:24:52.908Z INFO  [http] POST /api/orders 200 40ms reqId=req-c4da0b
+2026-12-20T09:24:54.055Z INFO  [http] GET /api/cart 200 63ms reqId=req-33adfc
+2026-12-20T09:24:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:24:55.250Z INFO  [http] POST /api/orders 200 49ms reqId=req-21e814
+2026-12-20T09:24:56.235Z INFO  [http] GET /api/products 200 23ms reqId=req-e6a1a3
+2026-12-20T09:24:57.379Z INFO  [http] GET /api/products 200 45ms reqId=req-304280
+2026-12-20T09:24:58.259Z INFO  [http] GET /api/me 200 79ms reqId=req-65469a
+2026-12-20T09:24:58.970Z INFO  [http] GET /api/products 200 38ms reqId=req-e9a2cb
+2026-12-20T09:25:00.182Z INFO  [http] GET /api/products 200 84ms reqId=req-e49201
+2026-12-20T09:25:01.330Z INFO  [http] GET /api/cart 200 76ms reqId=req-9c6f87
+2026-12-20T09:25:02.211Z INFO  [http] GET /api/orders 200 47ms reqId=req-21d00f
+2026-12-20T09:25:03.098Z INFO  [http] GET /api/me 200 63ms reqId=req-660fc0
+2026-12-20T09:25:04.443Z INFO  [http] GET /api/cart 200 73ms reqId=req-ef594d
+2026-12-20T09:25:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:05.566Z INFO  [http] GET /api/products 200 83ms reqId=req-0f901c
+2026-12-20T09:25:06.355Z INFO  [http] GET /api/orders 200 70ms reqId=req-86c32f
+2026-12-20T09:25:07.405Z INFO  [http] POST /api/orders 200 42ms reqId=req-fd20df
+2026-12-20T09:25:08.418Z INFO  [http] GET /api/orders 200 36ms reqId=req-3facc8
+2026-12-20T09:25:09.845Z INFO  [http] GET /api/products 200 52ms reqId=req-6c28b6
+2026-12-20T09:25:11.131Z INFO  [http] POST /api/orders 200 26ms reqId=req-32fa74
+2026-12-20T09:25:12.297Z INFO  [http] GET /api/products 200 59ms reqId=req-3a283a
+2026-12-20T09:25:13.079Z INFO  [http] GET /api/orders 200 82ms reqId=req-d45e7d
+2026-12-20T09:25:13.981Z INFO  [http] POST /api/orders 200 42ms reqId=req-b408ce
+2026-12-20T09:25:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:15.286Z INFO  [http] POST /api/orders 200 83ms reqId=req-fbda37
+2026-12-20T09:25:16.235Z INFO  [http] GET /api/me 200 78ms reqId=req-b197db
+2026-12-20T09:25:17.448Z INFO  [http] GET /api/me 200 63ms reqId=req-09af35
+2026-12-20T09:25:18.858Z INFO  [http] GET /api/orders 200 41ms reqId=req-1a9387
+2026-12-20T09:25:19.768Z INFO  [http] GET /api/products 200 76ms reqId=req-c547c7
+2026-12-20T09:25:20.811Z INFO  [http] POST /api/orders 200 67ms reqId=req-24c57e
+2026-12-20T09:25:21.806Z INFO  [http] GET /api/products 200 36ms reqId=req-bb6052
+2026-12-20T09:25:23.187Z INFO  [http] POST /api/orders 200 49ms reqId=req-21625f
+2026-12-20T09:25:24.154Z INFO  [http] GET /api/orders 200 79ms reqId=req-86e3c0
+2026-12-20T09:25:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:25.386Z INFO  [http] GET /api/products 200 73ms reqId=req-60f79a
+2026-12-20T09:25:26.268Z INFO  [http] POST /api/orders 200 59ms reqId=req-48786c
+2026-12-20T09:25:27.588Z INFO  [http] GET /api/products 200 24ms reqId=req-5652fb
+2026-12-20T09:25:28.424Z INFO  [http] POST /api/orders 200 48ms reqId=req-107914
+2026-12-20T09:25:29.478Z INFO  [http] GET /api/cart 200 41ms reqId=req-33f391
+2026-12-20T09:25:30.640Z INFO  [http] POST /api/orders 200 70ms reqId=req-a6591e
+2026-12-20T09:25:32.079Z INFO  [http] GET /api/me 200 40ms reqId=req-62ef56
+2026-12-20T09:25:32.839Z INFO  [http] POST /api/orders 200 71ms reqId=req-00408e
+2026-12-20T09:25:33.975Z INFO  [http] GET /api/me 200 23ms reqId=req-486660
+2026-12-20T09:25:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:35.087Z INFO  [http] GET /api/products 200 45ms reqId=req-a77f03
+2026-12-20T09:25:35.840Z INFO  [http] GET /api/orders 200 56ms reqId=req-3c9d61
+2026-12-20T09:25:36.962Z INFO  [http] POST /api/orders 200 38ms reqId=req-aff507
+2026-12-20T09:25:38.473Z INFO  [http] GET /api/cart 200 53ms reqId=req-f9e6a1
+2026-12-20T09:25:39.674Z INFO  [http] GET /api/cart 200 56ms reqId=req-6b654e
+2026-12-20T09:25:40.873Z INFO  [http] POST /api/orders 200 45ms reqId=req-a2580f
+2026-12-20T09:25:41.801Z INFO  [http] GET /api/products 200 31ms reqId=req-abe815
+2026-12-20T09:25:43.285Z INFO  [http] GET /api/products 200 67ms reqId=req-72b6a2
+2026-12-20T09:25:44.501Z INFO  [http] GET /api/orders 200 49ms reqId=req-c44850
+2026-12-20T09:25:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:45.256Z INFO  [http] GET /api/products 200 21ms reqId=req-50848e
+2026-12-20T09:25:46.101Z INFO  [http] GET /api/orders 200 53ms reqId=req-1b1a51
+2026-12-20T09:25:47.105Z INFO  [http] GET /api/orders 200 55ms reqId=req-0dcc9a
+2026-12-20T09:25:48.371Z INFO  [http] GET /api/products 200 29ms reqId=req-958ef4
+2026-12-20T09:25:49.732Z INFO  [http] POST /api/orders 200 72ms reqId=req-f8390e
+2026-12-20T09:25:51.024Z INFO  [http] POST /api/orders 200 62ms reqId=req-bb183f
+2026-12-20T09:25:51.900Z INFO  [http] GET /api/products 200 78ms reqId=req-a1f157
+2026-12-20T09:25:52.676Z INFO  [http] GET /api/products 200 70ms reqId=req-aa3afc
+2026-12-20T09:25:53.874Z INFO  [http] GET /api/orders 200 34ms reqId=req-54027c
+2026-12-20T09:25:54.702Z INFO  [http] POST /api/orders 200 36ms reqId=req-5094d8
+2026-12-20T09:25:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:25:55.879Z INFO  [http] GET /api/orders 200 71ms reqId=req-763b3d
+2026-12-20T09:25:56.963Z INFO  [http] GET /api/cart 200 56ms reqId=req-3cb285
+2026-12-20T09:25:57.845Z INFO  [http] GET /api/cart 200 52ms reqId=req-00bd62
+2026-12-20T09:25:59.026Z INFO  [http] GET /api/orders 200 69ms reqId=req-636466
+2026-12-20T09:26:00.081Z INFO  [http] GET /api/me 200 64ms reqId=req-d7f3a6
+2026-12-20T09:26:01.060Z INFO  [http] GET /api/products 200 33ms reqId=req-99e18e
+2026-12-20T09:26:02.136Z INFO  [http] POST /api/orders 200 70ms reqId=req-dedebc
+2026-12-20T09:26:03.086Z INFO  [http] GET /api/me 200 49ms reqId=req-515d17
+2026-12-20T09:26:04.486Z INFO  [http] GET /api/products 200 51ms reqId=req-50cd00
+2026-12-20T09:26:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:05.966Z INFO  [http] GET /api/products 200 52ms reqId=req-1181bc
+2026-12-20T09:26:06.748Z INFO  [http] GET /api/products 200 23ms reqId=req-a5b281
+2026-12-20T09:26:07.790Z INFO  [http] GET /api/me 200 34ms reqId=req-0738a8
+2026-12-20T09:26:08.721Z INFO  [http] GET /api/me 200 64ms reqId=req-85ca8d
+2026-12-20T09:26:10.165Z INFO  [http] GET /api/me 200 50ms reqId=req-d18e11
+2026-12-20T09:26:11.135Z INFO  [http] GET /api/cart 200 58ms reqId=req-ebf83a
+2026-12-20T09:26:11.884Z INFO  [http] GET /api/products 200 42ms reqId=req-246320
+2026-12-20T09:26:13.059Z INFO  [http] GET /api/me 200 71ms reqId=req-54e35c
+2026-12-20T09:26:14.305Z INFO  [http] POST /api/orders 200 21ms reqId=req-c96d1b
+2026-12-20T09:26:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:15.324Z INFO  [http] POST /api/orders 200 37ms reqId=req-6ebbfa
+2026-12-20T09:26:16.311Z INFO  [http] GET /api/orders 200 41ms reqId=req-a47055
+2026-12-20T09:26:17.142Z INFO  [http] GET /api/products 200 43ms reqId=req-43d4f7
+2026-12-20T09:26:18.259Z INFO  [http] GET /api/orders 200 37ms reqId=req-4cc3c7
+2026-12-20T09:26:19.674Z INFO  [http] POST /api/orders 200 35ms reqId=req-87bcdf
+2026-12-20T09:26:20.604Z INFO  [http] GET /api/cart 200 64ms reqId=req-c19105
+2026-12-20T09:26:22.067Z INFO  [http] GET /api/orders 200 44ms reqId=req-afc8d1
+2026-12-20T09:26:22.864Z INFO  [http] GET /api/products 200 24ms reqId=req-855c34
+2026-12-20T09:26:23.859Z INFO  [http] GET /api/products 200 37ms reqId=req-bf995d
+2026-12-20T09:26:24.724Z INFO  [http] GET /api/me 200 84ms reqId=req-5e1b80
+2026-12-20T09:26:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:25.684Z INFO  [http] GET /api/me 200 31ms reqId=req-f6c4f0
+2026-12-20T09:26:27.163Z INFO  [http] POST /api/orders 200 49ms reqId=req-53caaa
+2026-12-20T09:26:28.100Z INFO  [http] GET /api/products 200 18ms reqId=req-bd65ab
+2026-12-20T09:26:29.135Z INFO  [http] GET /api/products 200 53ms reqId=req-9a01b6
+2026-12-20T09:26:30.445Z INFO  [http] GET /api/me 200 53ms reqId=req-be591b
+2026-12-20T09:26:31.911Z INFO  [http] GET /api/products 200 22ms reqId=req-b2783a
+2026-12-20T09:26:33.424Z INFO  [http] GET /api/products 200 55ms reqId=req-889547
+2026-12-20T09:26:34.841Z INFO  [http] GET /api/orders 200 33ms reqId=req-a6d195
+2026-12-20T09:26:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:36.129Z INFO  [http] GET /api/cart 200 33ms reqId=req-758504
+2026-12-20T09:26:37.624Z INFO  [http] GET /api/me 200 71ms reqId=req-85b3a7
+2026-12-20T09:26:38.931Z INFO  [http] GET /api/me 200 22ms reqId=req-34b805
+2026-12-20T09:26:40.090Z INFO  [http] POST /api/orders 200 38ms reqId=req-28ef55
+2026-12-20T09:26:40.980Z INFO  [http] GET /api/orders 200 58ms reqId=req-bee8dd
+2026-12-20T09:26:41.780Z INFO  [http] GET /api/me 200 66ms reqId=req-80b488
+2026-12-20T09:26:43.218Z INFO  [http] GET /api/cart 200 35ms reqId=req-6564dc
+2026-12-20T09:26:44.253Z INFO  [http] POST /api/orders 200 83ms reqId=req-984989
+2026-12-20T09:26:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:45.636Z INFO  [http] GET /api/orders 200 41ms reqId=req-07e3e2
+2026-12-20T09:26:46.391Z INFO  [http] GET /api/orders 200 46ms reqId=req-e6e942
+2026-12-20T09:26:47.750Z INFO  [http] GET /api/cart 200 59ms reqId=req-316db2
+2026-12-20T09:26:48.811Z INFO  [http] GET /api/products 200 26ms reqId=req-039891
+2026-12-20T09:26:49.751Z INFO  [http] GET /api/orders 200 38ms reqId=req-a400ff
+2026-12-20T09:26:50.670Z INFO  [http] GET /api/me 200 41ms reqId=req-cf2dd7
+2026-12-20T09:26:51.531Z INFO  [http] GET /api/orders 200 71ms reqId=req-0ee175
+2026-12-20T09:26:52.292Z INFO  [http] GET /api/me 200 45ms reqId=req-da14d6
+2026-12-20T09:26:53.698Z INFO  [http] POST /api/orders 200 50ms reqId=req-1aba8f
+2026-12-20T09:26:54.379Z INFO  [http] GET /api/orders 200 18ms reqId=req-581330
+2026-12-20T09:26:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:26:55.943Z INFO  [http] GET /api/cart 200 84ms reqId=req-838f15
+2026-12-20T09:26:56.712Z INFO  [http] POST /api/orders 200 57ms reqId=req-d28138
+2026-12-20T09:26:57.922Z INFO  [http] POST /api/orders 200 38ms reqId=req-3ce023
+2026-12-20T09:26:58.993Z INFO  [http] GET /api/me 200 64ms reqId=req-4697b7
+2026-12-20T09:27:00.426Z INFO  [http] GET /api/orders 200 62ms reqId=req-4cf950
+2026-12-20T09:27:01.908Z INFO  [http] GET /api/cart 200 62ms reqId=req-e53998
+2026-12-20T09:27:02.808Z INFO  [http] POST /api/orders 200 29ms reqId=req-78a32d
+2026-12-20T09:27:03.687Z INFO  [http] GET /api/cart 200 33ms reqId=req-276fe6
+2026-12-20T09:27:04.408Z INFO  [http] GET /api/orders 200 46ms reqId=req-623e2a
+2026-12-20T09:27:05.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:05.804Z INFO  [http] GET /api/products 200 26ms reqId=req-5300c4
+2026-12-20T09:27:07.103Z INFO  [http] GET /api/cart 200 68ms reqId=req-5d6bc4
+2026-12-20T09:27:08.474Z INFO  [http] GET /api/orders 200 37ms reqId=req-18654f
+2026-12-20T09:27:09.821Z INFO  [http] POST /api/orders 200 40ms reqId=req-fb85f8
+2026-12-20T09:27:10.958Z INFO  [http] POST /api/orders 200 45ms reqId=req-b28f55
+2026-12-20T09:27:12.142Z INFO  [http] POST /api/orders 200 80ms reqId=req-883ba2
+2026-12-20T09:27:12.861Z INFO  [http] POST /api/orders 200 43ms reqId=req-6107f4
+2026-12-20T09:27:14.167Z INFO  [http] GET /api/me 200 54ms reqId=req-ce35da
+2026-12-20T09:27:15.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:15.536Z INFO  [http] GET /api/products 200 68ms reqId=req-25dd25
+2026-12-20T09:27:16.838Z INFO  [http] POST /api/orders 200 74ms reqId=req-663dd1
+2026-12-20T09:27:18.024Z INFO  [http] GET /api/orders 200 41ms reqId=req-4b2f97
+2026-12-20T09:27:19.125Z INFO  [http] GET /api/me 200 60ms reqId=req-7c8edf
+2026-12-20T09:27:19.881Z INFO  [http] GET /api/orders 200 54ms reqId=req-a53e02
+2026-12-20T09:27:20.882Z INFO  [http] GET /api/me 200 72ms reqId=req-574fe3
+2026-12-20T09:27:22.003Z INFO  [http] GET /api/cart 200 28ms reqId=req-72901e
+2026-12-20T09:27:23.195Z INFO  [http] GET /api/me 200 82ms reqId=req-4e6088
+2026-12-20T09:27:24.402Z INFO  [http] GET /api/me 200 37ms reqId=req-7551b7
+2026-12-20T09:27:25.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:25.355Z INFO  [http] GET /api/me 200 43ms reqId=req-b60451
+2026-12-20T09:27:26.718Z INFO  [http] GET /api/me 200 56ms reqId=req-66f159
+2026-12-20T09:27:28.163Z INFO  [http] GET /api/orders 200 57ms reqId=req-8a4d9a
+2026-12-20T09:27:29.493Z INFO  [http] GET /api/cart 200 70ms reqId=req-2f4296
+2026-12-20T09:27:30.357Z INFO  [http] GET /api/cart 200 58ms reqId=req-fdf893
+2026-12-20T09:27:31.242Z INFO  [http] GET /api/products 200 57ms reqId=req-028f8a
+2026-12-20T09:27:32.655Z INFO  [http] GET /api/orders 200 81ms reqId=req-218141
+2026-12-20T09:27:33.884Z INFO  [http] POST /api/orders 200 33ms reqId=req-fc9cfc
+2026-12-20T09:27:34.768Z INFO  [http] GET /api/cart 200 50ms reqId=req-a0eff7
+2026-12-20T09:27:35.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:36.224Z INFO  [http] GET /api/me 200 22ms reqId=req-6491ef
+2026-12-20T09:27:37.171Z INFO  [http] GET /api/cart 200 70ms reqId=req-778b0a
+2026-12-20T09:27:38.605Z INFO  [http] GET /api/products 200 30ms reqId=req-3470c4
+2026-12-20T09:27:39.746Z INFO  [http] GET /api/orders 200 74ms reqId=req-3e16b8
+2026-12-20T09:27:41.054Z INFO  [http] POST /api/orders 200 35ms reqId=req-58d0a6
+2026-12-20T09:27:42.533Z INFO  [http] GET /api/orders 200 77ms reqId=req-921f71
+2026-12-20T09:27:43.835Z INFO  [http] GET /api/me 200 62ms reqId=req-025881
+2026-12-20T09:27:45.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:45.264Z INFO  [http] GET /api/products 200 35ms reqId=req-4d6c57
+2026-12-20T09:27:46.724Z INFO  [http] POST /api/orders 200 25ms reqId=req-37513f
+2026-12-20T09:27:47.930Z INFO  [http] GET /api/products 200 31ms reqId=req-db0f25
+2026-12-20T09:27:49.087Z INFO  [http] GET /api/orders 200 54ms reqId=req-fcf5be
+2026-12-20T09:27:49.812Z INFO  [http] POST /api/orders 200 21ms reqId=req-1c00e7
+2026-12-20T09:27:51.044Z INFO  [http] POST /api/orders 200 67ms reqId=req-046b89
+2026-12-20T09:27:51.925Z INFO  [http] GET /api/me 200 67ms reqId=req-038f4d
+2026-12-20T09:27:53.368Z INFO  [http] GET /api/cart 200 64ms reqId=req-12adee
+2026-12-20T09:27:54.578Z INFO  [http] GET /api/cart 200 75ms reqId=req-846b6b
+2026-12-20T09:27:55.000Z INFO  [health] GET /health 200 2ms
+2026-12-20T09:27:55.442Z INFO  [http] POST /api/orders 200 31ms reqId=req-ad2830
+2026-12-20T09:27:56.748Z INFO  [http] GET /api/orders 200 59ms reqId=req-26eed2
+2026-12-20T09:27:57.855Z INFO  [http] GET /api/products 200 54ms reqId=req-034e2c
+2026-12-20T09:27:58.870Z INFO  [http] GET /api/cart 200 46ms reqId=req-914a97

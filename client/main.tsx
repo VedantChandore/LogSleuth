@@ -1,3 +1,5 @@
+import { Guide, Tour, Answer } from "./Guide.tsx";
+import { Compass, BookOpen } from "lucide-react";
 import { Account, Library, Operations } from "./Operations.tsx";
 import { merge, inspect } from "../shared/intelligence.ts";
 import { Insights } from "./Insights.tsx";
@@ -65,6 +67,33 @@ const samples = [
   ["pool", "Connection pool exhaustion", "MongoDB", Database],
 ] as const;
 function App() {
+  const [step, start] = useState(-1);
+  const opening = useRef(false);
+  async function advance(i: number) {
+    if (i !== 3 || step !== 2) {
+      start(i);
+      return;
+    }
+    if (opening.current) return;
+    opening.current = true;
+    try {
+      const sample = await fetch("/checkout.txt");
+      if (!sample.ok) throw Error("Sample unavailable.");
+      const { id } = await api(base, "POST", {
+        title: "Checkout outage",
+        mode: "demo",
+        log: await sample.text(),
+      });
+      location.hash = "case/" + id;
+      start(3);
+    } catch (e) {
+      start(-1);
+      setError((e as Error).message);
+    } finally {
+      opening.current = false;
+    }
+  }
+
   const [page, setPage] = useState(location.hash),
     [error, setError] = useState(""),
     [live, setLive] = useState<{ live: boolean; groq: boolean; name?: string }>(
@@ -72,10 +101,17 @@ function App() {
     );
   useEffect(() => {
     const navigate = () => {
+      if (!location.hash.startsWith("#case/")) start(-1);
+
       setPage(location.hash);
       setError("");
       window.scrollTo(0, 0);
+      if (["#guide", "#practice"].includes(location.hash))
+        requestAnimationFrame(() =>
+          document.getElementById(location.hash.slice(1))?.scrollIntoView(),
+        );
     };
+    if (["#guide", "#practice"].includes(location.hash)) navigate();
     addEventListener("hashchange", navigate);
     api("/api/config")
       .then((d) => setLive(d))
@@ -112,17 +148,19 @@ function App() {
         ) : page.startsWith("#case/") ? (
           <Case key={page} id={page.slice(6)} fail={setError} />
         ) : (
-          <Home live={live} fail={setError} />
+          <Home tour={() => start(0)} live={live} fail={setError} />
         )}
       </main>
+      {step >= 0 && <Tour step={step} next={advance} close={() => start(-1)} />}
     </>
   );
 }
 type Fail = { fail: (s: string) => void };
 function Home({
+  tour,
   live,
   fail,
-}: Fail & { live: { live: boolean; groq: boolean } }) {
+}: Fail & { tour: () => void; live: { live: boolean; groq: boolean } }) {
   const [log, setLog] = useState(""),
     [title, setTitle] = useState("Pasted log"),
     [mode, setMode] = useState("demo"),
@@ -184,13 +222,34 @@ function Home({
   }
   return (
     <div className="home">
-      <div className="eyebrow">
-        <i /> INVESTIGATION WORKSPACE
+      <div className="welcome">
+        <div className="eyebrow">
+          <i /> INVESTIGATION WORKSPACE
+        </div>
+        <button onClick={tour}>
+          <Compass />
+          Take the tour
+        </button>
       </div>
       <h1>What went wrong?</h1>
       <p className="sub">
-        Trace a failure back to its source with line-by-line evidence.
+        LogSleuth traces application failures across your logs and links each
+        finding to the lines behind it.
       </p>
+      <div className="shortcuts">
+        <button
+          onClick={() => document.getElementById("practice")?.scrollIntoView()}
+        >
+          <Server />
+          Try sample logs
+        </button>
+        <button
+          onClick={() => document.getElementById("guide")?.scrollIntoView()}
+        >
+          <BookOpen />
+          How it works
+        </button>
+      </div>
       <section
         className="editor"
         onDragOver={(e) => e.preventDefault()}
@@ -280,7 +339,7 @@ function Home({
       >
         Replay a multi-service checkout outage →
       </button>
-      <h3>Try a sample investigation</h3>
+      <h3>Quick examples</h3>
       <div className="samples">
         {samples.map(([key, name, category, Icon]) => (
           <button
@@ -305,6 +364,7 @@ function Home({
           </button>
         ))}
       </div>
+      <Guide run={submit} disabled={busy} />
     </div>
   );
 }
@@ -517,6 +577,7 @@ function Case({ id, fail }: Fail & { id: string }) {
         )}
       </div>
       <Operations id={id} lines={d.lines} jump={jump} />
+      <Answer title={d.title} lines={d.lines} jump={jump} />
       <Insights doc={d} jump={jump} />
       <div className="grid">
         <section className="viewer">
