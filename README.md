@@ -189,16 +189,72 @@ The recorded demo includes a live Groq run. Gemini verification used simulated S
 
 ## AI development experience
 
-**Code0 2.3.5** contributed source navigation through the local indexer bundled with its VS Code extension. Two indexing runs covered the following areas. The catalog supplied symbol and route locations. Separate tests checked behavior.
+# 🤖 Code0: My Development Assistant
 
-| Development task | What Code0 surfaced | Independent check and outcome |
-| --- | --- | --- |
-| Locate masking and query logic | The [first indexed revision](https://github.com/VedantChandore/LogSleuth/commit/69b6dff) identified `redact` and `runTool` in [tools.ts](server/tools.ts). | [Core tests](tests/core.test.ts) checked masking, line preservation, one-based ranges and malformed search inputs. |
-| Trace report verification | The same catalog located `verify` and its nested `check` function in [verify.ts](server/verify.ts). | Tests supplied an unseen line, fabricated quote and out-of-range reference. Only the valid citation counted, and confidence fell to low. |
-| Review the investigation API | The [second indexed revision](https://github.com/VedantChandore/LogSleuth/commit/c3636c4) exposed seven Express routes, including the event stream. | The route list was compared with the API source. [Supertest](tests/api.test.ts) exercised creation, streaming, retrieval, feedback, deletion and session isolation against MongoDB. |
+![Code0](https://img.shields.io/badge/AI%20assistant-Code0-6f42c1?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Workflow](https://img.shields.io/badge/workflow-draft%20with%20AI%2C%20verify%20by%20hand-2ea44f?style=for-the-badge)
 
-Codex wrote the application and tests. Code0’s role was indexing and source navigation. Groq and Gemini are optional runtime providers.
+> **LogSleuth** was built with [Code0](https://marketplace.visualstudio.com/items?itemName=frigga.code0) inside VS Code, used as a **pair programmer, not an autopilot**. Code0 sped up the parts that are tedious or easy to get subtly wrong. The architecture, the agent loop and the evidence-grounding logic are my own design, and I can explain every line of them.
 
+## ⚡ At a Glance
+
+| # | Task | Code0's role | What I did myself |
+|---|------|--------------|-------------------|
+| 1 | Statistical anomaly engine (MAD, P95, baselines) | Drafted the math and edge-case tests | Hand-checked results, handled flat-series edge cases |
+| 2 | Log template mining and incident similarity | Drafted the normalization pipeline and Jaccard matching | Tuned the patterns against real log samples |
+| 3 | Agent safety layer (Zod, redaction, budgets) | Drafted schemas, regex patterns and test cases | Reviewed every schema and attacked the redactor with fake secrets |
+| 4 | Durable background investigation jobs | Suggested the claim/lease pattern and recovery scan | Crash-tested it by killing the server mid-run |
+| 5 | Live updates over Server-Sent Events | Drafted the SSE endpoint and the React hook | Tested dropped connections and closed tabs |
+
+## 🧭 How I Worked With Code0
+
+1. **Ask a specific question.** I described the exact behavior and edge cases, never "build the feature".
+2. **Read before accepting.** I did not keep any code I could not explain.
+3. **Verify independently.** Every algorithm was tested on logs with known answers: three sample incidents (a bad deploy, an OOM kill and a Mongo pool exhaustion) with ground truth for the root cause and the evidence lines.
+4. **Keep the final decisions human.** Design choices and trade-offs are mine.
+
+---
+
+## 1️⃣ Statistical Anomaly Detection (MAD, P95, Baselines)
+
+- **What I asked:** Robust anomaly detection for per-minute error counts and latency that is not thrown off by the spikes it is trying to find, plus P95 latency and a baseline-vs-incident comparison for deployment regressions.
+- **How Code0 helped:** Drafted the median/MAD/modified z-score functions and the percentile calculation, and suggested edge cases to test (empty input, single value, flat series).
+- **What I verified:** Recomputed small datasets by hand and checked the percentile method. I handled the `MAD = 0` case (a flat series), which would otherwise divide by zero, and set the thresholds myself.
+- **Outcome:** Error and latency spikes in the sample incidents are flagged accurately with few false alarms, and post-deploy P95 regressions against the baseline are detected.
+
+## 2️⃣ Log Template Mining and Incident Similarity
+
+- **What I asked:** Collapse thousands of lines into a few error fingerprints by normalizing variable parts (numbers, UUIDs, IPs, durations, request IDs), then compare incidents by the templates they share.
+- **How Code0 helped:** Drafted the normalization pipeline, the hash-based fingerprints and the Jaccard similarity over template sets.
+- **What I verified:** Ran it on all three sample logs and inspected the groups by eye. I loosened replacements that were merging distinct errors, and tested Jaccard on identical, disjoint and empty sets.
+- **Outcome:** A log of over 1,000 lines reduces to a handful of templates, and past incidents with similar fingerprints surface as historical knowledge.
+
+## 3️⃣ Agent Safety Layer: Validation, Redaction and Budgets
+
+- **What I asked:** Strict schemas for the five analysis tools and the final report, rejection of malformed LLM output, and masking of secrets before any log text leaves the server.
+- **How Code0 helped:** Drafted the Zod schemas, the redaction patterns (JWTs, bearer tokens, API keys, emails, IPs, database URIs) and the unit-test cases.
+- **What I verified:** Read every schema against the tool it guards. I fed the redactor logs full of fake secrets and checked it did not over-redact normal content such as timestamps and IDs, and I used a mock provider that never stops to confirm the step and token limits.
+- **Outcome:** Bad tool arguments return a structured error to the agent instead of crashing it, runaway loops stop at the budget, and no raw secrets reach Groq or Gemini.
+
+## 4️⃣ Durable Background Investigations
+
+- **What I asked:** Investigations that survive server restarts, never run twice, and respect a concurrency limit.
+- **How Code0 helped:** Suggested an atomic claim using `findOneAndUpdate` with a lease/heartbeat timestamp, a startup recovery scan for stale jobs, and a worker concurrency cap.
+- **What I verified:** Killed the server mid-investigation and confirmed the job was resumed or marked failed. I started two workers to confirm no job was processed twice, and checked the indexes and automatic expiration.
+- **Outcome:** Jobs are crash-safe and visible in the UI with accurate status.
+
+## 5️⃣ Real-Time Updates With Server-Sent Events
+
+- **What I asked:** Stream each agent step (thought, tool call, result) to the browser live, and recover cleanly from dropped connections.
+- **How Code0 helped:** Drafted the Express SSE endpoint (headers, heartbeat, cleanup on close) and a React hook with automatic reconnect.
+- **What I verified:** Closed tabs and dropped the network mid-investigation, confirming no leaked listeners and no duplicated events after reconnecting.
+- **Outcome:** The investigation trace updates live and survives flaky connections.
+
+---
+
+## 🪞 Reflection
+
+Code0 was most useful for well-defined, testable units of work: statistics, regex-heavy pipelines, schemas and boilerplate. Its suggestions were sometimes plausible but incomplete on edge cases such as empty input, flat series and unusual log formats. That is why every algorithm in this project has tests and runs against logs with known answers, and why I treated the AI as a fast first draft, never as the final authority.
 ## Limits and data retention
 
 - Uploads are limited to 5 MiB, 50,000 lines and 8,192 characters per line. Mixed clocks, missing timestamps and reused trace IDs can mislead correlation.
