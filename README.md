@@ -1,125 +1,207 @@
-# LogSleuth
+<p align="center">
+  <img src="docs/banner.svg" alt="LogSleuth — Trace a failure back to the log line" width="100%">
+</p>
 
-Investigate an application log, inspect the tool calls behind a diagnosis, and jump from a claim to the exact line that supports it. Built with MongoDB, Express, React, Node.js and TypeScript.
+<p align="center">
+  <a href="https://github.com/VedantChandore/LogSleuth/actions/workflows/checks.yml"><img alt="Build and tests" src="https://github.com/VedantChandore/LogSleuth/actions/workflows/checks.yml/badge.svg"></a>
+  <img alt="Node.js 24 or newer" src="https://img.shields.io/badge/Node.js-24%2B-166c55">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&amp;logoColor=white">
+  <img alt="No AI key required" src="https://img.shields.io/badge/Local_mode-No_API_key-087763">
+</p>
 
-**[Full narrated demonstration · 5:11](https://github.com/VedantChandore/LogSleuth/raw/refs/heads/main/docs/LogSleuth-demo.mp4)** · [Chapter index and transcript](docs/VIDEO.md)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/VedantChandore/LogSleuth/main/docs/LogSleuth-demo.mp4"><b>Watch the narrated demo · 5:11</b></a> &nbsp; · &nbsp;
+  <a href="docs/VIDEO.md">Chapters and transcript</a> &nbsp; · &nbsp;
+  <a href="public/walkthrough.webm">16-second preview</a>
+</p>
 
-Follow a checkout failure from the first database error through request tracing, incident replay and resolution. The second half compares releases, checks a practice case and revisits the same outage with Groq. The MP4 includes English narration, on-screen captions and chapter markers.
+**LogSleuth** helps developers investigate failures across application and server logs. Upload a set of logs, follow a request across services, and check the evidence behind each finding. Save a confirmed fix and retrieve it when the same error patterns recur.
 
-![LogSleuth report with the upstream connection failure highlighted](docs/report.png)
+The checkout example above follows request `r42`. The database reports an exhausted connection pool four seconds before the gateway returns a 502. LogSleuth lets you inspect that sequence, compare it with earlier traffic, and decide what to check next.
 
-[Watch the checkout investigation](public/walkthrough.webm) · [Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
+[Quick start](#quick-start) · [Features](#features) · [Architecture](#architecture) · [Tests](#tests) · [AI development experience](#ai-development-experience)
 
-### First visit
+![The investigation report beside the original log, with the cited connection refusal highlighted](docs/report.png)
 
-Select **Take the tour** to explore the upload area, provider choices, sample library, diagnosis, replay and saved resolutions. The tour opens a short synthetic checkout incident in local mode. Use **Back**, **Skip tour** or Escape to navigate or leave.
+## Quick start
 
-**Try sample logs** opens three longer practice cases. Run them directly or download the synthetic files. After investigating, expand **Practice answer key** for the expected cause, suggested fix and clickable evidence. Unrelated events are marked separately. The answer keys are independent of the diagnostic engine.
-
-| Practice case | Lines | What to investigate |
-| --- | ---: | --- |
-| Deployment failure | 1,082 | Why a release led to gateway errors |
-| Worker restarts | 1,874 | Why the report worker repeatedly exits |
-| Database timeouts | 1,437 | Why requests start queuing after 09:15 |
-
-Run `node tests/guide.mjs` with the app running and Chrome installed to check both desktop and mobile tours, downloads and evidence navigation.
-
-### Investigate without an AI key
-
-Choose **Replay a multi-service checkout outage** in **Local · no AI** mode. Expand **Incident replay**, follow request r42 across the gateway, database and payments service, then compare the database spike with the previous five active minutes. Open **Incident resolution**, enter the verified cause and fix, and save as Resolved. Run the sample again to retrieve the previous fix. Reopen an incident by changing its state to Investigating.
-
-Upload up to ten logs together to merge events in time order. Each merged line retains its file and original line number. Compare a saved baseline to see HTTP failure rates and P95 latency. **Export report** includes the operational evidence and the saved human review.
-
-Sign in before importing to retain the resolution library across browser sessions. Guest history stays separate. Raw investigation records expire after 24 hours. Saved account reviews and signatures remain until removed from **History → Incident library**.
-
-### A 30-second walkthrough
-
-1. Start the app and choose **Nginx 502 spike** in local mode. No AI key is needed.
-2. Click **L6**. The proxy tried port 8080. Compare that with line 4, where the new service announces port 8081. This suggests a configuration mismatch. Check the active proxy configuration before changing it.
-3. Open **Tool trace** to inspect the arguments and returned rows. Switch back to **Report** to download Markdown.
-4. Try the container or MongoDB sample. Then paste a single `INFO ready` line to see how the app handles insufficient evidence.
-
-![Paste, upload or select a sample](docs/workspace.png)
-
-## Docker Compose
-
-Run `docker compose up --build -d` from the repository root and open [localhost:4180](http://127.0.0.1:4180). This starts MongoDB with a persistent volume and serves the app on loopback. No key is required. Use `docker compose down` to stop both services while retaining the volume.
-
-## Run locally
-
-Use Node 24 or newer, npm, and a running MongoDB server. The app binds to the loopback interface by default. From a fresh checkout:
+Clone the repository, then choose **Docker Compose** or **Node.js**. Both options support local analysis without credentials.
 
 ```sh
 git clone https://github.com/VedantChandore/LogSleuth.git
 cd LogSleuth
+```
+
+### Docker Compose
+
+Install Docker with the Compose plugin and start the Docker engine. The following command builds the app and starts MongoDB 7 with a persistent volume.
+
+```sh
+docker compose up --build -d
+```
+
+Open **[LogSleuth on port 4180](http://127.0.0.1:4180)**. Run `docker compose down` to stop the services and retain the database.
+
+### Node.js and MongoDB
+
+Install Node.js 24 or newer and npm. Start MongoDB locally or use a MongoDB connection string.
+
+```sh
 npm ci
 cp .env.example .env
+```
+
+The default database is `mongodb://127.0.0.1:27017/logsleuth`. For a different server, set `MONGODB_URI` in `.env` before starting.
+
+```sh
 npm run build
 npm start
 ```
 
-Open [localhost:4173](http://127.0.0.1:4173). If MongoDB is not running locally on port 27017, set `MONGODB_URI` in `.env` before starting. For a disposable database with Docker, run `docker run --rm -d --name logsleuth-db -p 127.0.0.1:27017:27017 mongo:7`. Run `npm run dev` to rebuild and start after changes.
+Open **[LogSleuth on port 4173](http://127.0.0.1:4173)**. Run `npm run dev` to rebuild and restart after edits.
 
-**Local** uses deterministic rules for upstream refusals, container OOM events and pool exhaustion. The rules inspect tool results and can miss variants. **Gemini** lets a model choose follow-up queries based on results. Set both `GEMINI_API_KEY` and `GEMINI_MODEL` to a server-side key and an available Gemini model supporting function calling. Restart and select Gemini in the dropdown. Provider quotas and charges may apply. No key belongs in the React build.
+> [!TIP]
+> For a first visit, select **Take the tour**. It opens a synthetic checkout incident in local mode and walks through the evidence, replay controls and resolution form.
 
-## From log to report
+## Try an investigation
 
-| Module | Responsibility |
+1. Select **Local · no AI** and run **Nginx 502 spike**.
+2. Click **L6** in the report. The proxy attempted to reach port `8080`. Line 4 says the payment service started on `8081`. Check the proxy configuration against the deployed service.
+3. Open **Tool trace** to inspect the searches and returned excerpts. Under **Compare incidents & trace requests**, search for `pay-a9` to isolate the affected traffic.
+4. Once you verify a fix, record it under **Incident resolution** and save as **Resolved**. Run the example again to see the earlier fix and its signature overlap.
+
+<details>
+<summary><b>Practice lab · 4,393 synthetic log lines across three cases</b></summary>
+
+Select **Try sample logs** to run a case or download its file. Open the **Practice answer key** after investigating to compare the diagnosis with the expected cause, supporting lines and unrelated warnings. The analyzer does not read the answer key.
+
+| Sample | Lines | Question |
+| --- | ---: | --- |
+| [Deployment failure](public/practice/01-deploy-502-missing-env.txt) | 1,082 | Why did the proxy return 502s after a release? |
+| [Worker restarts](public/practice/02-oom-kill-unbounded-cache.txt) | 1,874 | Why does a report worker restart every half hour? |
+| [Database timeouts](public/practice/03-mongo-pool-exhaustion.txt) | 1,437 | Why did requests start queuing after 09:15? |
+
+![Workspace with upload controls and example investigations](docs/workspace.png)
+
+</details>
+
+## Features
+
+| Task | How LogSleuth helps |
 | --- | --- |
-| [Client](client/main.tsx) | Reads UTF-8 files locally, sends text, streams progress and displays searchable evidence, feedback and session history |
-| [API](server/app.ts) | Validates input, masks sensitive fields, stores investigations and streams persisted steps over SSE |
-| [Orchestrator](server/agent.ts) | Calls a provider with log length and previous tool results, validates actions and caps tool use |
-| [Log tools](server/tools.ts) | Runs case-insensitive RE2 searches, line retrieval, time buckets and error grouping |
-| [Verifier](server/verify.ts) | Validates the final report with Zod, checks evidence and sorts events in log order |
+| **Combine logs** | Paste text or upload up to ten files. Merge time-stamped events while retaining source file and line references. |
+| **Trace a failure** | Follow request, trace or correlation IDs across services. Replay events at 1×, 2× or 5× and jump to the source. |
+| **Find unusual activity** | Group recurring log templates, inspect error histograms and flag spikes against a rolling median and median absolute deviation. |
+| **Compare releases** | Compare HTTP 5xx rates, P95 latency and error patterns. Use the [deployment-check API](docs/API.md#ci-example) to evaluate a release in CI. |
+| **Check the diagnosis** | Inspect tool arguments and results. The verifier flags quotes missing from retrieved excerpts and lowers confidence. |
+| **Resolve incidents** | Set severity and assignee, add notes, record a confirmed cause and fix, or reopen an incident. The library reports mean resolution time. |
+| **Reuse previous fixes** | Rank prior resolutions by overlap between normalized error signatures. Review the evidence before applying a suggested fix. |
+| **Share findings** | Rate reports and export Markdown with cited events, service trails and the saved human review. |
 
-Each investigation stores the masked lines, title, mode, status, tool calls, results, report, rating, session identifier and creation time. A browser cookie scopes access. The history page lists the latest 50 records. MongoDB's TTL index schedules removal after 24 hours. Deletion can lag, and a browser session may expire sooner.
+### Analysis modes
 
-### Evidence and limits
+| Mode | Configuration | Behavior |
+| --- | --- | --- |
+| **Local** | None | Runs deterministic tools and rules. Correlation, replay, comparison and incident memory work without external AI. |
+| **Groq** | `GROQ_API_KEY`, optional `GROQ_MODEL` | Starts with local searches. The model can request follow-up context before returning a structured report. |
+| **Gemini** | `GEMINI_API_KEY` and `GEMINI_MODEL` | Uses a function-calling model to select tools within a step and token budget. |
 
-- The agent receives bounded tool results. A short file may fit entirely inside a returned window. A search yields up to eight rows, a line range up to twelve and each excerpt up to 320 characters. Group and histogram outputs retain up to 20 entries.
-- The Gemini adapter starts with a histogram and allows up to eight tool executions plus a final report call. It estimates request size before generation against a 24,000-token budget and debits reported usage. Malformed actions and exhausted budgets stop the run. The trace exposes calls and results.
-- A cause and each timeline event must cite at least one excerpt. The verifier checks that the line was retrieved and the quote occurs on the masked line. Invalid references are flagged and lower confidence. Suggested checks are recommendations. **A matched quote cannot prove a diagnosis.** Confidence is qualitative.
-- The API accepts up to 5 MiB, 50,000 lines and 8,192 characters per line. Run creation is limited to 12 requests per minute per IP. Histogram parsing assumes clock timestamps. Mixed time zones, interleaved requests and multiline stack traces can mislead the analysis.
-- Masking handles common tokens, credentials, emails and IP formats on a best-effort basis. Remove confidential data yourself. The server receives the original input. Gemini receives masked results in live mode. Log text is untrusted, and prompt injection or incorrect model interpretations remain possible. The tools cannot execute commands.
-- MongoDB leases recover interrupted jobs. This is a local-first application. Set up HTTPS, access controls for registration and AI costs, and resource quotas before exposing it to untrusted users.
+Configure providers in the server’s [environment file](.env.example). Restart the Node process or run `docker compose up -d` after changing settings. Select a provider in the workspace. Provider charges and quotas may apply.
+
+> [!IMPORTANT]
+> The server receives uploaded content. Masking covers common credentials, email addresses and IP formats, but can miss sensitive data. Remove confidential details before uploading. Live modes send masked excerpts and metadata to the selected provider. A matched quote confirms the text exists. It cannot prove causation.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[React workspace] --> B[Express API]
+  B --> C[(MongoDB)]
+  C --> D[Worker lease]
+  D --> E[Local log tools]
+  E <--> F[Rules or AI provider]
+  F --> G[Evidence verifier]
+  G --> C
+  C --> H[Server-sent events]
+  H --> A
+```
+
+| Layer | Technologies | Implementation |
+| --- | --- | --- |
+| Workspace | React 19, TypeScript, Vite, Lucide | [Investigation UI](client/main.tsx) · [Replay and resolution](client/Operations.tsx) |
+| Analysis | TypeScript, RE2JS, Zod | [Statistics and correlation](shared/intelligence.ts) · [Tools](server/tools.ts) · [Verifier](server/verify.ts) |
+| API and identity | Node.js 24, Express 5, scrypt, HTTP-only cookies | [Routes](server/app.ts) · [Accounts](server/accounts.ts) |
+| Storage and recovery | MongoDB, Mongoose, TTL and unique indexes | [Leased workers](server/jobs.ts) · [Resolution memory](server/memory.ts) |
+| Optional AI | Groq HTTP API, Google Gen AI SDK | [Groq adapter](server/groq.ts) · [Agent loop](server/agent.ts) |
+| Delivery | Node test runner, Supertest, Playwright, Docker Compose, GitHub Actions | [Tests](tests) · [CI workflow](.github/workflows/checks.yml) |
+
+Workers claim jobs with an atomic MongoDB update and renew their lease while investigating. After a crash, another worker can reclaim an expired lease. The UI receives saved steps through Server-Sent Events.
+
+[Architecture and algorithms](docs/ARCHITECTURE.md) · [API reference](docs/API.md) · [Docker configuration](compose.yaml)
 
 ## HTTP API
 
-Keep the session cookie across requests. All paths below are relative to `/api`.
+<details>
+<summary><b>Investigation endpoints and request format</b></summary>
 
-| Method | Path | Behavior |
+Keep the session cookie between requests. All paths below use the `/api` prefix.
+
+| Method | Path | Purpose |
 | --- | --- | --- |
-| GET | /config | Returns whether live mode is configured |
-| POST | /investigations | Accepts `{"title":"example","mode":"demo","log":"ERROR pool exhausted"}`, returns 202 with an ID |
-| GET | /investigations | Lists session history |
-| GET | /investigations/:id | Returns masked lines, steps, status and report |
-| GET | /investigations/:id/events | Replays steps, then streams new steps and final status |
-| PATCH | /investigations/:id | Accepts `{"feedback":1}` or `{"feedback":-1}` |
-| DELETE | /investigations/:id | Removes the stored record |
+| GET | `/config` | Check provider availability and account identity |
+| POST | `/investigations` | Submit `{"title":"example","mode":"demo","log":"ERROR pool exhausted"}` and receive a job ID |
+| GET | `/investigations` | List recent investigations |
+| GET | `/investigations/:id` | Read masked logs, steps, status and findings |
+| GET | `/investigations/:id/events` | Replay and stream tool results |
+| PATCH | `/investigations/:id` | Save feedback of `1` or `-1` |
+| DELETE | `/investigations/:id` | Delete an investigation |
 
-See [additional API endpoints](docs/API.md) for sign-in, saved resolutions, statistical baselines and deployment checks. The API mode `demo` is the no-AI option in the UI.
+The API calls local mode `demo`. A 202 response acknowledges job creation. Inspect the stream or the stored status for completion.
 
-## Verification
+</details>
 
-- `npm test` runs Node tests and Supertest against MongoDB. Set `TEST_MONGODB_URI` in your shell to override the default local test database. The integration test creates and deletes its own record.
-- `node --test tests/core.test.ts` runs the isolated tool, redaction, citation, sample, loop and provider tests without MongoDB. The Gemini SDK test substitutes HTTP responses. No live API key was available for end-to-end provider verification.
-- `npm run test:browser` uses Playwright with installed Chrome against a running app on port 4173. It exercises sample, upload and paste flows, evidence navigation, export, feedback, history and narrow-screen layouts. It refreshes both screenshots in this README.
+## Tests
 
-- `node tests/walkthrough.mjs` exercises the local multi-service sample, replay, resolution matching and multi-file upload in Chrome. Set `APP_URL` for a different server.
-- CI runs the production build and Node test suite against MongoDB 7. Browser checks run separately.
+Run `npm ci` first. The full suite requires MongoDB. Set `TEST_MONGODB_URI` in your shell to override the default local test database.
 
-## Development tools and attribution
+```sh
+npm run build
+npm test
+```
 
-Codex wrote the application and tests. Code0 2.3.5 was used only through the VS Code extension's bundled local indexer. Its first catalog identified the redaction, log-query and verification functions. A later catalog listed seven Express routes, which were compared with the API source. The catalogs described the source structure. Runtime behavior was checked separately with automated tests. Code0 chat did not generate the implementation or tests.
+The **23 automated tests** cover tool boundaries, redaction, fabricated citations, provider responses, incident matching, account isolation, lease recovery, deployment checks and all three practice cases. GitHub Actions runs the build and tests against MongoDB 7.
 
-## Groq and incident triage
+<details>
+<summary><b>Browser and isolated checks</b></summary>
 
-Set `GROQ_API_KEY` in the server's ignored `.env` file and optionally set `GROQ_MODEL` (default `openai/gpt-oss-120b`). Restart, choose **Groq · live**, then run a sample. The browser never needs the key. Local mode stays selected by default so external analysis is opt-in.
+| Command | Coverage |
+| --- | --- |
+| `node --test tests/core.test.ts` | Core tools and provider simulations without a database |
+| `npm run test:browser` | Desktop and mobile layouts, uploads, evidence navigation, feedback and export. Refreshes the README screenshots. |
+| `node tests/walkthrough.mjs` | Checkout replay, multi-file merging and saved resolution recall |
+| `node tests/guide.mjs` | Guided tour, practice downloads and answer-key navigation |
 
-The Groq adapter runs a local histogram, error search and context window first. It sends masked, deduplicated excerpts and metadata to Groq. The model can request up to two more searches or context windows using JSON actions before the final report. Each request has a 30-second timeout. Input sizing and usage accounting limit cost. Every action and report must pass the same schemas and evidence checks as the other providers. A failed request is surfaced as a failure, never silently replaced with a demo result.
+Browser checks require Chrome and a running app on port 4173. The guide and walkthrough also accept `APP_URL`. Running every browser suite in quick succession can trigger the 12-investigations-per-minute limit.
 
-Open **Compare incidents & trace requests** on a report.
+The recorded demo includes a live Groq run. Gemini verification used simulated SDK responses.
 
-- **Baseline comparison.** Choose another run from this browser. Inspect new, absent, increased and decreased patterns. The panel ranks the top 40 changes by absolute count difference. Click a current line number to inspect the first occurrence. Compare similar time windows and traffic volumes because counts are not rates. Normalization removes common timestamps and variable IDs, and may merge distinct errors.
-- **Request tracing.** Search for a request, trace or correlation ID to follow interleaved events across components. Try `pay-a9` in the proxy sample. The view shows up to 25 matching IDs and the first 30 references per ID. Reused IDs can mix unrelated requests.
-- Both operations run locally in the browser on masked records. Neither requires another model call. These are incident triage aids, not a replacement for authenticated multi-tenant monitoring.
+</details>
+
+## AI development experience
+
+**Code0 2.3.5** contributed source navigation through the local indexer bundled with its VS Code extension. Two indexing runs covered the following areas. The catalog supplied symbol and route locations. Separate tests checked behavior.
+
+| Development task | What Code0 surfaced | Independent check and outcome |
+| --- | --- | --- |
+| Locate masking and query logic | The [first indexed revision](https://github.com/VedantChandore/LogSleuth/commit/69b6dff) identified `redact` and `runTool` in [tools.ts](server/tools.ts). | [Core tests](tests/core.test.ts) checked masking, line preservation, one-based ranges and malformed search inputs. |
+| Trace report verification | The same catalog located `verify` and its nested `check` function in [verify.ts](server/verify.ts). | Tests supplied an unseen line, fabricated quote and out-of-range reference. Only the valid citation counted, and confidence fell to low. |
+| Review the investigation API | The [second indexed revision](https://github.com/VedantChandore/LogSleuth/commit/c3636c4) exposed seven Express routes, including the event stream. | The route list was compared with the API source. [Supertest](tests/api.test.ts) exercised creation, streaming, retrieval, feedback, deletion and session isolation against MongoDB. |
+
+Codex wrote the application and tests. Code0’s role was indexing and source navigation. Groq and Gemini are optional runtime providers.
+
+## Limits and data retention
+
+- Uploads are limited to 5 MiB, 50,000 lines and 8,192 characters per line. Mixed clocks, missing timestamps and reused trace IDs can mislead correlation.
+- The verifier checks retrieved excerpts up to 320 characters long. Rule-based diagnoses can miss unfamiliar failures, and AI-generated conclusions can be incorrect.
+- Sign in before importing to retain confirmed resolutions. Guest history stays separate. MongoDB schedules investigation deletion after 24 hours. Account reviews and normalized signatures remain until removed from the incident library.
+- The default deployment binds to loopback. Before exposing it to other users, configure HTTPS, registration policies, usage quotas and appropriate controls for sensitive logs.

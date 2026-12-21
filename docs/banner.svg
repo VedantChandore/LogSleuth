@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="title desc">
+<title id="title">LogSleuth</title>
+<desc id="desc">Trace a checkout failure from an exhausted database pool to a gateway error.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#0b202c"/><stop offset="1" stop-color="#103f43"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9ee7de" opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="260" rx="20" fill="url(#bg)"/>
+<rect x="500" width="700" height="260" rx="20" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="58" y="61" height="66" width="66" rx="18" fill="#22c3a0"/>
+<path d="M70 94h11l7-19 9 38 7-19h9" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="115" font-size="69" letter-spacing="-3" font-weight="bold" fill="white">LogSleuth</text>
+<text x="60" y="175" font-size="27" fill="#d0e9e8">Trace a failure back to the log line.</text>
+</g>
+<g font-family="monospace" font-size="19">
+<rect x="612" y="32" width="541" height="196" rx="16" fill="#0b222e" stroke="#386164"/>
+<text x="644" y="70" fill="#75dfc5" font-size="15" letter-spacing="2">CHECKOUT   /   TRACE r42</text>
+<path d="M655 101v85" stroke="#41757b" stroke-width="2"/>
+<circle cx="655" cy="104" r="6" fill="#ffb080"/><circle cx="655" cy="145" r="6" fill="#ffb080"/><circle cx="655" cy="186" r="6" fill="#fa8f8a"/>
+<g fill="#a3bfc6"><text x="680" y="111">12:05:01</text><text x="680" y="152">12:05:04</text><text x="680" y="193">12:05:05</text></g>
+<g fill="#f0f8fa"><text x="803" y="111">DB pool exhausted</text><text x="803" y="152">Payment timeout</text><text x="803" y="193">Gateway returned 502</text></g>
+</g></svg>
