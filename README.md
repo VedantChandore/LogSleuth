@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/VedantChandore/LogSleuth/main/docs/LogSleuth-demo.mp4"><b>Watch the narrated demo · 5:11</b></a> &nbsp; · &nbsp;
+  <a href="https://drive.google.com/file/d/1jB5dPQTn2nM5j188EBSMmx6Lq6BhRQyf/view?usp=sharing"><b>Watch the narrated demo · 5:11</b></a> &nbsp; · &nbsp;
   <a href="docs/VIDEO.md">Chapters and transcript</a> &nbsp; · &nbsp;
   <a href="public/walkthrough.webm">16-second preview</a>
 </p>
