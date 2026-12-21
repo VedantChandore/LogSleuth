@@ -2,6 +2,10 @@
 
 Investigate an application log, inspect the tool calls behind a diagnosis, and jump from a claim to the exact line that supports it. Built with MongoDB, Express, React, Node.js and TypeScript.
 
+**[Full narrated demonstration · 5:11](https://github.com/VedantChandore/LogSleuth/raw/refs/heads/main/docs/LogSleuth-demo.mp4)** · [Chapter index and transcript](docs/VIDEO.md)
+
+Follow a checkout failure from the first database error through request tracing, incident replay and resolution. The second half compares releases, checks a practice case and revisits the same outage with Groq. The MP4 includes English narration, on-screen captions and chapter markers.
+
 ![LogSleuth report with the upstream connection failure highlighted](docs/report.png)
 
 [Watch the checkout investigation](public/walkthrough.webm) · [Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
