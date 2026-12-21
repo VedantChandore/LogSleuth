@@ -4,7 +4,7 @@ Investigate an application log, inspect the tool calls behind a diagnosis, and j
 
 ![LogSleuth report with the upstream connection failure highlighted](docs/report.png)
 
-[Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
+[Watch the checkout investigation](docs/walkthrough.webm) · [Architecture](docs/ARCHITECTURE.md) · [API and CI example](docs/API.md)
 
 ### Investigate without an AI key
 
